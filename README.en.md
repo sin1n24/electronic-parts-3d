@@ -10,6 +10,8 @@ Free 3D models of **435** electronic parts and boards, for designing cases, jigs
 
 **These models have not been checked against real parts yet.** Measure the parts you use, and have someone with experience check your design, before you make a board, case or jig.
 
+![A selection of the 435 parts](画像/ogp.jpg)
+
 ## What is included
 
 | Folder | Contents | Files | License |
