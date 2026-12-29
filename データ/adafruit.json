@@ -1,0 +1,1411 @@
+{
+ "source": "https://github.com/adafruit/Adafruit_CAD_Parts",
+ "commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+ "retrieved": "2026-12-29",
+ "license": "MIT",
+ "copyright": "Copyright (c) 2016 Adafruit Industries",
+ "changes": "STEPを三角形の形に変換し、向きと原点をそろえた。基板の色は、公式データの素地の色から黒系に変えた。形と大きさは変えていない (曲面は細かい平面で近似)",
+ "units": "mm",
+ "parts": [
+  {
+   "id": "ada_4062",
+   "title": "Feather nRF52840 Express",
+   "sku": "4062",
+   "kind": "マイコンボード",
+   "size_mm": [
+    51.459999084472656,
+    22.860000610351562,
+    6.989999771118164
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4062.stl",
+   "color_3mf": "Adafruit/3MF/ada_4062.3mf",
+   "image": "Adafruit/画像/ada_4062.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4062%20nRF52840%20Feather/4062-nRF52830-Feather.step",
+   "original_path": "4062 nRF52840 Feather/4062-nRF52830-Feather.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "dcb427c3b68cde845284b17cbe2f5566a1718e8d",
+   "product": "https://www.adafruit.com/product/4062"
+  },
+  {
+   "id": "ada_5323",
+   "title": "Feather ESP32-S3",
+   "sku": "5323",
+   "kind": "マイコンボード",
+   "size_mm": [
+    52.220001220703125,
+    22.860000610351562,
+    6.369999885559082
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5323.stl",
+   "color_3mf": "Adafruit/3MF/ada_5323.3mf",
+   "image": "Adafruit/画像/ada_5323.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5323%20Feather%20ESP32-S3/5323%20Feather%20ESP32-S3.step",
+   "original_path": "5323 Feather ESP32-S3/5323 Feather ESP32-S3.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "e7dffef49eb42be085cde62aeb659935f33269ed",
+   "product": "https://www.adafruit.com/product/5323"
+  },
+  {
+   "id": "ada_3405",
+   "title": "HUZZAH32 ESP32 Feather",
+   "sku": "3405",
+   "kind": "マイコンボード",
+   "size_mm": [
+    51.36000061035156,
+    22.860000610351562,
+    6.369999885559082
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_3405.stl",
+   "color_3mf": "Adafruit/3MF/ada_3405.3mf",
+   "image": "Adafruit/画像/ada_3405.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/3405%20ESP32%20Feather%20HUZZAH/3405%20Adafruit%20HUZZAH32%20ESP32%20Feather.step",
+   "original_path": "3405 ESP32 Feather HUZZAH/3405 Adafruit HUZZAH32 ESP32 Feather.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "080959986edab2410e1077235c73697e47749c66",
+   "product": "https://www.adafruit.com/product/3405"
+  },
+  {
+   "id": "ada_5400",
+   "title": "ESP32 Feather V2",
+   "sku": "5400",
+   "kind": "マイコンボード",
+   "size_mm": [
+    51.88999938964844,
+    22.860000610351562,
+    6.369999885559082
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5400.stl",
+   "color_3mf": "Adafruit/3MF/ada_5400.3mf",
+   "image": "Adafruit/画像/ada_5400.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5400%20ESP32%20Feather%20V2/5400%20ESP32%20Feather%20V2.step",
+   "original_path": "5400 ESP32 Feather V2/5400 ESP32 Feather V2.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "1b8ba780bdcc7e3b1d3538152585cbdccc90effc",
+   "product": "https://www.adafruit.com/product/5400"
+  },
+  {
+   "id": "ada_4884",
+   "title": "Feather RP2040",
+   "sku": "4884",
+   "kind": "マイコンボード",
+   "size_mm": [
+    51.95000076293945,
+    22.860000610351562,
+    6.369999885559082
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4884.stl",
+   "color_3mf": "Adafruit/3MF/ada_4884.3mf",
+   "image": "Adafruit/画像/ada_4884.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4884%20Feather%20RP2040/4884%20Feather%20RP2040.step",
+   "original_path": "4884 Feather RP2040/4884 Feather RP2040.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "6b6c10b83c8e2648b036c741208101c5511affd6",
+   "product": "https://www.adafruit.com/product/4884"
+  },
+  {
+   "id": "ada_6000",
+   "title": "Feather RP2350",
+   "sku": "6000",
+   "kind": "マイコンボード",
+   "size_mm": [
+    52.0,
+    22.860000610351562,
+    6.369999885559082
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_6000.stl",
+   "color_3mf": "Adafruit/3MF/ada_6000.3mf",
+   "image": "Adafruit/画像/ada_6000.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/6000%20Feather%20RP2350/6000%20Feather%20RP2350.step",
+   "original_path": "6000 Feather RP2350/6000 Feather RP2350.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "7e640223f2954a59ca18d20f2ef44d8535c256e7",
+   "product": "https://www.adafruit.com/product/6000"
+  },
+  {
+   "id": "ada_5483",
+   "title": "Feather ESP32-S3 TFT",
+   "sku": "5483",
+   "kind": "マイコンボード",
+   "size_mm": [
+    51.880001068115234,
+    22.860000610351562,
+    8.920000076293945
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5483.stl",
+   "color_3mf": "Adafruit/3MF/ada_5483.3mf",
+   "image": "Adafruit/画像/ada_5483.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5483%20Feather%20ESP32-S3%20TFT/5483%20Feather%20ESP32-S3%20TFT.step",
+   "original_path": "5483 Feather ESP32-S3 TFT/5483 Feather ESP32-S3 TFT.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "63b7625211f8fca503116966794de5dfb37eac91",
+   "product": "https://www.adafruit.com/product/5483"
+  },
+  {
+   "id": "ada_4900",
+   "title": "QT Py RP2040",
+   "sku": "4900",
+   "kind": "マイコンボード",
+   "size_mm": [
+    17.780000686645508,
+    21.760000228881836,
+    5.869999885559082
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4900.stl",
+   "color_3mf": "Adafruit/3MF/ada_4900.3mf",
+   "image": "Adafruit/画像/ada_4900.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4900%20QTPy%20RP2040/4900%20QTPY-RP2040.step",
+   "original_path": "4900 QTPy RP2040/4900 QTPY-RP2040.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "7faecac3897440024282c86be2961999cf31ebc6",
+   "product": "https://www.adafruit.com/product/4900"
+  },
+  {
+   "id": "ada_5426",
+   "title": "QT Py ESP32-S3",
+   "sku": "5426",
+   "kind": "マイコンボード",
+   "size_mm": [
+    17.780000686645508,
+    21.760000228881836,
+    5.869999885559082
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5426.stl",
+   "color_3mf": "Adafruit/3MF/ada_5426.3mf",
+   "image": "Adafruit/画像/ada_5426.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5426%20QT%20Py%20ESP32-S3/5426%20QT%20Py%20ESP32-S3.step",
+   "original_path": "5426 QT Py ESP32-S3/5426 QT Py ESP32-S3.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "113376fe5107b20f26d457cec38bf083c1b1a28e",
+   "product": "https://www.adafruit.com/product/5426"
+  },
+  {
+   "id": "ada_5405",
+   "title": "QT Py ESP32-C3",
+   "sku": "5405",
+   "kind": "マイコンボード",
+   "size_mm": [
+    17.780000686645508,
+    21.75,
+    5.889999866485596
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5405.stl",
+   "color_3mf": "Adafruit/3MF/ada_5405.3mf",
+   "image": "Adafruit/画像/ada_5405.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5405%20QTPy%20ESP32%20C3/5405%20QTPy%20ESP32%20C3.step",
+   "original_path": "5405 QTPy ESP32 C3/5405 QTPy ESP32 C3.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "32e633aa19691200ab07a0c6be276614a7dd6fb4",
+   "product": "https://www.adafruit.com/product/5405"
+  },
+  {
+   "id": "ada_4888",
+   "title": "ItsyBitsy RP2040",
+   "sku": "4888",
+   "kind": "マイコンボード",
+   "size_mm": [
+    36.119998931884766,
+    17.780000686645508,
+    4.340000152587891
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4888.stl",
+   "color_3mf": "Adafruit/3MF/ada_4888.3mf",
+   "image": "Adafruit/画像/ada_4888.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4888%20ItsyBitsy%20RP2040/4888%20ItsyBitsy%20RP2040.step",
+   "original_path": "4888 ItsyBitsy RP2040/4888 ItsyBitsy RP2040.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "17eca25590ab104c0604577312c9856a34fa69a4",
+   "product": "https://www.adafruit.com/product/4888"
+  },
+  {
+   "id": "ada_4481",
+   "title": "ItsyBitsy nRF52840 Express",
+   "sku": "4481",
+   "kind": "マイコンボード",
+   "size_mm": [
+    36.220001220703125,
+    17.780000686645508,
+    5.739999771118164
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4481.stl",
+   "color_3mf": "Adafruit/3MF/ada_4481.3mf",
+   "image": "Adafruit/画像/ada_4481.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4481%20ItsyBitsy%20nRF52840/4481%20ItsyBitsy%20nRF52840.step",
+   "original_path": "4481 ItsyBitsy nRF52840/4481 ItsyBitsy nRF52840.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "e3042f8738084fd36bf30148484ec70fc40d89ec",
+   "product": "https://www.adafruit.com/product/4481"
+  },
+  {
+   "id": "ada_5302",
+   "title": "KB2040",
+   "sku": "5302",
+   "kind": "マイコンボード",
+   "size_mm": [
+    34.16999816894531,
+    17.780000686645508,
+    4.769999980926514
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5302.stl",
+   "color_3mf": "Adafruit/3MF/ada_5302.3mf",
+   "image": "Adafruit/画像/ada_5302.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5302%20KB2040/5302%20KB2040.step",
+   "original_path": "5302 KB2040/5302 KB2040.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "47c6238e2abdda5c107a530c4c3d58af4ff57652",
+   "product": "https://www.adafruit.com/product/5302"
+  },
+  {
+   "id": "ada_3500",
+   "title": "Trinket M0",
+   "sku": "3500",
+   "kind": "マイコンボード",
+   "size_mm": [
+    15.239999771118164,
+    27.149999618530273,
+    3.569999933242798
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_3500.stl",
+   "color_3mf": "Adafruit/3MF/ada_3500.3mf",
+   "image": "Adafruit/画像/ada_3500.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/3500%20Trinket%20M0/Trinket%20M0.step",
+   "original_path": "3500 Trinket M0/Trinket M0.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "74b72b812503b924bbee7e5b9bcea3e974df1eba",
+   "product": "https://www.adafruit.com/product/3500"
+  },
+  {
+   "id": "ada_4333",
+   "title": "Circuit Playground Bluefruit",
+   "sku": "4333",
+   "kind": "マイコンボード",
+   "size_mm": [
+    50.79999923706055,
+    51.150001525878906,
+    6.039999961853027
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4333.stl",
+   "color_3mf": "Adafruit/3MF/ada_4333.3mf",
+   "image": "Adafruit/画像/ada_4333.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4333%20Circuit%20Playground%20Bluefruit/Cricuit%20Playground%20Bluefruit.step",
+   "original_path": "4333 Circuit Playground Bluefruit/Cricuit Playground Bluefruit.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "38ed34bb4045fac67bea454796f6ba99fa6bd3c0",
+   "product": "https://www.adafruit.com/product/4333"
+  },
+  {
+   "id": "ada_3333",
+   "title": "Circuit Playground Express",
+   "sku": "3333",
+   "kind": "マイコンボード",
+   "size_mm": [
+    50.79999923706055,
+    51.04999923706055,
+    6.369999885559082
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_3333.stl",
+   "color_3mf": "Adafruit/3MF/ada_3333.3mf",
+   "image": "Adafruit/画像/ada_3333.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/3333%20Circuit%20Playground%20Express/3333%20Circuit%20Playground%20Express.step",
+   "original_path": "3333 Circuit Playground Express/3333 Circuit Playground Express.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "c0f48e638443dfa5b7c1575eff6bdf0d03058108",
+   "product": "https://www.adafruit.com/product/3333"
+  },
+  {
+   "id": "ada_5100",
+   "title": "MacroPad RP2040",
+   "sku": "5100",
+   "kind": "マイコンボード",
+   "size_mm": [
+    60.75,
+    105.25,
+    34.06999969482422
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5100.stl",
+   "color_3mf": "Adafruit/3MF/ada_5100.3mf",
+   "image": "Adafruit/画像/ada_5100.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5100%20MacroPad%20RP2040/5100%20MacroPad%20RP2040.step",
+   "original_path": "5100 MacroPad RP2040/5100 MacroPad RP2040.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "5cad6e93f7a13e5a6f74f8a390296699582deaf1",
+   "product": "https://www.adafruit.com/product/5100"
+  },
+  {
+   "id": "ada_5778",
+   "title": "Matrix Portal S3",
+   "sku": "5778",
+   "kind": "マイコンボード",
+   "size_mm": [
+    64.56999969482422,
+    44.45000076293945,
+    17.760000228881836
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5778.stl",
+   "color_3mf": "Adafruit/3MF/ada_5778.3mf",
+   "image": "Adafruit/画像/ada_5778.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5778%20Matrix%20Portal%20S3/5778%20Matrix%20Portal%20S3.step",
+   "original_path": "5778 Matrix Portal S3/5778 Matrix Portal S3.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "8b9fde2cbc677d4e5e0dbae494bab0f0a9e5f01f",
+   "product": "https://www.adafruit.com/product/5778"
+  },
+  {
+   "id": "ada_4116",
+   "title": "PyPortal",
+   "sku": "4116",
+   "kind": "マイコンボード",
+   "size_mm": [
+    89.52999877929688,
+    64.4800033569336,
+    10.170000076293945
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4116.stl",
+   "color_3mf": "Adafruit/3MF/ada_4116.3mf",
+   "image": "Adafruit/画像/ada_4116.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4116%20PyPortal/4116%20PyPortal.step",
+   "original_path": "4116 PyPortal/4116 PyPortal.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "3be43dcd9066ba6a448b00d3b2c1254be68001b1",
+   "product": "https://www.adafruit.com/product/4116"
+  },
+  {
+   "id": "ada_4800",
+   "title": "MagTag",
+   "sku": "4800",
+   "kind": "マイコンボード",
+   "size_mm": [
+    81.08999633789062,
+    55.400001525878906,
+    11.869999885559082
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4800.stl",
+   "color_3mf": "Adafruit/3MF/ada_4800.3mf",
+   "image": "Adafruit/画像/ada_4800.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4800%20MagTag/4800%20MagTag.step",
+   "original_path": "4800 MagTag/4800 MagTag.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "149e2eba79724063db5087493211311baabeb14d",
+   "product": "https://www.adafruit.com/product/4800"
+  },
+  {
+   "id": "ada_6003",
+   "title": "Metro RP2350",
+   "sku": "6003",
+   "kind": "マイコンボード",
+   "size_mm": [
+    71.7699966430664,
+    54.34000015258789,
+    14.489999771118164
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_6003.stl",
+   "color_3mf": "Adafruit/3MF/ada_6003.3mf",
+   "image": "Adafruit/画像/ada_6003.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/6003%20Metro%20RP2350/6003%20Metro%20RP2350.step",
+   "original_path": "6003 Metro RP2350/6003 Metro RP2350.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "4923f5cb41cc6d93d85bd5dec210f4ece6915002",
+   "product": "https://www.adafruit.com/product/6003"
+  },
+  {
+   "id": "ada_2652",
+   "title": "温湿度・気圧センサー BME280",
+   "sku": "2652",
+   "kind": "センサー",
+   "size_mm": [
+    25.399999618530273,
+    17.780000686645508,
+    4.53000020980835
+   ],
+   "note": "公式ファイルの名前は BMP280。同じ形の基板です",
+   "stl": "Adafruit/STL/ada_2652.stl",
+   "color_3mf": "Adafruit/3MF/ada_2652.3mf",
+   "image": "Adafruit/画像/ada_2652.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/2652%20Adafruit%20BME280/2652%20BMP280%20STEMMA%20QT.step",
+   "original_path": "2652 Adafruit BME280/2652 BMP280 STEMMA QT.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "94ce0c409c926bc8c60fc6654b3abde2d41300c5",
+   "product": "https://www.adafruit.com/product/2652"
+  },
+  {
+   "id": "ada_4885",
+   "title": "温湿度センサー SHT40",
+   "sku": "4885",
+   "kind": "センサー",
+   "size_mm": [
+    25.399999618530273,
+    17.780000686645508,
+    4.53000020980835
+   ],
+   "note": "公式ファイルの名前は 4485 SHT40。品番の書き間違いと思われます",
+   "stl": "Adafruit/STL/ada_4885.stl",
+   "color_3mf": "Adafruit/3MF/ada_4885.3mf",
+   "image": "Adafruit/画像/ada_4885.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4885%20SHT40%20Sensor/4485%20SHT40.step",
+   "original_path": "4885 SHT40 Sensor/4485 SHT40.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "63d79e18f245376457b46891862324e33e94c7bc",
+   "product": "https://www.adafruit.com/product/4885"
+  },
+  {
+   "id": "ada_5187",
+   "title": "CO2センサー SCD-40",
+   "sku": "5187",
+   "kind": "センサー",
+   "size_mm": [
+    25.399999618530273,
+    22.860000610351562,
+    7.880000114440918
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5187.stl",
+   "color_3mf": "Adafruit/3MF/ada_5187.3mf",
+   "image": "Adafruit/画像/ada_5187.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5187%20SCD-40%20C02%20Sensor/5187%20SCD-40%20C02%20Sensor.step",
+   "original_path": "5187 SCD-40 C02 Sensor/5187 SCD-40 C02 Sensor.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "4abe0c4931c0769ccfdc8cc47d649d937fab79a1",
+   "product": "https://www.adafruit.com/product/5187"
+  },
+  {
+   "id": "ada_4754",
+   "title": "9軸センサー BNO085",
+   "sku": "4754",
+   "kind": "センサー",
+   "size_mm": [
+    25.399999618530273,
+    22.860000610351562,
+    4.53000020980835
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4754.stl",
+   "color_3mf": "Adafruit/3MF/ada_4754.3mf",
+   "image": "Adafruit/画像/ada_4754.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4754%20BNO085%20STEMMA%20QT/4754%20BNO085%20STEMMA%20QT.step",
+   "original_path": "4754 BNO085 STEMMA QT/4754 BNO085 STEMMA QT.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "3d4e4a6f8dee1c94c495847e78ceedf90ae73a04",
+   "product": "https://www.adafruit.com/product/4754"
+  },
+  {
+   "id": "ada_4517",
+   "title": "9軸センサー LSM6DSOX + LIS3MDL",
+   "sku": "4517",
+   "kind": "センサー",
+   "size_mm": [
+    25.399999618530273,
+    17.780000686645508,
+    4.53000020980835
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4517.stl",
+   "color_3mf": "Adafruit/3MF/ada_4517.3mf",
+   "image": "Adafruit/画像/ada_4517.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4517%20LSM6DSOX-LIS3MDL/4517%20LSM6DSOX-LIS3MDL.step",
+   "original_path": "4517 LSM6DSOX-LIS3MDL/4517 LSM6DSOX-LIS3MDL.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "47f6e4b608437766944b1193fd0a4ce8ccf54415",
+   "product": "https://www.adafruit.com/product/4517"
+  },
+  {
+   "id": "ada_3595",
+   "title": "ジェスチャー・近接・色センサー APDS9960",
+   "sku": "3595",
+   "kind": "センサー",
+   "size_mm": [
+    25.399999618530273,
+    17.780000686645508,
+    4.53000020980835
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_3595.stl",
+   "color_3mf": "Adafruit/3MF/ada_3595.3mf",
+   "image": "Adafruit/画像/ada_3595.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/3595%20APDS9960%20Sensor/3595%20APDS9960%20Sensor.step",
+   "original_path": "3595 APDS9960 Sensor/3595 APDS9960 Sensor.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "0c9f8189fdced649913671a434f6a77bb9039a36",
+   "product": "https://www.adafruit.com/product/3595"
+  },
+  {
+   "id": "ada_5396",
+   "title": "レーザー測距センサー VL53L4CD",
+   "sku": "5396",
+   "kind": "センサー",
+   "size_mm": [
+    25.399999618530273,
+    17.780000686645508,
+    4.53000020980835
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5396.stl",
+   "color_3mf": "Adafruit/3MF/ada_5396.3mf",
+   "image": "Adafruit/画像/ada_5396.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5396%20VL53L4CD%20Sensor/5396%20Adafruit%20VL53L4CD.step",
+   "original_path": "5396 VL53L4CD Sensor/5396 Adafruit VL53L4CD.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "9250bbfc6a8194d149b54aa8e1f1526a77d7e8c9",
+   "product": "https://www.adafruit.com/product/5396"
+  },
+  {
+   "id": "ada_1982",
+   "title": "静電タッチセンサー MPR121",
+   "sku": "1982",
+   "kind": "センサー",
+   "size_mm": [
+    33.02000045776367,
+    19.18000030517578,
+    4.53000020980835
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_1982.stl",
+   "color_3mf": "Adafruit/3MF/ada_1982.3mf",
+   "image": "Adafruit/画像/ada_1982.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/1982%20MPR121%20Stemma%20Breakout/1982%20MPR121Q%20QT.step",
+   "original_path": "1982 MPR121 Stemma Breakout/1982 MPR121Q QT.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "64f13cd29ac23664fb70ca20c6f32ac361f95c40",
+   "product": "https://www.adafruit.com/product/1982"
+  },
+  {
+   "id": "ada_5832",
+   "title": "電流・電力センサー INA228",
+   "sku": "5832",
+   "kind": "センサー",
+   "size_mm": [
+    25.399999618530273,
+    20.31999969482422,
+    12.100000381469727
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5832.stl",
+   "color_3mf": "Adafruit/3MF/ada_5832.3mf",
+   "image": "Adafruit/画像/ada_5832.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5832%20INA228%20STEMMA%20QT/5832%20INA228%20STEMMA%20QT.step",
+   "original_path": "5832 INA228 STEMMA QT/5832 INA228 STEMMA QT.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "a77d946fe7f7ea026b7fb495f3cadfd76882e162",
+   "product": "https://www.adafruit.com/product/5832"
+  },
+  {
+   "id": "ada_904",
+   "title": "電流センサー INA219",
+   "sku": "904",
+   "kind": "センサー",
+   "size_mm": [
+    25.399999618530273,
+    20.31999969482422,
+    4.53000020980835
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_904.stl",
+   "color_3mf": "Adafruit/3MF/ada_904.3mf",
+   "image": "Adafruit/画像/ada_904.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/904%20INA219%20Stemma/904%20INA219%20Stemma.step",
+   "original_path": "904 INA219 Stemma/904 INA219 Stemma.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "0b55650b245022ca0c11d5d71efdb665171f4cd9",
+   "product": "https://www.adafruit.com/product/904"
+  },
+  {
+   "id": "ada_4829",
+   "title": "ガスセンサー SGP40",
+   "sku": "4829",
+   "kind": "センサー",
+   "size_mm": [
+    25.399999618530273,
+    17.780000686645508,
+    4.53000020980835
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4829.stl",
+   "color_3mf": "Adafruit/3MF/ada_4829.3mf",
+   "image": "Adafruit/画像/ada_4829.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4829%20SGP40%20Sensor/4829%20SGP40%20Sensor.step",
+   "original_path": "4829 SGP40 Sensor/4829 SGP40 Sensor.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "7929fcca6cdfe5bd04fefc6aa6a8cc0d4d01e125",
+   "product": "https://www.adafruit.com/product/4829"
+  },
+  {
+   "id": "ada_4698",
+   "title": "10チャンネル色センサー AS7341",
+   "sku": "4698",
+   "kind": "センサー",
+   "size_mm": [
+    25.399999618530273,
+    17.780000686645508,
+    4.53000020980835
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4698.stl",
+   "color_3mf": "Adafruit/3MF/ada_4698.3mf",
+   "image": "Adafruit/画像/ada_4698.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4698%20AS7341%20Light%20Color%20Sensor/4698%20AS7341%20Light%20Color%20Sensor.step",
+   "original_path": "4698 AS7341 Light Color Sensor/4698 AS7341 Light Color Sensor.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "e3583bfa466bfac20beebcc284d42843409d41b4",
+   "product": "https://www.adafruit.com/product/4698"
+  },
+  {
+   "id": "ada_4469",
+   "title": "赤外線アレイセンサー MLX90640",
+   "sku": "4469",
+   "kind": "センサー",
+   "size_mm": [
+    25.399999618530273,
+    17.780000686645508,
+    11.699999809265137
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4469.stl",
+   "color_3mf": "Adafruit/3MF/ada_4469.3mf",
+   "image": "Adafruit/画像/ada_4469.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4469%20MLX90640%20Stemma/4469%20MLX90640%20Stemma.step",
+   "original_path": "4469 MLX90640 Stemma/4469 MLX90640 Stemma.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "e975909da0efe3fbc10e4cb7ce02a6855bc1ad95",
+   "product": "https://www.adafruit.com/product/4469"
+  },
+  {
+   "id": "ada_5027",
+   "title": "温度センサー MCP9808",
+   "sku": "5027",
+   "kind": "センサー",
+   "size_mm": [
+    25.399999618530273,
+    17.780000686645508,
+    4.53000020980835
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5027.stl",
+   "color_3mf": "Adafruit/3MF/ada_5027.3mf",
+   "image": "Adafruit/画像/ada_5027.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5027%20MCP9808%20Stemma/5027%20MCP9808%20Stemma.step",
+   "original_path": "5027 MCP9808 Stemma/5027 MCP9808 Stemma.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "9c446afc8d93f7677e38c35337f87934b3b88523",
+   "product": "https://www.adafruit.com/product/5027"
+  },
+  {
+   "id": "ada_1085",
+   "title": "16bit ADコンバーター ADS1115",
+   "sku": "1085",
+   "kind": "モジュール",
+   "size_mm": [
+    25.399999618530273,
+    17.780000686645508,
+    4.53000020980835
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_1085.stl",
+   "color_3mf": "Adafruit/3MF/ada_1085.3mf",
+   "image": "Adafruit/画像/ada_1085.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/1085%20ADS1115%20ADC/1085%20ADS1115%20ADC.step",
+   "original_path": "1085 ADS1115 ADC/1085 ADS1115 ADC.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "51bce566d784a20da187fad36635d901000271cd",
+   "product": "https://www.adafruit.com/product/1085"
+  },
+  {
+   "id": "ada_5625",
+   "title": "STEMMA QT 5ポートハブ",
+   "sku": "5625",
+   "kind": "モジュール",
+   "size_mm": [
+    25.399999618530273,
+    17.780000686645508,
+    5.869999885559082
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5625.stl",
+   "color_3mf": "Adafruit/3MF/ada_5625.3mf",
+   "image": "Adafruit/画像/ada_5625.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5625%20Stemma%205%20Port%20Hub/5625%20Stemma%205%20Port%20Hub.step",
+   "original_path": "5625 Stemma 5 Port Hub/5625 Stemma 5 Port Hub.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "e07cced79b8b267a6058e5f3feb4da286193669a",
+   "product": "https://www.adafruit.com/product/5625"
+  },
+  {
+   "id": "ada_5626",
+   "title": "I2C切替 8チャンネル PCA9548",
+   "sku": "5626",
+   "kind": "モジュール",
+   "size_mm": [
+    40.63999938964844,
+    20.31999969482422,
+    4.53000020980835
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5626.stl",
+   "color_3mf": "Adafruit/3MF/ada_5626.3mf",
+   "image": "Adafruit/画像/ada_5626.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5626%20PCA9548%20Stemma/5626%20PCA9548%20Stemma.step",
+   "original_path": "5626 PCA9548 Stemma/5626 PCA9548 Stemma.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "04e89af581742ee1c5aa8bd83de9597f0b0d3026",
+   "product": "https://www.adafruit.com/product/5626"
+  },
+  {
+   "id": "ada_2305",
+   "title": "振動モータードライバー DRV2605L",
+   "sku": "2305",
+   "kind": "モジュール",
+   "size_mm": [
+    17.780000686645508,
+    16.510000228881836,
+    2.6700000762939453
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_2305.stl",
+   "color_3mf": "Adafruit/3MF/ada_2305.3mf",
+   "image": "Adafruit/画像/ada_2305.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/2305%20DRV2605L/2305%20DRV2605L.step",
+   "original_path": "2305 DRV2605L/2305 DRV2605L.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "6e9d14f825940cf111e600ffa1b965afd65eba92",
+   "product": "https://www.adafruit.com/product/2305"
+  },
+  {
+   "id": "ada_815",
+   "title": "16チャンネル サーボドライバー PCA9685",
+   "sku": "815",
+   "kind": "モジュール",
+   "size_mm": [
+    62.22999954223633,
+    25.399999618530273,
+    12.100000381469727
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_815.stl",
+   "color_3mf": "Adafruit/3MF/ada_815.3mf",
+   "image": "Adafruit/画像/ada_815.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/815%20Servo%20Driver%2016%20Channel/815%20Servo%20Driver%2016%20Channel.step",
+   "original_path": "815 Servo Driver 16 Channel/815 Servo Driver 16 Channel.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "320f8f0fff5eb2ca594e2c3e1092ced7f4f1b4e2",
+   "product": "https://www.adafruit.com/product/815"
+  },
+  {
+   "id": "ada_3006",
+   "title": "I2S D級アンプ MAX98357A",
+   "sku": "3006",
+   "kind": "モジュール",
+   "size_mm": [
+    17.780000686645508,
+    19.049999237060547,
+    2.569999933242798
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_3006.stl",
+   "color_3mf": "Adafruit/3MF/ada_3006.3mf",
+   "image": "Adafruit/画像/ada_3006.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/3006%20MAX98357/3006%20MAX98357.step",
+   "original_path": "3006 MAX98357/3006 MAX98357.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "5f247019f1d9f91c1c014b5bf65d5624b0156fe6",
+   "product": "https://www.adafruit.com/product/3006"
+  },
+  {
+   "id": "ada_3190",
+   "title": "DCモータードライバー DRV8871",
+   "sku": "3190",
+   "kind": "モジュール",
+   "size_mm": [
+    20.31999969482422,
+    24.1299991607666,
+    12.100000381469727
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_3190.stl",
+   "color_3mf": "Adafruit/3MF/ada_3190.3mf",
+   "image": "Adafruit/画像/ada_3190.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/3190%20DRV8871%20Breakout/3190%20DRV8871%20Breakout.step",
+   "original_path": "3190 DRV8871 Breakout/3190 DRV8871 Breakout.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "12b679ad04bba0ed9709015a66df8d2d0b678e61",
+   "product": "https://www.adafruit.com/product/3190"
+  },
+  {
+   "id": "ada_6121",
+   "title": "ステッピングモータードライバー TMC2209",
+   "sku": "6121",
+   "kind": "モジュール",
+   "size_mm": [
+    26.670000076293945,
+    24.1299991607666,
+    12.0
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_6121.stl",
+   "color_3mf": "Adafruit/3MF/ada_6121.3mf",
+   "image": "Adafruit/画像/ada_6121.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/6121%20TMC2209%20Driver/6121%20TMC2209%20Driver.step",
+   "original_path": "6121 TMC2209 Driver/6121 TMC2209 Driver.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "28fa43d2ae85b84c60249cfdd366c2eb5d18d1ef",
+   "product": "https://www.adafruit.com/product/6121"
+  },
+  {
+   "id": "ada_6109",
+   "title": "ステッピングモータードライバー A4988",
+   "sku": "6109",
+   "kind": "モジュール",
+   "size_mm": [
+    26.670000076293945,
+    24.1299991607666,
+    12.0
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_6109.stl",
+   "color_3mf": "Adafruit/3MF/ada_6109.3mf",
+   "image": "Adafruit/画像/ada_6109.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/6109%20A4988%20Driver/6109%20A4988%20Driver.step",
+   "original_path": "6109 A4988 Driver/6109 A4988 Driver.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "7bdd4aac1aa430ed3f36bc5f202c94ed837a5952",
+   "product": "https://www.adafruit.com/product/6109"
+  },
+  {
+   "id": "ada_5648",
+   "title": "MOSFETドライバー",
+   "sku": "5648",
+   "kind": "モジュール",
+   "size_mm": [
+    25.399999618530273,
+    17.780000686645508,
+    6.369999885559082
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5648.stl",
+   "color_3mf": "Adafruit/3MF/ada_5648.3mf",
+   "image": "Adafruit/画像/ada_5648.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5648%20MOSFET%20Driver/5648%20MOSFET%20Driver.step",
+   "original_path": "5648 MOSFET Driver/5648 MOSFET Driver.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "8ea5f1f02336fecc23e109f4016be2c5fba334a4",
+   "product": "https://www.adafruit.com/product/5648"
+  },
+  {
+   "id": "ada_2465",
+   "title": "PowerBoost 1000C 昇圧・充電",
+   "sku": "2465",
+   "kind": "モジュール",
+   "size_mm": [
+    36.380001068115234,
+    22.860000610351562,
+    6.369999885559082
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_2465.stl",
+   "color_3mf": "Adafruit/3MF/ada_2465.3mf",
+   "image": "Adafruit/画像/ada_2465.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/2465%20Powerboost%201000C/2465%20Adafruit%20PowerBoost%201000C%20Rev%20B.step",
+   "original_path": "2465 Powerboost 1000C/2465 Adafruit PowerBoost 1000C Rev B.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "c231be561316f7c1d8d8a35ce910cdd608234e4e",
+   "product": "https://www.adafruit.com/product/2465"
+  },
+  {
+   "id": "ada_4410",
+   "title": "Micro-Lipo 充電器 USB Type-C",
+   "sku": "4410",
+   "kind": "モジュール",
+   "size_mm": [
+    23.979999542236328,
+    19.049999237060547,
+    6.369999885559082
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4410.stl",
+   "color_3mf": "Adafruit/3MF/ada_4410.3mf",
+   "image": "Adafruit/画像/ada_4410.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4410%20Micro%20Lipo%20USBC/4410%20Micro%20Lipo%20USBC.step",
+   "original_path": "4410 Micro Lipo USBC/4410 Micro Lipo USBC.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "9f50aaaea8442b3f6cc24c70590797da8e1199e1",
+   "product": "https://www.adafruit.com/product/4410"
+  },
+  {
+   "id": "ada_4991",
+   "title": "I2C ロータリーエンコーダー基板",
+   "sku": "4991",
+   "kind": "操作部品",
+   "size_mm": [
+    25.399999618530273,
+    25.399999618530273,
+    31.030000686645508
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4991.stl",
+   "color_3mf": "Adafruit/3MF/ada_4991.3mf",
+   "image": "Adafruit/画像/ada_4991.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4991%20QT%20Rotary%20Encoder/4991%20QT%20Rotary%20Encoder.step",
+   "original_path": "4991 QT Rotary Encoder/4991 QT Rotary Encoder.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "2107b00831da2457a73127fe0769ce9b7aca1aed",
+   "product": "https://www.adafruit.com/product/4991"
+  },
+  {
+   "id": "ada_5880",
+   "title": "I2C ロータリーエンコーダー基板 (実装済み)",
+   "sku": "5880",
+   "kind": "操作部品",
+   "size_mm": [
+    25.399999618530273,
+    25.399999618530273,
+    25.93000030517578
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5880.stl",
+   "color_3mf": "Adafruit/3MF/ada_5880.3mf",
+   "image": "Adafruit/画像/ada_5880.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5880%20Rotary%20Encoder%20I2C%20STEMMA%20QT/5880%20Rotary%20Encoder%20I2C%20STEMMA%20QT.step",
+   "original_path": "5880 Rotary Encoder I2C STEMMA QT/5880 Rotary Encoder I2C STEMMA QT.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "ae13027df9d57837329d2738faa7f2e6e2bfa891",
+   "product": "https://www.adafruit.com/product/5880"
+  },
+  {
+   "id": "ada_5743",
+   "title": "Mini I2C Gamepad",
+   "sku": "5743",
+   "kind": "操作部品",
+   "size_mm": [
+    50.79999923706055,
+    22.860000610351562,
+    13.069999694824219
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5743.stl",
+   "color_3mf": "Adafruit/3MF/ada_5743.3mf",
+   "image": "Adafruit/画像/ada_5743.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5743%20Mini%20Gamepad%20STEMMA%20QT/5743%20Mini%20Gamepad%20STEMMA%20QT.step",
+   "original_path": "5743 Mini Gamepad STEMMA QT/5743 Mini Gamepad STEMMA QT.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "ebd21841c481393aa3b25cfd404c15642ceb8ffb",
+   "product": "https://www.adafruit.com/product/5743"
+  },
+  {
+   "id": "ada_5740",
+   "title": "ANO 回転ナビゲーション基板",
+   "sku": "5740",
+   "kind": "操作部品",
+   "size_mm": [
+    35.560001373291016,
+    40.63999938964844,
+    10.329999923706055
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5740.stl",
+   "color_3mf": "Adafruit/3MF/ada_5740.3mf",
+   "image": "Adafruit/画像/ada_5740.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5740%20ANO%20Rotary%20Encoder%20QT/5740%20ANO%20Rotary%20Encoder%20QT.step",
+   "original_path": "5740 ANO Rotary Encoder QT/5740 ANO Rotary Encoder QT.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "af916346e71926123e3be4cae6fffa17a364a378",
+   "product": "https://www.adafruit.com/product/5740"
+  },
+  {
+   "id": "ada_4980",
+   "title": "NeoKey 1x4 キースイッチ基板",
+   "sku": "4980",
+   "kind": "操作部品",
+   "size_mm": [
+    76.19999694824219,
+    21.59000015258789,
+    4.53000020980835
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4980.stl",
+   "color_3mf": "Adafruit/3MF/ada_4980.3mf",
+   "image": "Adafruit/画像/ada_4980.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4980%20NeoKey%201x4%20QT/4980%20NeoKey%201x4%20QT.step",
+   "original_path": "4980 NeoKey 1x4 QT/4980 NeoKey 1x4 QT.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "68939dc3fcbb48894fbde7704c5c4ac8973adab7",
+   "product": "https://www.adafruit.com/product/4980"
+  },
+  {
+   "id": "ada_5295",
+   "title": "NeoSlider スライドボリューム基板",
+   "sku": "5295",
+   "kind": "操作部品",
+   "size_mm": [
+    76.19999694824219,
+    21.59000015258789,
+    20.030000686645508
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5295.stl",
+   "color_3mf": "Adafruit/3MF/ada_5295.3mf",
+   "image": "Adafruit/画像/ada_5295.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5295%20NeoSlider%20Stemma/5295%20NeoSlider%20Stemma.step",
+   "original_path": "5295 NeoSlider Stemma/5295 NeoSlider Stemma.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "82d7a99b1958014a75fe9377e52c8db32553f352",
+   "product": "https://www.adafruit.com/product/5295"
+  },
+  {
+   "id": "ada_5628",
+   "title": "小型アナログスティック (Joy-Con形)",
+   "sku": "5628",
+   "kind": "操作部品",
+   "size_mm": [
+    23.940000534057617,
+    22.239999771118164,
+    16.18000030517578
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5628.stl",
+   "color_3mf": "Adafruit/3MF/ada_5628.3mf",
+   "image": "Adafruit/画像/ada_5628.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5628%20Mini%20Joycon%20Thumbstick/5628%20Mini%20Joycon%20Thumbstick.step",
+   "original_path": "5628 Mini Joycon Thumbstick/5628 Mini Joycon Thumbstick.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "c071efbae1e0893f4a60c184a5d37e57e729f08d",
+   "product": "https://www.adafruit.com/product/5628"
+  },
+  {
+   "id": "ada_471",
+   "title": "アーケードボタン 30mm",
+   "sku": "471",
+   "kind": "操作部品",
+   "size_mm": [
+    34.400001525878906,
+    33.849998474121094,
+    42.400001525878906
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_471.stl",
+   "color_3mf": "Adafruit/3MF/ada_471.3mf",
+   "image": "Adafruit/画像/ada_471.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/471%20Arcade%20Button%2030mm/471%20Arcade%20Button%2030mm.step",
+   "original_path": "471 Arcade Button 30mm/471 Arcade Button 30mm.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "4feaf66152e1ff4d8c5fe188b6b3192c45472045",
+   "product": "https://www.adafruit.com/product/471"
+  },
+  {
+   "id": "ada_2643",
+   "title": "NeoPixel Ring 12",
+   "sku": "2643",
+   "kind": "表示・LED",
+   "size_mm": [
+    36.81999969482422,
+    36.810001373291016,
+    2.9700000286102295
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_2643.stl",
+   "color_3mf": "Adafruit/3MF/ada_2643.3mf",
+   "image": "Adafruit/画像/ada_2643.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/2643%20NeoPixel%20Ring%2012/2643%20NeoPixel%20Ring%2012.step",
+   "original_path": "2643 NeoPixel Ring 12/2643 NeoPixel Ring 12.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "2dbf3fc47b8378b263e9e6c812b6584b64c1b9a3",
+   "product": "https://www.adafruit.com/product/2643"
+  },
+  {
+   "id": "ada_1463",
+   "title": "NeoPixel Ring 16",
+   "sku": "1463",
+   "kind": "表示・LED",
+   "size_mm": [
+    44.43000030517578,
+    44.439998626708984,
+    3.299999952316284
+   ],
+   "note": "公式の色が1色だけなので、基板とLEDを色分けしました",
+   "stl": "Adafruit/STL/ada_1463.stl",
+   "color_3mf": "Adafruit/3MF/ada_1463.3mf",
+   "image": "Adafruit/画像/ada_1463.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/1463%2016x%20NeoPixel%20Ring/1463%2016x%20NeoPixel%20Ring.step",
+   "original_path": "1463 16x NeoPixel Ring/1463 16x NeoPixel Ring.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "7cfa8ccea29281a33b5e6f2615c26de9a51b604c",
+   "product": "https://www.adafruit.com/product/1463"
+  },
+  {
+   "id": "ada_1586",
+   "title": "NeoPixel Ring 24",
+   "sku": "1586",
+   "kind": "表示・LED",
+   "size_mm": [
+    65.5199966430664,
+    65.5199966430664,
+    2.9700000286102295
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_1586.stl",
+   "color_3mf": "Adafruit/3MF/ada_1586.3mf",
+   "image": "Adafruit/画像/ada_1586.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/1586%20NeoPixel%20Ring%2024x/24x%20NeoPixel%20Ring%201586.step",
+   "original_path": "1586 NeoPixel Ring 24x/24x NeoPixel Ring 1586.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "57dc77877b7efeaed72144f47cb9edf3033824d8",
+   "product": "https://www.adafruit.com/product/1586"
+  },
+  {
+   "id": "ada_2226",
+   "title": "NeoPixel Jewel 7",
+   "sku": "2226",
+   "kind": "表示・LED",
+   "size_mm": [
+    23.0,
+    23.0,
+    2.5
+   ],
+   "note": "公式の色が1色だけなので、基板とLEDを色分けしました",
+   "stl": "Adafruit/STL/ada_2226.stl",
+   "color_3mf": "Adafruit/3MF/ada_2226.3mf",
+   "image": "Adafruit/画像/ada_2226.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/2226%20NeoPixel%20Jewel/2226%20NeoPixel%20Jewel.step",
+   "original_path": "2226 NeoPixel Jewel/2226 NeoPixel Jewel.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "18956cdcc3675c389b5e5d51a1a50ba3fdcc15f2",
+   "product": "https://www.adafruit.com/product/2226"
+  },
+  {
+   "id": "ada_1426",
+   "title": "NeoPixel Stick 8",
+   "sku": "1426",
+   "kind": "表示・LED",
+   "size_mm": [
+    50.79999923706055,
+    10.15999984741211,
+    2.5999999046325684
+   ],
+   "note": "公式の色が1色だけなので、基板とLEDを色分けしました",
+   "stl": "Adafruit/STL/ada_1426.stl",
+   "color_3mf": "Adafruit/3MF/ada_1426.3mf",
+   "image": "Adafruit/画像/ada_1426.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/1426%208x%20NeoPixel%20Stick/1426%208x%20NeoPixel%20Stick.step",
+   "original_path": "1426 8x NeoPixel Stick/1426 8x NeoPixel Stick.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "7d01cfa7a4bb1495964542b31d05b5a4b06ebad4",
+   "product": "https://www.adafruit.com/product/1426"
+  },
+  {
+   "id": "ada_1487",
+   "title": "NeoPixel NeoMatrix 8x8",
+   "sku": "1487",
+   "kind": "表示・LED",
+   "size_mm": [
+    71.12000274658203,
+    71.12000274658203,
+    2.9700000286102295
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_1487.stl",
+   "color_3mf": "Adafruit/3MF/ada_1487.3mf",
+   "image": "Adafruit/画像/ada_1487.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/1487%20NeoMatrix%208x8/1487%20NeoMatrix%208x8.step",
+   "original_path": "1487 NeoMatrix 8x8/1487 NeoMatrix 8x8.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "da14028ca3ebad0679537c9e8f48942a303bc792",
+   "product": "https://www.adafruit.com/product/1487"
+  },
+  {
+   "id": "ada_938",
+   "title": "有機EL 1.3インチ 128x64",
+   "sku": "938",
+   "kind": "表示・LED",
+   "size_mm": [
+    35.560001373291016,
+    33.0,
+    6.53000020980835
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_938.stl",
+   "color_3mf": "Adafruit/3MF/ada_938.3mf",
+   "image": "Adafruit/画像/ada_938.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/938%20Mono%20128x64%20OLED%20Stemma/938%20Mono%20128x64%20OLED%20Stemma.step",
+   "original_path": "938 Mono 128x64 OLED Stemma/938 Mono 128x64 OLED Stemma.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "99f329e0051aedee7da75708f832f6abb5d6fd28",
+   "product": "https://www.adafruit.com/product/938"
+  },
+  {
+   "id": "ada_4313",
+   "title": "1.3インチ TFT液晶 240x240",
+   "sku": "4313",
+   "kind": "表示・LED",
+   "size_mm": [
+    35.560001373291016,
+    38.060001373291016,
+    4.909999847412109
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4313.stl",
+   "color_3mf": "Adafruit/3MF/ada_4313.3mf",
+   "image": "Adafruit/画像/ada_4313.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4313%201.3in%20TFT%20IPS%20Display/4313%201.3in-TFT-IPS-Display.step",
+   "original_path": "4313 1.3in TFT IPS Display/4313 1.3in-TFT-IPS-Display.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "05281008c7a91f069a49ecdac55bb2fea1fc1282",
+   "product": "https://www.adafruit.com/product/4313"
+  },
+  {
+   "id": "ada_4311",
+   "title": "2.0インチ TFT液晶 320x240",
+   "sku": "4311",
+   "kind": "表示・LED",
+   "size_mm": [
+    35.560001373291016,
+    59.060001373291016,
+    6.079999923706055
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4311.stl",
+   "color_3mf": "Adafruit/3MF/ada_4311.3mf",
+   "image": "Adafruit/画像/ada_4311.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4311%202in%20TFT%20IPS%20Display/4311%202in%20TFT%20IPS%20Display.step",
+   "original_path": "4311 2in TFT IPS Display/4311 2in TFT IPS Display.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "9b109d96dff4d1a7c38df90d29e95dd3d9ecb214",
+   "product": "https://www.adafruit.com/product/4311"
+  },
+  {
+   "id": "ada_4383",
+   "title": "1.14インチ TFT液晶 240x135",
+   "sku": "4383",
+   "kind": "表示・LED",
+   "size_mm": [
+    31.770000457763672,
+    27.790000915527344,
+    4.539999961853027
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_4383.stl",
+   "color_3mf": "Adafruit/3MF/ada_4383.3mf",
+   "image": "Adafruit/画像/ada_4383.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4383%201.14in%20TFT%20Display/4383%201.14in%20TFT%20Display.step",
+   "original_path": "4383 1.14in TFT Display/4383 1.14in TFT Display.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "a184c715e7d638c474c2030675052567e5b25758",
+   "product": "https://www.adafruit.com/product/4383"
+  },
+  {
+   "id": "ada_6178",
+   "title": "1.28インチ 円形TFT液晶 240x240",
+   "sku": "6178",
+   "kind": "表示・LED",
+   "size_mm": [
+    36.040000915527344,
+    42.15999984741211,
+    5.210000038146973
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_6178.stl",
+   "color_3mf": "Adafruit/3MF/ada_6178.3mf",
+   "image": "Adafruit/画像/ada_6178.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/6178%201.28in%20Round%20TFT/6178%201.28in%20Round%20TFT.step",
+   "original_path": "6178 1.28in Round TFT/6178 1.28in Round TFT.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "66f39106daee442a08a0b5f994fe7cbfb830bd64",
+   "product": "https://www.adafruit.com/product/6178"
+  },
+  {
+   "id": "ada_324",
+   "title": "ステッピングモーター NEMA-17",
+   "sku": "324",
+   "kind": "モーター",
+   "size_mm": [
+    42.29999923706055,
+    42.29999923706055,
+    55.0
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_324.stl",
+   "color_3mf": "Adafruit/3MF/ada_324.3mf",
+   "image": "Adafruit/画像/ada_324.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/324%20NEMA-17%20Stepper%20Motor/324%20NEMA-17%20Stepper%20Motor.step",
+   "original_path": "324 NEMA-17 Stepper Motor/324 NEMA-17 Stepper Motor.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "12a4efeb62c3f5bf8993e338d951972bd9e0a1d0",
+   "product": "https://www.adafruit.com/product/324"
+  },
+  {
+   "id": "ada_5691",
+   "title": "Feather ESP32-S3 Reverse TFT",
+   "sku": "5691",
+   "kind": "マイコンボード",
+   "size_mm": [
+    52.0099983215332,
+    22.860000610351562,
+    8.270000457763672
+   ],
+   "note": "画面のある面を上にしています",
+   "stl": "Adafruit/STL/ada_5691.stl",
+   "color_3mf": "Adafruit/3MF/ada_5691.3mf",
+   "image": "Adafruit/画像/ada_5691.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5691%20Feather%20ESP32%20S3%20Reverse%20TFT/5691%20ESP32%20S3%20Reverse%20TFT%20Feather.step",
+   "original_path": "5691 Feather ESP32 S3 Reverse TFT/5691 ESP32 S3 Reverse TFT Feather.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "783df0f1ead3849fd7a712b27a4e9361881c3f8f",
+   "product": "https://www.adafruit.com/product/5691"
+  },
+  {
+   "id": "ada_4440",
+   "title": "有機EL 0.91インチ 128x32",
+   "sku": "4440",
+   "kind": "表示・LED",
+   "size_mm": [
+    34.06999969482422,
+    21.59000015258789,
+    5.489999771118164
+   ],
+   "note": "画面のある面を上にしています",
+   "stl": "Adafruit/STL/ada_4440.stl",
+   "color_3mf": "Adafruit/3MF/ada_4440.3mf",
+   "image": "Adafruit/画像/ada_4440.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/4440%200.91%20OLED%20I2C%20Display/4440%200.91%20OLED%20I2C%20Display.step",
+   "original_path": "4440 0.91 OLED I2C Display/4440 0.91 OLED I2C Display.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "e82ac78580376c00756d2e2ddb25395cbd340815",
+   "product": "https://www.adafruit.com/product/4440"
+  },
+  {
+   "id": "ada_5889",
+   "title": "ItsyBitsy ESP32",
+   "sku": "5889",
+   "kind": "マイコンボード",
+   "size_mm": [
+    36.11000061035156,
+    17.780000686645508,
+    7.389999866485596
+   ],
+   "note": "",
+   "stl": "Adafruit/STL/ada_5889.stl",
+   "color_3mf": "Adafruit/3MF/ada_5889.3mf",
+   "image": "Adafruit/画像/ada_5889.jpg",
+   "original": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/0be074c1c4855bdb660f1d18809d5897756d6f3c/5889%20ItsyBitsy%20ESP32/5889%20ItsyBitsy%20ESP32.step",
+   "original_path": "5889 ItsyBitsy ESP32/5889 ItsyBitsy ESP32.step",
+   "original_commit": "0be074c1c4855bdb660f1d18809d5897756d6f3c",
+   "original_git_blob": "769b99ff09cd36faf782f63662f2df4dd8ab4358",
+   "product": "https://www.adafruit.com/product/5889"
+  }
+ ]
+}

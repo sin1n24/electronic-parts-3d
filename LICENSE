@@ -7,3 +7,11 @@ https://creativecommons.org/licenses/by/4.0/legalcode
 Exception: the M5Stack/ folder is taken from https://github.com/m5stack/M5_Hardware and is licensed under
 the MIT License, Copyright (c) 2021 M5Stack. See M5Stack/LICENSE.
 The same applies to the files made from it for the catalog: catalog/mesh/m5_* and catalog/thumb/m5_*.
+
+Exception: the Adafruit/ folder is converted from https://github.com/adafruit/Adafruit_CAD_Parts and is licensed
+under the MIT License, Copyright (c) 2016 Adafruit Industries. See Adafruit/LICENSE.
+The same applies to catalog/mesh/ada_* and catalog/thumb/ada_*.
+
+Exception: the Waveshare/ folder is converted from the repositories at https://github.com/waveshareteam and is
+licensed under the Apache License 2.0, Copyright 2026 Waveshare. See Waveshare/LICENSE. The files were modified;
+see Waveshare/README.md. The same applies to catalog/mesh/ws_* and catalog/thumb/ws_*.

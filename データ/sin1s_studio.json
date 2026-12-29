@@ -1,0 +1,130 @@
+{
+ "source": "https://www.switch-science.com/",
+ "license": "CC BY 4.0",
+ "copyright": "sin1's studio",
+ "units": "mm",
+ "parts": [
+  {
+   "id": "sin1_servo3",
+   "title": "M5Stick用 3サーボ基板",
+   "sku": "9473",
+   "kind": "サーボ基板",
+   "size_mm": [
+    22.399999618530273,
+    11.899999618530273,
+    1.6799999475479126
+   ],
+   "note": "基板だけ。ピンヘッダーと電解コンデンサは付いていません",
+   "stl": "sin1s_studio/STL/sin1_servo3.stl",
+   "color_3mf": "sin1s_studio/3MF/sin1_servo3.3mf",
+   "image": "sin1s_studio/画像/sin1_servo3.jpg",
+   "basis": "基板をスキャンした画像から採寸 (±0.2mm 程度)",
+   "product": "https://www.switch-science.com/products/9473",
+   "step": "sin1s_studio/STEP/sin1_servo3.step"
+  },
+  {
+   "id": "sin1_servo4",
+   "title": "M5ATOM用 4サーボ基板",
+   "sku": "9474",
+   "kind": "サーボ基板",
+   "size_mm": [
+    21.079999923706055,
+    22.860000610351562,
+    1.6799999475479126
+   ],
+   "note": "基板だけ。ピンヘッダーと電解コンデンサは付いていません",
+   "stl": "sin1s_studio/STL/sin1_servo4.stl",
+   "color_3mf": "sin1s_studio/3MF/sin1_servo4.3mf",
+   "image": "sin1s_studio/画像/sin1_servo4.jpg",
+   "basis": "寸法図の値",
+   "product": "https://www.switch-science.com/products/9474",
+   "step": "sin1s_studio/STEP/sin1_servo4.step"
+  },
+  {
+   "id": "sin1_servo5",
+   "title": "M5Capsule用 5サーボ基板",
+   "sku": "9475",
+   "kind": "サーボ基板",
+   "size_mm": [
+    22.200000762939453,
+    22.899999618530273,
+    1.6799999475479126
+   ],
+   "note": "基板だけ。ピンヘッダー・電解コンデンサ・スイッチは付いていません",
+   "stl": "sin1s_studio/STL/sin1_servo5.stl",
+   "color_3mf": "sin1s_studio/3MF/sin1_servo5.3mf",
+   "image": "sin1s_studio/画像/sin1_servo5.jpg",
+   "basis": "基板をスキャンした画像から採寸 (±0.2mm 程度)",
+   "product": "https://www.switch-science.com/products/9475",
+   "step": "sin1s_studio/STEP/sin1_servo5.step"
+  },
+  {
+   "id": "sin1_servo4_kit",
+   "title": "M5ATOM用 4サーボキット",
+   "sku": "11122",
+   "kind": "サーボ基板",
+   "size_mm": [
+    23.18000030517578,
+    24.959999084472656,
+    22.0
+   ],
+   "note": "組み立てた状態。M5ATOM本体とサーボは入っていません",
+   "stl": "sin1s_studio/STL/sin1_servo4_kit.stl",
+   "color_3mf": "sin1s_studio/3MF/sin1_servo4_kit.3mf",
+   "image": "sin1s_studio/画像/sin1_servo4_kit.jpg",
+   "basis": "基板とケースは寸法図とケースの設計データ。部品の高さと色は目安",
+   "product": "https://www.switch-science.com/products/11122"
+  },
+  {
+   "id": "sin1_servo5_kit",
+   "title": "M5Capsule用 5サーボキット",
+   "sku": "11121",
+   "kind": "サーボ基板",
+   "size_mm": [
+    22.600000381469727,
+    22.899999618530273,
+    21.799999237060547
+   ],
+   "note": "組み立てた状態。M5Capsule本体・サーボ・付属のキャスターは入っていません",
+   "stl": "sin1s_studio/STL/sin1_servo5_kit.stl",
+   "color_3mf": "sin1s_studio/3MF/sin1_servo5_kit.3mf",
+   "image": "sin1s_studio/画像/sin1_servo5_kit.jpg",
+   "basis": "基板はスキャン画像から採寸。部品の高さと色は写真からの目安",
+   "product": "https://www.switch-science.com/products/11121"
+  },
+  {
+   "id": "sin1_joystick",
+   "title": "ジョイスティックコントローラー",
+   "sku": "9520",
+   "kind": "コントローラー",
+   "size_mm": [
+    58.560001373291016,
+    44.36000061035156,
+    71.41999816894531
+   ],
+   "note": "組み立てた状態。AtomS3などの本体は入っていません。組み立てキット (9521) も同じ形です",
+   "stl": "sin1s_studio/STL/sin1_joystick.stl",
+   "color_3mf": "sin1s_studio/3MF/sin1_joystick.3mf",
+   "image": "sin1s_studio/画像/sin1_joystick.jpg",
+   "basis": "基板とケースは設計データ。電子部品はデータシートから作った形",
+   "product": "https://www.switch-science.com/products/9520"
+  },
+  {
+   "id": "sin1_joystick_pcb",
+   "title": "ジョイスティック基板",
+   "sku": "9522",
+   "kind": "コントローラー",
+   "size_mm": [
+    55.560001373291016,
+    32.380001068115234,
+    1.659999966621399
+   ],
+   "note": "基板だけ",
+   "stl": "sin1s_studio/STL/sin1_joystick_pcb.stl",
+   "color_3mf": "sin1s_studio/3MF/sin1_joystick_pcb.3mf",
+   "image": "sin1s_studio/画像/sin1_joystick_pcb.jpg",
+   "basis": "基板の設計データ",
+   "product": "https://www.switch-science.com/products/9522"
+  }
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "source": "https://github.com/waveshareteam",
+ "retrieved": "2026-12-29",
+ "license": "Apache-2.0",
+ "copyright": "Copyright 2026 Waveshare",
+ "changes": "STEPを三角形の形に変換し、向きと原点をそろえた。いちばん長い辺が1.7mm未満の小さな部品は同じ大きさの箱に置き換え、0.35mm未満の物は省いた。ほかの形と大きさは変えていない (曲面は細かい平面で近似)",
+ "units": "mm",
+ "parts": [
+  {
+   "id": "ws_esp32_c3_lcd_1_47",
+   "title": "ESP32-C3-LCD-1.47",
+   "sku": "ESP32-C3-LCD-1.47",
+   "kind": "マイコンボード",
+   "size_mm": [
+    22.719999313354492,
+    37.59000015258789,
+    8.350000381469727
+   ],
+   "note": "公式ファイルの中の名前は ESP32-C6-LCD-1.47。基板の部品が実物と違うことがあります",
+   "stl": "Waveshare/STL/ws_esp32_c3_lcd_1_47.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_c3_lcd_1_47.3mf",
+   "image": "Waveshare/画像/ws_esp32_c3_lcd_1_47.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-C3-LCD-1.47/blob/a62da5a5c5dfdc1f2b2c8fe37283aa784f47cbab/schematic/ESP32-C3-LCD-1.47.stp",
+   "original_path": "schematic/ESP32-C3-LCD-1.47.stp",
+   "original_commit": "a62da5a5c5dfdc1f2b2c8fe37283aa784f47cbab",
+   "original_git_blob": "2e509495afdcdfd4240c1fa7840d0bd2b1075a29"
+  },
+  {
+   "id": "ws_esp32_c5_lcd_1_47",
+   "title": "ESP32-C5-LCD-1.47",
+   "sku": "ESP32-C5-LCD-1.47",
+   "kind": "マイコンボード",
+   "size_mm": [
+    22.610000610351562,
+    37.70000076293945,
+    8.649999618530273
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_c5_lcd_1_47.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_c5_lcd_1_47.3mf",
+   "image": "Waveshare/画像/ws_esp32_c5_lcd_1_47.jpg",
+   "original": "https://github.com/waveshareteam/esp32-c5-lcd-1.47/blob/acf81d83f8cc580fb8bc4f3f13e7332ab6b1332d/hardware/dimensions/esp32_c5_lcd_1_47_3d_drawing.stp",
+   "original_path": "hardware/dimensions/esp32_c5_lcd_1_47_3d_drawing.stp",
+   "original_commit": "acf81d83f8cc580fb8bc4f3f13e7332ab6b1332d",
+   "original_git_blob": "81fff9cbc2dcea386ef9d161c6002a6152500c7e"
+  },
+  {
+   "id": "ws_esp32_c5_touch_lcd_2_73",
+   "title": "ESP32-C5-Touch-LCD-2.73",
+   "sku": "ESP32-C5-Touch-LCD-2.73",
+   "kind": "マイコンボード",
+   "size_mm": [
+    68.0,
+    69.1500015258789,
+    14.300000190734863
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_c5_touch_lcd_2_73.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_c5_touch_lcd_2_73.3mf",
+   "image": "Waveshare/画像/ws_esp32_c5_touch_lcd_2_73.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-C5-Touch-LCD-2.73/blob/0c1d5e3052ec6c5a78ccd085eeaaca017721e30e/hardware/mechanical/ESP32-C5-Touch-LCD-2.73.stp",
+   "original_path": "hardware/mechanical/ESP32-C5-Touch-LCD-2.73.stp",
+   "original_commit": "0c1d5e3052ec6c5a78ccd085eeaaca017721e30e",
+   "original_git_blob": "c4258f4b934708440544ceadaaaef4c2249e60f1"
+  },
+  {
+   "id": "ws_esp32_c5_touch_lcd_2_8",
+   "title": "ESP32-C5-Touch-LCD-2.8",
+   "sku": "ESP32-C5-Touch-LCD-2.8",
+   "kind": "マイコンボード",
+   "size_mm": [
+    50.540000915527344,
+    73.05999755859375,
+    10.199999809265137
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_c5_touch_lcd_2_8.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_c5_touch_lcd_2_8.3mf",
+   "image": "Waveshare/画像/ws_esp32_c5_touch_lcd_2_8.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-C5-Touch-LCD-2.8/blob/0196dcb7e601d6faa1c33785a71f6b0c35b532e6/hardware/mechanical/ESP32-C5-Touch-LCD-2.8.stp",
+   "original_path": "hardware/mechanical/ESP32-C5-Touch-LCD-2.8.stp",
+   "original_commit": "0196dcb7e601d6faa1c33785a71f6b0c35b532e6",
+   "original_git_blob": "9e161e648793a48d0c997a979440189a3fe09d31"
+  },
+  {
+   "id": "ws_esp32_c5_touch_lcd_3_5",
+   "title": "ESP32-C5-Touch-LCD-3.5",
+   "sku": "ESP32-C5-Touch-LCD-3.5",
+   "kind": "マイコンボード",
+   "size_mm": [
+    61.0,
+    92.44000244140625,
+    13.399999618530273
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_c5_touch_lcd_3_5.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_c5_touch_lcd_3_5.3mf",
+   "image": "Waveshare/画像/ws_esp32_c5_touch_lcd_3_5.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-C5-Touch-LCD-3.5/blob/a39067a9b897f54c2b8dccb597542caa4e826349/hardware/mechanical/ESP32-C5-Touch-LCD-3.5-STP.stp",
+   "original_path": "hardware/mechanical/ESP32-C5-Touch-LCD-3.5-STP.stp",
+   "original_commit": "a39067a9b897f54c2b8dccb597542caa4e826349",
+   "original_git_blob": "6950dd952da76a2bfae07859fc8a11b374aa2fc4"
+  },
+  {
+   "id": "ws_esp32_c5_zero",
+   "title": "ESP32-C5-Zero",
+   "sku": "ESP32-C5-Zero",
+   "kind": "マイコンボード",
+   "size_mm": [
+    18.020000457763672,
+    29.260000228881836,
+    4.849999904632568
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_c5_zero.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_c5_zero.3mf",
+   "image": "Waveshare/画像/ws_esp32_c5_zero.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-C5-Zero/blob/0dc2567a87741639be311ff0d4a60f588f63b58f/hardware/dimensions/esp32-c5-Zero-3D.stp",
+   "original_path": "hardware/dimensions/esp32-c5-Zero-3D.stp",
+   "original_commit": "0dc2567a87741639be311ff0d4a60f588f63b58f",
+   "original_git_blob": "39f29998a5f558cf3bed8cb9e36bbfdab0ac9b12"
+  },
+  {
+   "id": "ws_esp32_c6_touch_amoled_1_64",
+   "title": "ESP32-C6-Touch-AMOLED-1.64",
+   "sku": "ESP32-C6-Touch-AMOLED-1.64",
+   "kind": "マイコンボード",
+   "size_mm": [
+    29.1200008392334,
+    44.25,
+    9.600000381469727
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_c6_touch_amoled_1_64.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_c6_touch_amoled_1_64.3mf",
+   "image": "Waveshare/画像/ws_esp32_c6_touch_amoled_1_64.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-C6-Touch-AMOLED-1.64/blob/767236965d0c54eaab94a4e05313cd894a389e24/hardware/dimensions/esp32-c6-touch-amoled-1_64.stp",
+   "original_path": "hardware/dimensions/esp32-c6-touch-amoled-1_64.stp",
+   "original_commit": "767236965d0c54eaab94a4e05313cd894a389e24",
+   "original_git_blob": "e0605d900ee8e2c4f0005b6476e977b6c546dce3"
+  },
+  {
+   "id": "ws_esp32_p4_wifi6_touch_lcd_5",
+   "title": "ESP32-P4-WIFI6-Touch-LCD-5",
+   "sku": "ESP32-P4-WIFI6-Touch-LCD-5",
+   "kind": "マイコンボード",
+   "size_mm": [
+    70.69999694824219,
+    126.9000015258789,
+    12.800000190734863
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_p4_wifi6_touch_lcd_5.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_p4_wifi6_touch_lcd_5.3mf",
+   "image": "Waveshare/画像/ws_esp32_p4_wifi6_touch_lcd_5.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-P4-WIFI6-Touch-LCD-5/blob/3c7ec3151348d3cff08bf396617ce47b79a92400/hardware/mechanical/ESP32-P4-WIFI6-Touch-LCD-5_3d-20260812.stp",
+   "original_path": "hardware/mechanical/ESP32-P4-WIFI6-Touch-LCD-5_3d-20260812.stp",
+   "original_commit": "3c7ec3151348d3cff08bf396617ce47b79a92400",
+   "original_git_blob": "c76d3c4d8fe9d914bf6a302c97f26367b8cdc491"
+  },
+  {
+   "id": "ws_esp32_s3_lr1121_xf",
+   "title": "ESP32-S3-LR1121-XF",
+   "sku": "ESP32-S3-LR1121-XF",
+   "kind": "マイコンボード",
+   "size_mm": [
+    21.020000457763672,
+    41.02000045776367,
+    2.369999885559082
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_s3_lr1121_xf.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_s3_lr1121_xf.3mf",
+   "image": "Waveshare/画像/ws_esp32_s3_lr1121_xf.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-S3-LR1121-XF/blob/1a3b6989b65a709dde52f1005d8665820b984654/hardware/dimensions/ESP32-S3-LR1121-XF.step",
+   "original_path": "hardware/dimensions/ESP32-S3-LR1121-XF.step",
+   "original_commit": "1a3b6989b65a709dde52f1005d8665820b984654",
+   "original_git_blob": "7ca899fd534432b6bd787f1df892155441fce7ef"
+  },
+  {
+   "id": "ws_esp32_s3_lr1121_epaper_2_13",
+   "title": "ESP32-S3-LR1121-ePaper-2.13",
+   "sku": "ESP32-S3-LR1121-ePaper-2.13",
+   "kind": "マイコンボード",
+   "size_mm": [
+    32.400001525878906,
+    63.939998626708984,
+    15.899999618530273
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_s3_lr1121_epaper_2_13.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_s3_lr1121_epaper_2_13.3mf",
+   "image": "Waveshare/画像/ws_esp32_s3_lr1121_epaper_2_13.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.13/blob/2c01da0cac34c735cf67994908b1f89d9e585981/hardware/mechanical/ESP32-S3-LR1121-ePaper-2.13_20261016.stp",
+   "original_path": "hardware/mechanical/ESP32-S3-LR1121-ePaper-2.13_20261016.stp",
+   "original_commit": "2c01da0cac34c735cf67994908b1f89d9e585981",
+   "original_git_blob": "d276856c9d53c88c2bf5cacbcd963a0efe0b2b59"
+  },
+  {
+   "id": "ws_esp32_s3_rlcd_4_2",
+   "title": "ESP32-S3-RLCD-4.2",
+   "sku": "ESP32-S3-RLCD-4.2",
+   "kind": "マイコンボード",
+   "size_mm": [
+    78.80000305175781,
+    100.0,
+    66.9800033569336
+   ],
+   "note": "スタンドが付いた状態。公式では RLCD-4.2B と Touch-RLCD-4.2B にも同じ形のデータが使われています",
+   "stl": "Waveshare/STL/ws_esp32_s3_rlcd_4_2.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_s3_rlcd_4_2.3mf",
+   "image": "Waveshare/画像/ws_esp32_s3_rlcd_4_2.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-S3-RLCD-4.2/blob/f7ba4c49773d4a285491916a797783b82cb8ef6f/hardware/mechanical/ESP32-S3-RLCD-4.2B/ESP32-S3-RLCD-4_2B.stp",
+   "original_path": "hardware/mechanical/ESP32-S3-RLCD-4.2B/ESP32-S3-RLCD-4_2B.stp",
+   "original_commit": "f7ba4c49773d4a285491916a797783b82cb8ef6f",
+   "original_git_blob": "6ea2a890b511df0ea445928fafab512f6f198222"
+  },
+  {
+   "id": "ws_esp32_s3_touch_amoled_1_43",
+   "title": "ESP32-S3-Touch-AMOLED-1.43",
+   "sku": "ESP32-S3-Touch-AMOLED-1.43",
+   "kind": "マイコンボード",
+   "size_mm": [
+    46.0,
+    46.0,
+    10.699999809265137
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_s3_touch_amoled_1_43.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_s3_touch_amoled_1_43.3mf",
+   "image": "Waveshare/画像/ws_esp32_s3_touch_amoled_1_43.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.43/blob/39154b69667ae35597c326768c9811de727f7e3f/hardware/mechanical/ESP32-S3-Touch-AMOLED-1_43.stp",
+   "original_path": "hardware/mechanical/ESP32-S3-Touch-AMOLED-1_43.stp",
+   "original_commit": "39154b69667ae35597c326768c9811de727f7e3f",
+   "original_git_blob": "3020b28f80e769924a24138151b3f028b9e6b25b"
+  },
+  {
+   "id": "ws_esp32_s3_touch_lcd_3_5",
+   "title": "ESP32-S3-Touch-LCD-3.5",
+   "sku": "ESP32-S3-Touch-LCD-3.5",
+   "kind": "マイコンボード",
+   "size_mm": [
+    61.0,
+    92.44000244140625,
+    13.399999618530273
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_s3_touch_lcd_3_5.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_s3_touch_lcd_3_5.3mf",
+   "image": "Waveshare/画像/ws_esp32_s3_touch_lcd_3_5.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-3.5/blob/c7dc9f7877ae7533a2a2d71d1ad37fb1d87d01e6/hardware/mechanical/ESP32-S3-Touch-LCD-3_5.stp",
+   "original_path": "hardware/mechanical/ESP32-S3-Touch-LCD-3_5.stp",
+   "original_commit": "c7dc9f7877ae7533a2a2d71d1ad37fb1d87d01e6",
+   "original_git_blob": "1ff5e3fc3e378eed5fc3b3a64952b9b989ec7802"
+  },
+  {
+   "id": "ws_esp32_s3_touch_lcd_3_5b",
+   "title": "ESP32-S3-Touch-LCD-3.5B",
+   "sku": "ESP32-S3-Touch-LCD-3.5B",
+   "kind": "マイコンボード",
+   "size_mm": [
+    61.0,
+    92.44000244140625,
+    13.399999618530273
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_s3_touch_lcd_3_5b.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_s3_touch_lcd_3_5b.3mf",
+   "image": "Waveshare/画像/ws_esp32_s3_touch_lcd_3_5b.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-3.5B/blob/3698bcafe6f6b331e45cd8a0d9d350ccc4e4f749/hardware/mechanical/ESP32-S3-Touch-LCD-3_5B.stp",
+   "original_path": "hardware/mechanical/ESP32-S3-Touch-LCD-3_5B.stp",
+   "original_commit": "3698bcafe6f6b331e45cd8a0d9d350ccc4e4f749",
+   "original_git_blob": "94b4a3c76e3af37c0f6a3f8a9e03169f279a48e7"
+  },
+  {
+   "id": "ws_esp32_s3_touch_lcd_4_3",
+   "title": "ESP32-S3-Touch-LCD-4.3",
+   "sku": "ESP32-S3-Touch-LCD-4.3",
+   "kind": "マイコンボード",
+   "size_mm": [
+    106.0999984741211,
+    68.26000213623047,
+    16.899999618530273
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_s3_touch_lcd_4_3.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_s3_touch_lcd_4_3.3mf",
+   "image": "Waveshare/画像/ws_esp32_s3_touch_lcd_4_3.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-4.3/blob/a15f116bd50d2ddd22d30c256780596679fcf788/hardware/dimensions/esp32-s3-touch-lcd-4_3.stp",
+   "original_path": "hardware/dimensions/esp32-s3-touch-lcd-4_3.stp",
+   "original_commit": "a15f116bd50d2ddd22d30c256780596679fcf788",
+   "original_git_blob": "7ea83249b4ea467a911e01ffd24762378d34c458"
+  },
+  {
+   "id": "ws_esp32_s3_touch_lcd_4_3b",
+   "title": "ESP32-S3-Touch-LCD-4.3B",
+   "sku": "ESP32-S3-Touch-LCD-4.3B",
+   "kind": "マイコンボード",
+   "size_mm": [
+    112.4000015258789,
+    75.0999984741211,
+    17.3700008392334
+   ],
+   "note": "ケースは入っていません",
+   "stl": "Waveshare/STL/ws_esp32_s3_touch_lcd_4_3b.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_s3_touch_lcd_4_3b.3mf",
+   "image": "Waveshare/画像/ws_esp32_s3_touch_lcd_4_3b.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-4.3B/blob/9e1e8e301af49825c53a3e31cdd446d66467d1eb/hardware/dimensions/ESP32-S3-Touch-LCD-4_3-B.stp",
+   "original_path": "hardware/dimensions/ESP32-S3-Touch-LCD-4_3-B.stp",
+   "original_commit": "9e1e8e301af49825c53a3e31cdd446d66467d1eb",
+   "original_git_blob": "3efba1eabdd906051fbdb68fa821e6f9b05ad847"
+  },
+  {
+   "id": "ws_esp32_s3_touch_lcd_4_3c",
+   "title": "ESP32-S3-Touch-LCD-4.3C",
+   "sku": "ESP32-S3-Touch-LCD-4.3C",
+   "kind": "マイコンボード",
+   "size_mm": [
+    112.4000015258789,
+    75.0999984741211,
+    17.200000762939453
+   ],
+   "note": "ケースは入っていません",
+   "stl": "Waveshare/STL/ws_esp32_s3_touch_lcd_4_3c.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_s3_touch_lcd_4_3c.3mf",
+   "image": "Waveshare/画像/ws_esp32_s3_touch_lcd_4_3c.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-4.3C/blob/d3ad4603483d41fe08b2227ba57ebb3cb6b1e027/hardware/dimensions/ESP32-S3-Touch-LCD-4.3C-3D.stp",
+   "original_path": "hardware/dimensions/ESP32-S3-Touch-LCD-4.3C-3D.stp",
+   "original_commit": "d3ad4603483d41fe08b2227ba57ebb3cb6b1e027",
+   "original_git_blob": "bfd18852b201a67d2e3279582430ff96416a9e24"
+  },
+  {
+   "id": "ws_esp32_s3_touch_lcd_5",
+   "title": "ESP32-S3-Touch-LCD-5",
+   "sku": "ESP32-S3-Touch-LCD-5",
+   "kind": "マイコンボード",
+   "size_mm": [
+    127.69999694824219,
+    87.44999694824219,
+    17.0
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_s3_touch_lcd_5.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_s3_touch_lcd_5.3mf",
+   "image": "Waveshare/画像/ws_esp32_s3_touch_lcd_5.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-5/blob/77252e5ebd2f1ff9b06e22d8693903c960652669/hardware/dimensions/ESP32-S3-Touch-LCD-5_asm.stp",
+   "original_path": "hardware/dimensions/ESP32-S3-Touch-LCD-5_asm.stp",
+   "original_commit": "77252e5ebd2f1ff9b06e22d8693903c960652669",
+   "original_git_blob": "bb10a93a071f32f77c565b9b966bb597247a9097"
+  },
+  {
+   "id": "ws_esp32_s3_touch_lcd_7",
+   "title": "ESP32-S3-Touch-LCD-7",
+   "sku": "ESP32-S3-Touch-LCD-7",
+   "kind": "マイコンボード",
+   "size_mm": [
+    165.39999389648438,
+    98.70999908447266,
+    16.200000762939453
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_s3_touch_lcd_7.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_s3_touch_lcd_7.3mf",
+   "image": "Waveshare/画像/ws_esp32_s3_touch_lcd_7.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-7/blob/067da21f8a7f0db5855fb433a385e29b7de16edd/hardware/dimensions/ESP32-S3-LCD-7.stp",
+   "original_path": "hardware/dimensions/ESP32-S3-LCD-7.stp",
+   "original_commit": "067da21f8a7f0db5855fb433a385e29b7de16edd",
+   "original_git_blob": "44b39fb1d67b5809a9e71a19b0e881f26c30fc3c"
+  },
+  {
+   "id": "ws_esp32_s3_touch_lcd_7b",
+   "title": "ESP32-S3-Touch-LCD-7B",
+   "sku": "ESP32-S3-Touch-LCD-7B",
+   "kind": "マイコンボード",
+   "size_mm": [
+    192.9600067138672,
+    110.76000213623047,
+    18.399999618530273
+   ],
+   "note": "",
+   "stl": "Waveshare/STL/ws_esp32_s3_touch_lcd_7b.stl",
+   "color_3mf": "Waveshare/3MF/ws_esp32_s3_touch_lcd_7b.3mf",
+   "image": "Waveshare/画像/ws_esp32_s3_touch_lcd_7b.jpg",
+   "original": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-7B/blob/1317c3ccedd396a72944b5cd5be9363dde8c047c/hardware/dimensions/ESP32-S3-Touch-LCD-7B.stp",
+   "original_path": "hardware/dimensions/ESP32-S3-Touch-LCD-7B.stp",
+   "original_commit": "1317c3ccedd396a72944b5cd5be9363dde8c047c",
+   "original_git_blob": "4dd6be92d07fbaee90cc5aed37d72bdfc70e2a90"
+  }
+ ]
+}
