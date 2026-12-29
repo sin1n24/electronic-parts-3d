@@ -15,3 +15,8 @@ The same applies to catalog/mesh/ada_* and catalog/thumb/ada_*.
 Exception: the Waveshare/ folder is converted from the repositories at https://github.com/waveshareteam and is
 licensed under the Apache License 2.0, Copyright 2026 Waveshare. See Waveshare/LICENSE. The files were modified;
 see Waveshare/README.md. The same applies to catalog/mesh/ws_* and catalog/thumb/ws_*.
+
+Exception: the Espressif/ folder is adapted from https://github.com/espressif/kicad-libraries by Espressif Systems and
+is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0), with the
+exception stated in Espressif/LICENSE. https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Adapted versions must be shared under the same license. The same applies to catalog/mesh/esp_* and catalog/thumb/esp_*.

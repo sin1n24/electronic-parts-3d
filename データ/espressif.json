@@ -1,0 +1,677 @@
+{
+ "source": "https://github.com/espressif/kicad-libraries",
+ "commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+ "retrieved": "2026-12-29",
+ "license": "CC BY-SA 4.0",
+ "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+ "copyright": "Espressif Systems (espressif/kicad-libraries)",
+ "changes": "STEPを三角形の形に変換し、向きと原点をそろえた。金属のふたを銀色、基板を黒に変えた。形と大きさは変えていない (曲面は細かい平面で近似)",
+ "units": "mm",
+ "parts": [
+  {
+   "id": "esp_esp32_c3_mini_1",
+   "title": "ESP32-C3-MINI-1",
+   "sku": "ESP32-C3-MINI-1",
+   "kind": "無線モジュール",
+   "size_mm": [
+    13.199999809265137,
+    16.600000381469727,
+    2.4000000953674316
+   ],
+   "note": "公式では ESP32-H2-MINI-1 にも同じファイルが使われています",
+   "stl": "Espressif/STL/esp_esp32_c3_mini_1.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_c3_mini_1.3mf",
+   "image": "Espressif/画像/esp_esp32_c3_mini_1.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-C3-MINI-1.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-C3-MINI-1.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "6aa9d3af806809f8b40636bfcdaf1c49c2162709"
+  },
+  {
+   "id": "esp_esp32_c3_mini_1u",
+   "title": "ESP32-C3-MINI-1U",
+   "sku": "ESP32-C3-MINI-1U",
+   "kind": "無線モジュール",
+   "size_mm": [
+    13.199999809265137,
+    12.5,
+    2.4000000953674316
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_c3_mini_1u.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_c3_mini_1u.3mf",
+   "image": "Espressif/画像/esp_esp32_c3_mini_1u.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-C3-MINI-1U.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-C3-MINI-1U.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "94dbf198599c2202aa1ac521e6092266c89657f8"
+  },
+  {
+   "id": "esp_esp32_c3_wroom_02",
+   "title": "ESP32-C3-WROOM-02",
+   "sku": "ESP32-C3-WROOM-02",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    20.0,
+    3.200000047683716
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_c3_wroom_02.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_c3_wroom_02.3mf",
+   "image": "Espressif/画像/esp_esp32_c3_wroom_02.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-C3-WROOM-02.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-C3-WROOM-02.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "f781bd687b293ac6bccc3dfb9707128188054040"
+  },
+  {
+   "id": "esp_esp32_c3_wroom_02u",
+   "title": "ESP32-C3-WROOM-02U",
+   "sku": "ESP32-C3-WROOM-02U",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    14.300000190734863,
+    3.200000047683716
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_c3_wroom_02u.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_c3_wroom_02u.3mf",
+   "image": "Espressif/画像/esp_esp32_c3_wroom_02u.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-C3-WROOM-02U.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-C3-WROOM-02U.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "bc3b89bf5a7d89deb0039d1c91c6fb646edcb39d"
+  },
+  {
+   "id": "esp_esp32_c5_mini_1",
+   "title": "ESP32-C5-MINI-1",
+   "sku": "ESP32-C5-MINI-1",
+   "kind": "無線モジュール",
+   "size_mm": [
+    15.399999618530273,
+    21.299999237060547,
+    2.450000047683716
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_c5_mini_1.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_c5_mini_1.3mf",
+   "image": "Espressif/画像/esp_esp32_c5_mini_1.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-C5-MINI-1.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-C5-MINI-1.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "a60fc153a31040a67dc7cb7320ee0f1ac3c346fa"
+  },
+  {
+   "id": "esp_esp32_c5_mini_1u",
+   "title": "ESP32-C5-MINI-1U",
+   "sku": "ESP32-C5-MINI-1U",
+   "kind": "無線モジュール",
+   "size_mm": [
+    15.399999618530273,
+    15.399999618530273,
+    2.440000057220459
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_c5_mini_1u.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_c5_mini_1u.3mf",
+   "image": "Espressif/画像/esp_esp32_c5_mini_1u.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-C5-MINI-1U.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-C5-MINI-1U.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "02932516b368c42f98bf4405d48cdc84d18a5770"
+  },
+  {
+   "id": "esp_esp32_c5_wroom_1",
+   "title": "ESP32-C5-WROOM-1",
+   "sku": "ESP32-C5-WROOM-1",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    27.5,
+    3.3499999046325684
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_c5_wroom_1.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_c5_wroom_1.3mf",
+   "image": "Espressif/画像/esp_esp32_c5_wroom_1.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/esp32-c5-wroom-1.step",
+   "original_path": "3dmodels/espressif.3dshapes/esp32-c5-wroom-1.step",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "b1ce1c1bb98aceaeb4f1650e2d0d55ffa19f6fc5"
+  },
+  {
+   "id": "esp_esp32_c5_wroom_1u",
+   "title": "ESP32-C5-WROOM-1U",
+   "sku": "ESP32-C5-WROOM-1U",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    21.200000762939453,
+    3.3399999141693115
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_c5_wroom_1u.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_c5_wroom_1u.3mf",
+   "image": "Espressif/画像/esp_esp32_c5_wroom_1u.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/esp32-c5-wroom-1u.step",
+   "original_path": "3dmodels/espressif.3dshapes/esp32-c5-wroom-1u.step",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "136c43f125e5866a2a21bcbe09f522cbc54b6a2e"
+  },
+  {
+   "id": "esp_esp32_c6_mini_1",
+   "title": "ESP32-C6-MINI-1",
+   "sku": "ESP32-C6-MINI-1",
+   "kind": "無線モジュール",
+   "size_mm": [
+    13.199999809265137,
+    16.600000381469727,
+    2.4800000190734863
+   ],
+   "note": "公式では ESP32-C61-MINI-1 にも同じファイルが使われています",
+   "stl": "Espressif/STL/esp_esp32_c6_mini_1.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_c6_mini_1.3mf",
+   "image": "Espressif/画像/esp_esp32_c6_mini_1.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-C6-MINI-1.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-C6-MINI-1.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "5874bcf7f58d4210698d9391f183909f012a6e46"
+  },
+  {
+   "id": "esp_esp32_c6_mini_1u",
+   "title": "ESP32-C6-MINI-1U",
+   "sku": "ESP32-C6-MINI-1U",
+   "kind": "無線モジュール",
+   "size_mm": [
+    13.199999809265137,
+    12.5,
+    2.4700000286102295
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_c6_mini_1u.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_c6_mini_1u.3mf",
+   "image": "Espressif/画像/esp_esp32_c6_mini_1u.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-C6-MINI-1U.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-C6-MINI-1U.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "eb56e33024148ddd84539f36fd76b1d20c8ef47b"
+  },
+  {
+   "id": "esp_esp32_c6_wroom_1",
+   "title": "ESP32-C6-WROOM-1",
+   "sku": "ESP32-C6-WROOM-1",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    25.5,
+    3.1700000762939453
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_c6_wroom_1.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_c6_wroom_1.3mf",
+   "image": "Espressif/画像/esp_esp32_c6_wroom_1.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-C6-WROOM-1.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-C6-WROOM-1.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "e35745021c52b676becee1a9da7e4b244c06ea8e"
+  },
+  {
+   "id": "esp_esp32_c6_wroom_1u",
+   "title": "ESP32-C6-WROOM-1U",
+   "sku": "ESP32-C6-WROOM-1U",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    19.200000762939453,
+    3.2699999809265137
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_c6_wroom_1u.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_c6_wroom_1u.3mf",
+   "image": "Espressif/画像/esp_esp32_c6_wroom_1u.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-C6-WROOM-1U.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-C6-WROOM-1U.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "910ad8abf85f69c240911fc34b21a6960c73cd98"
+  },
+  {
+   "id": "esp_esp32_c61_mini_1u",
+   "title": "ESP32-C61-MINI-1U",
+   "sku": "ESP32-C61-MINI-1U",
+   "kind": "無線モジュール",
+   "size_mm": [
+    13.199999809265137,
+    12.5,
+    2.440000057220459
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_c61_mini_1u.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_c61_mini_1u.3mf",
+   "image": "Espressif/画像/esp_esp32_c61_mini_1u.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-C61-MINI-1U.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-C61-MINI-1U.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "b21a95af8ac0a74e41ec73494e6916b55b15ddb9"
+  },
+  {
+   "id": "esp_esp32_c61_wroom_1",
+   "title": "ESP32-C61-WROOM-1",
+   "sku": "ESP32-C61-WROOM-1",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    25.5,
+    3.140000104904175
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_c61_wroom_1.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_c61_wroom_1.3mf",
+   "image": "Espressif/画像/esp_esp32_c61_wroom_1.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-C61-WROOM-1.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-C61-WROOM-1.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "1310abac48101cfd9c672c542e81e3e6ed25459f"
+  },
+  {
+   "id": "esp_esp32_h2_mini_1u",
+   "title": "ESP32-H2-MINI-1U",
+   "sku": "ESP32-H2-MINI-1U",
+   "kind": "無線モジュール",
+   "size_mm": [
+    13.199999809265137,
+    12.5,
+    2.4700000286102295
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_h2_mini_1u.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_h2_mini_1u.3mf",
+   "image": "Espressif/画像/esp_esp32_h2_mini_1u.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-H2-MINI-1U.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-H2-MINI-1U.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "cdc5cc5338006441b03e23cd23cf3e34d5660507"
+  },
+  {
+   "id": "esp_esp32_mini_1",
+   "title": "ESP32-MINI-1",
+   "sku": "ESP32-MINI-1",
+   "kind": "無線モジュール",
+   "size_mm": [
+    13.199999809265137,
+    19.0,
+    2.4000000953674316
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_mini_1.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_mini_1.3mf",
+   "image": "Espressif/画像/esp_esp32_mini_1.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-MINI-1.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-MINI-1.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "a99cb8be5646fb6699407a88bb619e5f2dfd217d"
+  },
+  {
+   "id": "esp_esp32_s2_mini_1",
+   "title": "ESP32-S2-MINI-1",
+   "sku": "ESP32-S2-MINI-1",
+   "kind": "無線モジュール",
+   "size_mm": [
+    15.399999618530273,
+    20.0,
+    2.4000000953674316
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_s2_mini_1.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s2_mini_1.3mf",
+   "image": "Espressif/画像/esp_esp32_s2_mini_1.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S2-MINI-1.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S2-MINI-1.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "ac7a1bdb98aa7054b2c9d21fa910d667f816e31f"
+  },
+  {
+   "id": "esp_esp32_s2_mini_1u",
+   "title": "ESP32-S2-MINI-1U",
+   "sku": "ESP32-S2-MINI-1U",
+   "kind": "無線モジュール",
+   "size_mm": [
+    15.399999618530273,
+    15.399999618530273,
+    2.4000000953674316
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_s2_mini_1u.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s2_mini_1u.3mf",
+   "image": "Espressif/画像/esp_esp32_s2_mini_1u.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S2-MINI-1U.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S2-MINI-1U.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "dc86023e01a933c300a14f2fbd81c9ebe86fc8dd"
+  },
+  {
+   "id": "esp_esp32_s2_mini_2",
+   "title": "ESP32-S2-MINI-2",
+   "sku": "ESP32-S2-MINI-2",
+   "kind": "無線モジュール",
+   "size_mm": [
+    15.399999618530273,
+    20.5,
+    2.4700000286102295
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_s2_mini_2.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s2_mini_2.3mf",
+   "image": "Espressif/画像/esp_esp32_s2_mini_2.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S2-MINI-2.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S2-MINI-2.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "b081ebe50df3880dbc5517e9b0111b6ee8c46596"
+  },
+  {
+   "id": "esp_esp32_s2_mini_2u",
+   "title": "ESP32-S2-MINI-2U",
+   "sku": "ESP32-S2-MINI-2U",
+   "kind": "無線モジュール",
+   "size_mm": [
+    15.399999618530273,
+    15.399999618530273,
+    2.440000057220459
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_s2_mini_2u.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s2_mini_2u.3mf",
+   "image": "Espressif/画像/esp_esp32_s2_mini_2u.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S2-MINI-2U.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S2-MINI-2U.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "553b3fa5e5ede5e6d9491161c9f941240d29f3c5"
+  },
+  {
+   "id": "esp_esp32_s2_solo",
+   "title": "ESP32-S2-SOLO",
+   "sku": "ESP32-S2-SOLO",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    25.5,
+    3.0999999046325684
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_s2_solo.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s2_solo.3mf",
+   "image": "Espressif/画像/esp_esp32_s2_solo.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S2-SOLO.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S2-SOLO.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "d967e7aec641222c9a64c8e45417fc5a07e51785"
+  },
+  {
+   "id": "esp_esp32_s2_solo_u",
+   "title": "ESP32-S2-SOLO-U",
+   "sku": "ESP32-S2-SOLO-U",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    19.200000762939453,
+    3.200000047683716
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_s2_solo_u.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s2_solo_u.3mf",
+   "image": "Espressif/画像/esp_esp32_s2_solo_u.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S2-SOLO-U.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S2-SOLO-U.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "de41af2391718aa129bdad9314e9975a933e8391"
+  },
+  {
+   "id": "esp_esp32_s2_wroom",
+   "title": "ESP32-S2-WROOM",
+   "sku": "ESP32-S2-WROOM",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    31.0,
+    3.299999952316284
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_s2_wroom.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s2_wroom.3mf",
+   "image": "Espressif/画像/esp_esp32_s2_wroom.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S2-WROOM.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S2-WROOM.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "54d7156c08261ec27cf6cffb232a2bbfdcb2b846"
+  },
+  {
+   "id": "esp_esp32_s2_wrover",
+   "title": "ESP32-S2-WROVER",
+   "sku": "ESP32-S2-WROVER",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    31.0,
+    3.299999952316284
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_s2_wrover.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s2_wrover.3mf",
+   "image": "Espressif/画像/esp_esp32_s2_wrover.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S2-WROVER.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S2-WROVER.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "a30f0f8632bac3adb572d15c02a3e4ce4f08231d"
+  },
+  {
+   "id": "esp_esp32_s3_mini_1",
+   "title": "ESP32-S3-MINI-1",
+   "sku": "ESP32-S3-MINI-1",
+   "kind": "無線モジュール",
+   "size_mm": [
+    15.399999618530273,
+    20.5,
+    2.4000000953674316
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_s3_mini_1.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s3_mini_1.3mf",
+   "image": "Espressif/画像/esp_esp32_s3_mini_1.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S3-MINI-1.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S3-MINI-1.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "de248e31fdf65589dc1a5d6cfd2b9a6e3e078a55"
+  },
+  {
+   "id": "esp_esp32_s3_mini_1u",
+   "title": "ESP32-S3-MINI-1U",
+   "sku": "ESP32-S3-MINI-1U",
+   "kind": "無線モジュール",
+   "size_mm": [
+    15.399999618530273,
+    15.399999618530273,
+    2.4600000381469727
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_s3_mini_1u.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s3_mini_1u.3mf",
+   "image": "Espressif/画像/esp_esp32_s3_mini_1u.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S3-MINI-1U.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S3-MINI-1U.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "b83c8c39b5eb2e848f56189089bfaca5e61bd6ad"
+  },
+  {
+   "id": "esp_esp32_s3_wroom_1",
+   "title": "ESP32-S3-WROOM-1",
+   "sku": "ESP32-S3-WROOM-1",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    25.5,
+    3.0999999046325684
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_s3_wroom_1.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s3_wroom_1.3mf",
+   "image": "Espressif/画像/esp_esp32_s3_wroom_1.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S3-WROOM-1.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S3-WROOM-1.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "6728658c70e951ca700d0eea307a972f7744ae55"
+  },
+  {
+   "id": "esp_esp32_s3_wroom_1u",
+   "title": "ESP32-S3-WROOM-1U",
+   "sku": "ESP32-S3-WROOM-1U",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    19.200000762939453,
+    3.200000047683716
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_s3_wroom_1u.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s3_wroom_1u.3mf",
+   "image": "Espressif/画像/esp_esp32_s3_wroom_1u.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S3-WROOM-1U.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S3-WROOM-1U.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "ad477be3b8dd41ae5773dba0a3e3833db2f12530"
+  },
+  {
+   "id": "esp_esp32_s3_wroom_2",
+   "title": "ESP32-S3-WROOM-2",
+   "sku": "ESP32-S3-WROOM-2",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    25.5,
+    3.140000104904175
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_s3_wroom_2.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s3_wroom_2.3mf",
+   "image": "Espressif/画像/esp_esp32_s3_wroom_2.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S3-WROOM-2.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S3-WROOM-2.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "9e1174e5af0ab149d7b4bb8f6436536e1917fddd"
+  },
+  {
+   "id": "esp_esp32_s31_wroom_1",
+   "title": "ESP32-S31-WROOM-1",
+   "sku": "ESP32-S31-WROOM-1",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    25.5,
+    3.140000104904175
+   ],
+   "note": "公式ファイルの版は V1.0。公式ファイルで2重に重なっているふたは、1つにしました",
+   "stl": "Espressif/STL/esp_esp32_s31_wroom_1.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s31_wroom_1.3mf",
+   "image": "Espressif/画像/esp_esp32_s31_wroom_1.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S31-WROOM-1_V1_0.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S31-WROOM-1_V1_0.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "f0af47b117c18c4d415f0ed4aed3e8e73fb186d8"
+  },
+  {
+   "id": "esp_esp32_s31_wroom_3",
+   "title": "ESP32-S31-WROOM-3",
+   "sku": "ESP32-S31-WROOM-3",
+   "kind": "無線モジュール",
+   "size_mm": [
+    22.0,
+    30.0,
+    3.5399999618530273
+   ],
+   "note": "公式ファイルの版は V1.1",
+   "stl": "Espressif/STL/esp_esp32_s31_wroom_3.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_s31_wroom_3.3mf",
+   "image": "Espressif/画像/esp_esp32_s31_wroom_3.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-S31-WROOM-3_V1_1.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-S31-WROOM-3_V1_1.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "fd988b099776a334b053e0a7a1465692e8e65e5c"
+  },
+  {
+   "id": "esp_esp32_wroom_32ue",
+   "title": "ESP32-WROOM-32UE",
+   "sku": "ESP32-WROOM-32UE",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    19.200000762939453,
+    3.200000047683716
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_wroom_32ue.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_wroom_32ue.3mf",
+   "image": "Espressif/画像/esp_esp32_wroom_32ue.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-WROOM-32UE.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-WROOM-32UE.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "e6ad6a78a4c53d606428eafe68211a139ace5157"
+  },
+  {
+   "id": "esp_esp32_wrover_e",
+   "title": "ESP32-WROVER-E",
+   "sku": "ESP32-WROVER-E",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    31.399999618530273,
+    3.299999952316284
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp32_wrover_e.stl",
+   "color_3mf": "Espressif/3MF/esp_esp32_wrover_e.3mf",
+   "image": "Espressif/画像/esp_esp32_wrover_e.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/ESP32-WROVER-E.STEP",
+   "original_path": "3dmodels/espressif.3dshapes/ESP32-WROVER-E.STEP",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "6f6e8e54c5e9d3f2672135343a1fa8784dc2a698"
+  },
+  {
+   "id": "esp_esp8684_wroom_02c",
+   "title": "ESP8684-WROOM-02C",
+   "sku": "ESP8684-WROOM-02C",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    20.0,
+    3.240000009536743
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp8684_wroom_02c.stl",
+   "color_3mf": "Espressif/3MF/esp_esp8684_wroom_02c.3mf",
+   "image": "Espressif/画像/esp_esp8684_wroom_02c.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/esp8684-wroom-02c.step",
+   "original_path": "3dmodels/espressif.3dshapes/esp8684-wroom-02c.step",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "b1e3ccb01b7d38d566a19fd03cec33e6ebf3cd4c"
+  },
+  {
+   "id": "esp_esp8684_wroom_02uc",
+   "title": "ESP8684-WROOM-02UC",
+   "sku": "ESP8684-WROOM-02UC",
+   "kind": "無線モジュール",
+   "size_mm": [
+    18.0,
+    14.300000190734863,
+    3.240000009536743
+   ],
+   "note": "",
+   "stl": "Espressif/STL/esp_esp8684_wroom_02uc.stl",
+   "color_3mf": "Espressif/3MF/esp_esp8684_wroom_02uc.3mf",
+   "image": "Espressif/画像/esp_esp8684_wroom_02uc.jpg",
+   "original": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/3dmodels/espressif.3dshapes/esp8684-wroom-02uc.step",
+   "original_path": "3dmodels/espressif.3dshapes/esp8684-wroom-02uc.step",
+   "original_commit": "d5b68fd9269c639b3a60681e00b91df33b4db4a3",
+   "original_git_blob": "886fb5c08308bc4789cda1689135fe7cea1bfa60"
+  }
+ ]
+}

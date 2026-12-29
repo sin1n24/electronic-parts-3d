@@ -68,6 +68,9 @@
     "stl": [
      "STL/thbp07.stl"
     ],
+    "color_3mf": [
+     "3MF/thbp07.3mf"
+    ],
     "source": [
      "ソース/thbp07.asm.txt"
     ],
@@ -266,6 +269,9 @@
     "stl": [
      "STL/tvdp01.stl"
     ],
+    "color_3mf": [
+     "3MF/tvdp01.3mf"
+    ],
     "source": [
      "ソース/tvdp01.asm.txt"
     ],
@@ -445,6 +451,9 @@
     "stl": [
      "STL/tcf062.stl"
     ],
+    "color_3mf": [
+     "3MF/tcf062.3mf"
+    ],
     "source": [
      "ソース/tcf062.asm.txt"
     ],
@@ -622,6 +631,10 @@
     "stl": [
      "STL/rkjxv122400r.stl",
      "STL/rkjxv_envelope.stl"
+    ],
+    "color_3mf": [
+     "3MF/rkjxv122400r.3mf",
+     "3MF/rkjxv_envelope.3mf"
     ],
     "source": [
      "ソース/rkjxv122400r.asm.txt"
@@ -893,6 +906,9 @@
     "stl": [
      "STL/fs90.stl"
     ],
+    "color_3mf": [
+     "3MF/fs90.3mf"
+    ],
     "source": [
      "ソース/fs90.asm.txt"
     ],
@@ -1086,6 +1102,9 @@
     ],
     "stl": [
      "STL/fs90r.stl"
+    ],
+    "color_3mf": [
+     "3MF/fs90r.3mf"
     ],
     "source": [
      "ソース/fs90r.asm.txt"
@@ -1281,6 +1300,9 @@
     ],
     "stl": [
      "STL/gp2y0a21yk.stl"
+    ],
+    "color_3mf": [
+     "3MF/gp2y0a21yk.3mf"
     ],
     "source": [
      "ソース/gp2y0a21yk.asm.txt"
@@ -1526,6 +1548,9 @@
     "stl": [
      "STL/esp32_wroom32e.stl"
     ],
+    "color_3mf": [
+     "3MF/esp32_wroom32e.3mf"
+    ],
     "source": [
      "ソース/esp32_wroom32e.asm.txt"
     ],
@@ -1761,6 +1786,14 @@
      "STL/b2b_ph_5p.stl",
      "STL/b2b_ph_6p.stl",
      "STL/b2b_ph_8p.stl"
+    ],
+    "color_3mf": [
+     "3MF/b2b_ph_2p.3mf",
+     "3MF/b2b_ph_3p.3mf",
+     "3MF/b2b_ph_4p.3mf",
+     "3MF/b2b_ph_5p.3mf",
+     "3MF/b2b_ph_6p.3mf",
+     "3MF/b2b_ph_8p.3mf"
     ],
     "source": [
      "ソース/b2b_ph.asm.txt"
@@ -2350,6 +2383,14 @@
      "STL/s2b_ph_6p.stl",
      "STL/s2b_ph_8p.stl"
     ],
+    "color_3mf": [
+     "3MF/s2b_ph_2p.3mf",
+     "3MF/s2b_ph_3p.3mf",
+     "3MF/s2b_ph_4p.3mf",
+     "3MF/s2b_ph_5p.3mf",
+     "3MF/s2b_ph_6p.3mf",
+     "3MF/s2b_ph_8p.3mf"
+    ],
     "source": [
      "ソース/s2b_ph.asm.txt"
     ],
@@ -2932,6 +2973,14 @@
      "STL/b2b_xh_5p.stl",
      "STL/b2b_xh_6p.stl",
      "STL/b2b_xh_8p.stl"
+    ],
+    "color_3mf": [
+     "3MF/b2b_xh_2p.3mf",
+     "3MF/b2b_xh_3p.3mf",
+     "3MF/b2b_xh_4p.3mf",
+     "3MF/b2b_xh_5p.3mf",
+     "3MF/b2b_xh_6p.3mf",
+     "3MF/b2b_xh_8p.3mf"
     ],
     "source": [
      "ソース/b2b_xh.asm.txt"
@@ -3533,6 +3582,14 @@
      "STL/s2b_xh_6p.stl",
      "STL/s2b_xh_8p.stl"
     ],
+    "color_3mf": [
+     "3MF/s2b_xh_2p.3mf",
+     "3MF/s2b_xh_3p.3mf",
+     "3MF/s2b_xh_4p.3mf",
+     "3MF/s2b_xh_5p.3mf",
+     "3MF/s2b_xh_6p.3mf",
+     "3MF/s2b_xh_8p.3mf"
+    ],
     "source": [
      "ソース/s2b_xh.asm.txt"
     ],
@@ -4103,6 +4160,9 @@
     "stl": [
      "STL/ch224.stl"
     ],
+    "color_3mf": [
+     "3MF/ch224.3mf"
+    ],
     "source": [
      "ソース/ch224.asm.txt"
     ],
@@ -4264,6 +4324,9 @@
     ],
     "stl": [
      "STL/ss10gl13.stl"
+    ],
+    "color_3mf": [
+     "3MF/ss10gl13.3mf"
     ],
     "source": [
      "ソース/ss10gl13.asm.txt"
@@ -4501,6 +4564,9 @@
     ],
     "stl": [
      "STL/st005g.stl"
+    ],
+    "color_3mf": [
+     "3MF/st005g.3mf"
     ],
     "source": [
      "ソース/st005g.asm.txt"
@@ -4764,6 +4830,9 @@
     "stl": [
      "STL/him1273.stl"
     ],
+    "color_3mf": [
+     "3MF/him1273.3mf"
+    ],
     "source": [
      "ソース/him1273.asm.txt"
     ],
@@ -4968,6 +5037,9 @@
     "stl": [
      "STL/ms3_toggle.stl"
     ],
+    "color_3mf": [
+     "3MF/ms3_toggle.3mf"
+    ],
     "source": [
      "ソース/ms3_toggle.asm.txt"
     ],
@@ -5158,6 +5230,9 @@
     ],
     "stl": [
      "STL/byj48.stl"
+    ],
+    "color_3mf": [
+     "3MF/byj48.3mf"
     ],
     "source": [
      "ソース/byj48.asm.txt"
@@ -5378,6 +5453,9 @@
     ],
     "stl": [
      "STL/msp2807.stl"
+    ],
+    "color_3mf": [
+     "3MF/msp2807.3mf"
     ],
     "source": [
      "ソース/msp2807.asm.txt"
@@ -5770,6 +5848,9 @@
     "stl": [
      "STL/hs30pc030.stl"
     ],
+    "color_3mf": [
+     "3MF/hs30pc030.3mf"
+    ],
     "source": [
      "ソース/hs30pc030.asm.txt"
     ],
@@ -5916,6 +5997,9 @@
     ],
     "stl": [
      "STL/re111f.stl"
+    ],
+    "color_3mf": [
+     "3MF/re111f.3mf"
     ],
     "source": [
      "ソース/re111f.asm.txt"
@@ -6103,6 +6187,9 @@
     ],
     "stl": [
      "STL/mpj8004_3p.stl"
+    ],
+    "color_3mf": [
+     "3MF/mpj8004_3p.3mf"
     ],
     "source": [
      "ソース/mpj8004_3p.asm.txt"
@@ -6324,6 +6411,9 @@
     "stl": [
      "STL/t318c2.stl"
     ],
+    "color_3mf": [
+     "3MF/t318c2.3mf"
+    ],
     "source": [
      "ソース/t318c2.asm.txt"
     ],
@@ -6529,6 +6619,12 @@
      "STL/ecap_px_6r3x11.stl",
      "STL/ecap_wxa_8x9.stl",
      "STL/ecap_zlh_16x25.stl"
+    ],
+    "color_3mf": [
+     "3MF/ecap_px_5x11.3mf",
+     "3MF/ecap_px_6r3x11.3mf",
+     "3MF/ecap_wxa_8x9.3mf",
+     "3MF/ecap_zlh_16x25.3mf"
     ],
     "source": [
      "ソース/ecap_px_5x11.asm.txt",
@@ -6788,6 +6884,9 @@
     "stl": [
      "STL/ms1_toggle.stl"
     ],
+    "color_3mf": [
+     "3MF/ms1_toggle.3mf"
+    ],
     "source": [
      "ソース/ms1_toggle.asm.txt"
     ],
@@ -6984,6 +7083,9 @@
     "stl": [
      "STL/mka10110.stl"
     ],
+    "color_3mf": [
+     "3MF/mka10110.3mf"
+    ],
     "source": [
      "ソース/mka10110.asm.txt"
     ],
@@ -7096,6 +7198,9 @@
     ],
     "stl": [
      "STL/sps320.stl"
+    ],
+    "color_3mf": [
+     "3MF/sps320.3mf"
     ],
     "source": [
      "ソース/sps320.asm.txt"
@@ -7265,6 +7370,11 @@
      "STL/led5_red.stl",
      "STL/led5_green.stl",
      "STL/led5_blue.stl"
+    ],
+    "color_3mf": [
+     "3MF/led5_red.3mf",
+     "3MF/led5_green.3mf",
+     "3MF/led5_blue.3mf"
     ],
     "source": [
      "ソース/led5_red.asm.txt",
@@ -7560,6 +7670,9 @@
     "stl": [
      "STL/ws2812b.stl"
     ],
+    "color_3mf": [
+     "3MF/ws2812b.3mf"
+    ],
     "source": [
      "ソース/ws2812b.asm.txt"
     ],
@@ -7684,6 +7797,9 @@
     ],
     "stl": [
      "STL/ws2812c2020.stl"
+    ],
+    "color_3mf": [
+     "3MF/ws2812c2020.3mf"
     ],
     "source": [
      "ソース/ws2812c2020.asm.txt"
@@ -7816,6 +7932,9 @@
     ],
     "stl": [
      "STL/c9767.stl"
+    ],
+    "color_3mf": [
+     "3MF/c9767.3mf"
     ],
     "source": [
      "ソース/c9767.asm.txt"
@@ -7956,6 +8075,9 @@
     "stl": [
      "STL/cr2032.stl"
     ],
+    "color_3mf": [
+     "3MF/cr2032.3mf"
+    ],
     "source": [
      "ソース/cr2032.asm.txt"
     ],
@@ -8057,6 +8179,9 @@
     ],
     "stl": [
      "STL/dcjack18742.stl"
+    ],
+    "color_3mf": [
+     "3MF/dcjack18742.3mf"
     ],
     "source": [
      "ソース/dcjack18742.asm.txt"
@@ -8268,6 +8393,9 @@
     ],
     "stl": [
      "STL/usbc5077.stl"
+    ],
+    "color_3mf": [
+     "3MF/usbc5077.3mf"
     ],
     "source": [
      "ソース/usbc5077.asm.txt"
@@ -8567,6 +8695,9 @@
     "stl": [
      "STL/ec12led.stl"
     ],
+    "color_3mf": [
+     "3MF/ec12led.3mf"
+    ],
     "source": [
      "ソース/ec12led.asm.txt"
     ],
@@ -8852,6 +8983,9 @@
     "stl": [
      "STL/jt8p.stl"
     ],
+    "color_3mf": [
+     "3MF/jt8p.3mf"
+    ],
     "source": [
      "ソース/jt8p.asm.txt"
     ],
@@ -9100,6 +9234,9 @@
     "stl": [
      "STL/pam8012.stl"
     ],
+    "color_3mf": [
+     "3MF/pam8012.3mf"
+    ],
     "source": [
      "ソース/pam8012.asm.txt"
     ],
@@ -9206,6 +9343,9 @@
     ],
     "stl": [
      "STL/xiao_esp32c3.stl"
+    ],
+    "color_3mf": [
+     "3MF/xiao_esp32c3.3mf"
     ],
     "source": [
      "ソース/xiao_esp32c3.asm.txt"
@@ -9444,6 +9584,9 @@
     ],
     "stl": [
      "STL/esp32_devkitc.stl"
+    ],
+    "color_3mf": [
+     "3MF/esp32_devkitc.3mf"
     ],
     "source": [
      "ソース/esp32_devkitc.asm.txt"
@@ -9826,6 +9969,9 @@
     "stl": [
      "STL/sg90.stl"
     ],
+    "color_3mf": [
+     "3MF/sg90.3mf"
+    ],
     "source": [
      "ソース/sg90.asm.txt"
     ],
@@ -9976,6 +10122,9 @@
     "stl": [
      "STL/sg92r.stl"
     ],
+    "color_3mf": [
+     "3MF/sg92r.3mf"
+    ],
     "source": [
      "ソース/sg92r.asm.txt"
     ],
@@ -10099,6 +10248,9 @@
     "stl": [
      "STL/mg90s.stl"
     ],
+    "color_3mf": [
+     "3MF/mg90s.3mf"
+    ],
     "source": [
      "ソース/mg90s.asm.txt"
     ],
@@ -10215,6 +10367,9 @@
     ],
     "stl": [
      "STL/ss12d01g4.stl"
+    ],
+    "color_3mf": [
+     "3MF/ss12d01g4.3mf"
     ],
     "source": [
      "ソース/ss12d01g4.asm.txt"
@@ -10417,6 +10572,9 @@
     ],
     "stl": [
      "STL/rdc501.stl"
+    ],
+    "color_3mf": [
+     "3MF/rdc501.3mf"
     ],
     "source": [
      "ソース/rdc501.asm.txt"
@@ -10694,6 +10852,9 @@
     "stl": [
      "STL/rdc502.stl"
     ],
+    "color_3mf": [
+     "3MF/rdc502.3mf"
+    ],
     "source": [
      "ソース/rdc502.asm.txt"
     ],
@@ -10910,6 +11071,9 @@
     ],
     "stl": [
      "STL/rdc503.stl"
+    ],
+    "color_3mf": [
+     "3MF/rdc503.3mf"
     ],
     "source": [
      "ソース/rdc503.asm.txt"
@@ -11170,6 +11334,9 @@
     "stl": [
      "STL/rdc506.stl"
     ],
+    "color_3mf": [
+     "3MF/rdc506.3mf"
+    ],
     "source": [
      "ソース/rdc506.asm.txt"
     ],
@@ -11412,6 +11579,9 @@
     "stl": [
      "STL/bat3aaa.stl"
     ],
+    "color_3mf": [
+     "3MF/bat3aaa.3mf"
+    ],
     "source": [
      "ソース/bat3aaa.asm.txt"
     ],
@@ -11510,6 +11680,9 @@
     ],
     "stl": [
      "STL/ph1x40.stl"
+    ],
+    "color_3mf": [
+     "3MF/ph1x40.3mf"
     ],
     "source": [
      "ソース/ph1x40.asm.txt"
@@ -11902,6 +12075,9 @@
     "stl": [
      "STL/ph1x40_low95.stl"
     ],
+    "color_3mf": [
+     "3MF/ph1x40_low95.3mf"
+    ],
     "source": [
      "ソース/ph1x40_low95.asm.txt"
     ],
@@ -12284,6 +12460,9 @@
     "stl": [
      "STL/ph1x40_low77.stl"
     ],
+    "color_3mf": [
+     "3MF/ph1x40_low77.3mf"
+    ],
     "source": [
      "ソース/ph1x40_low77.asm.txt"
     ],
@@ -12660,6 +12839,9 @@
     "stl": [
      "STL/ph1x40l.stl"
     ],
+    "color_3mf": [
+     "3MF/ph1x40l.3mf"
+    ],
     "source": [
      "ソース/ph1x40l.asm.txt"
     ],
@@ -13027,6 +13209,9 @@
     ],
     "stl": [
      "STL/ph2x40l.stl"
+    ],
+    "color_3mf": [
+     "3MF/ph2x40l.3mf"
     ],
     "source": [
      "ソース/ph2x40l.asm.txt"
@@ -13636,6 +13821,9 @@
     "stl": [
      "STL/fh2x7.stl"
     ],
+    "color_3mf": [
+     "3MF/fh2x7.3mf"
+    ],
     "source": [
      "ソース/fh2x7.asm.txt"
     ],
@@ -13863,6 +14051,9 @@
     ],
     "stl": [
      "STL/fhu1x42.stl"
+    ],
+    "color_3mf": [
+     "3MF/fhu1x42.3mf"
     ],
     "source": [
      "ソース/fhu1x42.asm.txt"
@@ -14252,6 +14443,9 @@
     "stl": [
      "STL/fh2mm1x10.stl"
     ],
+    "color_3mf": [
+     "3MF/fh2mm1x10.3mf"
+    ],
     "source": [
      "ソース/fh2mm1x10.asm.txt"
     ],
@@ -14447,6 +14641,9 @@
     ],
     "stl": [
      "STL/rs1x40.stl"
+    ],
+    "color_3mf": [
+     "3MF/rs1x40.3mf"
     ],
     "source": [
      "ソース/rs1x40.asm.txt"
@@ -14823,6 +15020,9 @@
     "stl": [
      "STL/qi_2p.stl"
     ],
+    "color_3mf": [
+     "3MF/qi_2p.3mf"
+    ],
     "source": [
      "ソース/qi_2p.asm.txt"
     ],
@@ -14915,6 +15115,9 @@
     ],
     "stl": [
      "STL/qi_3p.stl"
+    ],
+    "color_3mf": [
+     "3MF/qi_3p.3mf"
     ],
     "source": [
      "ソース/qi_3p.asm.txt"
@@ -15010,6 +15213,9 @@
     ],
     "stl": [
      "STL/qi_contact.stl"
+    ],
+    "color_3mf": [
+     "3MF/qi_contact.3mf"
     ],
     "source": [
      "ソース/qi_contact.asm.txt"
@@ -15147,6 +15353,9 @@
     "stl": [
      "STL/bh311.stl"
     ],
+    "color_3mf": [
+     "3MF/bh311.3mf"
+    ],
     "source": [
      "ソース/bh311.asm.txt"
     ],
@@ -15280,6 +15489,9 @@
     ],
     "stl": [
      "STL/bhc18650.stl"
+    ],
+    "color_3mf": [
+     "3MF/bhc18650.3mf"
     ],
     "source": [
      "ソース/bhc18650.asm.txt"
@@ -15442,6 +15654,9 @@
     "stl": [
      "STL/sbh321.stl"
     ],
+    "color_3mf": [
+     "3MF/sbh321.3mf"
+    ],
     "source": [
      "ソース/sbh321.asm.txt"
     ],
@@ -15586,6 +15801,9 @@
     ],
     "stl": [
      "STL/ss12f15g6.stl"
+    ],
+    "color_3mf": [
+     "3MF/ss12f15g6.3mf"
     ],
     "source": [
      "ソース/ss12f15g6.asm.txt"
@@ -15775,6 +15993,9 @@
     "stl": [
      "STL/sk12d11vg3.stl"
     ],
+    "color_3mf": [
+     "3MF/sk12d11vg3.3mf"
+    ],
     "source": [
      "ソース/sk12d11vg3.asm.txt"
     ],
@@ -15959,6 +16180,9 @@
     "stl": [
      "STL/tgl1ms1.stl"
     ],
+    "color_3mf": [
+     "3MF/tgl1ms1.3mf"
+    ],
     "source": [
      "ソース/tgl1ms1.asm.txt"
     ],
@@ -16111,6 +16335,9 @@
     ],
     "stl": [
      "STL/tgl1ms4.stl"
+    ],
+    "color_3mf": [
+     "3MF/tgl1ms4.3mf"
     ],
     "source": [
      "ソース/tgl1ms4.asm.txt"
@@ -16280,6 +16507,9 @@
     "stl": [
      "STL/edlc1f.stl"
     ],
+    "color_3mf": [
+     "3MF/edlc1f.3mf"
+    ],
     "source": [
      "ソース/edlc1f.asm.txt"
     ],
@@ -16390,6 +16620,9 @@
     ],
     "stl": [
      "STL/sg90hv.stl"
+    ],
+    "color_3mf": [
+     "3MF/sg90hv.3mf"
     ],
     "source": [
      "ソース/sg90hv.asm.txt"
@@ -16536,6 +16769,9 @@
     ],
     "stl": [
      "STL/byj48_gears.stl"
+    ],
+    "color_3mf": [
+     "3MF/byj48_gears.3mf"
     ],
     "source": [
      "ソース/byj48_gears.asm.txt"
@@ -16743,6 +16979,9 @@
     ],
     "stl": [
      "STL/oled096.stl"
+    ],
+    "color_3mf": [
+     "3MF/oled096.3mf"
     ],
     "source": [
      "ソース/oled096.asm.txt"
@@ -17012,6 +17251,9 @@
     "stl": [
      "STL/aqm0802a.stl"
     ],
+    "color_3mf": [
+     "3MF/aqm0802a.3mf"
+    ],
     "source": [
      "ソース/aqm0802a.asm.txt"
     ],
@@ -17268,6 +17510,9 @@
     "stl": [
      "STL/las216h.stl"
     ],
+    "color_3mf": [
+     "3MF/las216h.3mf"
+    ],
     "source": [
      "ソース/las216h.asm.txt"
     ],
@@ -17434,6 +17679,9 @@
     ],
     "stl": [
      "STL/pb22e60l.stl"
+    ],
+    "color_3mf": [
+     "3MF/pb22e60l.3mf"
     ],
     "source": [
      "ソース/pb22e60l.asm.txt"
@@ -17658,6 +17906,9 @@
     "stl": [
      "STL/ds850k.stl"
     ],
+    "color_3mf": [
+     "3MF/ds850k.3mf"
+    ],
     "source": [
      "ソース/ds850k.asm.txt"
     ],
@@ -17828,6 +18079,9 @@
     ],
     "stl": [
      "STL/mj14.stl"
+    ],
+    "color_3mf": [
+     "3MF/mj14.3mf"
     ],
     "source": [
      "ソース/mj14.asm.txt"
@@ -18005,6 +18259,9 @@
     "stl": [
      "STL/mj073h.stl"
     ],
+    "color_3mf": [
+     "3MF/mj073h.3mf"
+    ],
     "source": [
      "ソース/mj073h.asm.txt"
     ],
@@ -18154,6 +18411,9 @@
     "stl": [
      "STL/led516s.stl"
     ],
+    "color_3mf": [
+     "3MF/led516s.3mf"
+    ],
     "source": [
      "ソース/led516s.asm.txt"
     ],
@@ -18266,6 +18526,9 @@
     "stl": [
      "STL/way50.stl"
     ],
+    "color_3mf": [
+     "3MF/way50.3mf"
+    ],
     "source": [
      "ソース/way50.asm.txt"
     ],
@@ -18377,6 +18640,9 @@
     ],
     "stl": [
      "STL/univ_c.stl"
+    ],
+    "color_3mf": [
+     "3MF/univ_c.3mf"
     ],
     "source": [
      "ソース/univ_c.asm.txt"
@@ -18555,6 +18821,9 @@
     ],
     "stl": [
      "STL/bh321.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh321.3mf"
     ],
     "source": [
      "ソース/bh321.asm.txt"
@@ -18762,6 +19031,9 @@
     ],
     "stl": [
      "STL/bh321s.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh321s.3mf"
     ],
     "source": [
      "ソース/bh321s.asm.txt"
@@ -18972,6 +19244,9 @@
     "stl": [
      "STL/bh321b.stl"
     ],
+    "color_3mf": [
+     "3MF/bh321b.3mf"
+    ],
     "source": [
      "ソース/bh321b.asm.txt"
     ],
@@ -19107,6 +19382,9 @@
     ],
     "stl": [
      "STL/bh321p.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh321p.3mf"
     ],
     "source": [
      "ソース/bh321p.asm.txt"
@@ -19344,6 +19622,9 @@
     "stl": [
      "STL/bh321d.stl"
     ],
+    "color_3mf": [
+     "3MF/bh321d.3mf"
+    ],
     "source": [
      "ソース/bh321d.asm.txt"
     ],
@@ -19545,6 +19826,9 @@
     "stl": [
      "STL/bh321e.stl"
     ],
+    "color_3mf": [
+     "3MF/bh321e.3mf"
+    ],
     "source": [
      "ソース/bh321e.asm.txt"
     ],
@@ -19663,6 +19947,9 @@
     ],
     "stl": [
      "STL/bh321eb.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh321eb.3mf"
     ],
     "source": [
      "ソース/bh321eb.asm.txt"
@@ -19783,6 +20070,9 @@
     "stl": [
      "STL/bh3212.stl"
     ],
+    "color_3mf": [
+     "3MF/bh3212.3mf"
+    ],
     "source": [
      "ソース/bh3212.asm.txt"
     ],
@@ -19894,6 +20184,9 @@
     ],
     "stl": [
      "STL/bh3212p.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh3212p.3mf"
     ],
     "source": [
      "ソース/bh3212p.asm.txt"
@@ -20084,6 +20377,9 @@
     "stl": [
      "STL/bh322.stl"
     ],
+    "color_3mf": [
+     "3MF/bh322.3mf"
+    ],
     "source": [
      "ソース/bh322.asm.txt"
     ],
@@ -20204,6 +20500,9 @@
     ],
     "stl": [
      "STL/bh322b.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh322b.3mf"
     ],
     "source": [
      "ソース/bh322b.asm.txt"
@@ -20342,6 +20641,9 @@
     ],
     "stl": [
      "STL/bh331.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh331.3mf"
     ],
     "source": [
      "ソース/bh331.asm.txt"
@@ -20501,6 +20803,9 @@
     ],
     "stl": [
      "STL/bh331s.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh331s.3mf"
     ],
     "source": [
      "ソース/bh331s.asm.txt"
@@ -20663,6 +20968,9 @@
     "stl": [
      "STL/bh331b.stl"
     ],
+    "color_3mf": [
+     "3MF/bh331b.3mf"
+    ],
     "source": [
      "ソース/bh331b.asm.txt"
     ],
@@ -20773,6 +21081,9 @@
     ],
     "stl": [
      "STL/bh331d.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh331d.3mf"
     ],
     "source": [
      "ソース/bh331d.asm.txt"
@@ -20929,6 +21240,9 @@
     "stl": [
      "STL/bh331p.stl"
     ],
+    "color_3mf": [
+     "3MF/bh331p.3mf"
+    ],
     "source": [
      "ソース/bh331p.asm.txt"
     ],
@@ -21060,6 +21374,9 @@
     ],
     "stl": [
      "STL/bh341s.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh341s.3mf"
     ],
     "source": [
      "ソース/bh341s.asm.txt"
@@ -21222,6 +21539,9 @@
     "stl": [
      "STL/bh341b.stl"
     ],
+    "color_3mf": [
+     "3MF/bh341b.3mf"
+    ],
     "source": [
      "ソース/bh341b.asm.txt"
     ],
@@ -21334,6 +21654,9 @@
     ],
     "stl": [
      "STL/bh3412.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh3412.3mf"
     ],
     "source": [
      "ソース/bh3412.asm.txt"
@@ -21448,6 +21771,9 @@
     "stl": [
      "STL/bh3412b.stl"
     ],
+    "color_3mf": [
+     "3MF/bh3412b.3mf"
+    ],
     "source": [
      "ソース/bh3412b.asm.txt"
     ],
@@ -21559,6 +21885,9 @@
     ],
     "stl": [
      "STL/bh343.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh343.3mf"
     ],
     "source": [
      "ソース/bh343.asm.txt"
@@ -21680,6 +22009,9 @@
     ],
     "stl": [
      "STL/bh343b.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh343b.3mf"
     ],
     "source": [
      "ソース/bh343b.asm.txt"
@@ -21819,6 +22151,9 @@
     "stl": [
      "STL/bh344.stl"
     ],
+    "color_3mf": [
+     "3MF/bh344.3mf"
+    ],
     "source": [
      "ソース/bh344.asm.txt"
     ],
@@ -21939,6 +22274,9 @@
     ],
     "stl": [
      "STL/bh344b.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh344b.3mf"
     ],
     "source": [
      "ソース/bh344b.asm.txt"
@@ -22077,6 +22415,9 @@
     "stl": [
      "STL/bh344d.stl"
     ],
+    "color_3mf": [
+     "3MF/bh344d.3mf"
+    ],
     "source": [
      "ソース/bh344d.asm.txt"
     ],
@@ -22200,6 +22541,9 @@
     "stl": [
      "STL/bh342.stl"
     ],
+    "color_3mf": [
+     "3MF/bh342.3mf"
+    ],
     "source": [
      "ソース/bh342.asm.txt"
     ],
@@ -22298,6 +22642,9 @@
     ],
     "stl": [
      "STL/bh325s.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh325s.3mf"
     ],
     "source": [
      "ソース/bh325s.asm.txt"
@@ -22420,6 +22767,9 @@
     ],
     "stl": [
      "STL/bh333.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh333.3mf"
     ],
     "source": [
      "ソース/bh333.asm.txt"
@@ -22544,6 +22894,9 @@
     "stl": [
      "STL/bh361b.stl"
     ],
+    "color_3mf": [
+     "3MF/bh361b.3mf"
+    ],
     "source": [
      "ソース/bh361b.asm.txt"
     ],
@@ -22647,6 +23000,9 @@
     ],
     "stl": [
      "STL/bh363b.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh363b.3mf"
     ],
     "source": [
      "ソース/bh363b.asm.txt"
@@ -22784,6 +23140,9 @@
     ],
     "stl": [
      "STL/bh383b.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh383b.3mf"
     ],
     "source": [
      "ソース/bh383b.asm.txt"
@@ -22924,6 +23283,9 @@
     "stl": [
      "STL/bh381.stl"
     ],
+    "color_3mf": [
+     "3MF/bh381.3mf"
+    ],
     "source": [
      "ソース/bh381.asm.txt"
     ],
@@ -23021,6 +23383,9 @@
     ],
     "stl": [
      "STL/bh311d.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh311d.3mf"
     ],
     "source": [
      "ソース/bh311d.asm.txt"
@@ -23135,6 +23500,9 @@
     ],
     "stl": [
      "STL/bh311p.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh311p.3mf"
     ],
     "source": [
      "ソース/bh311p.asm.txt"
@@ -23261,6 +23629,9 @@
     ],
     "stl": [
      "STL/bh411p.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh411p.3mf"
     ],
     "source": [
      "ソース/bh411p.asm.txt"
@@ -23422,6 +23793,9 @@
     "stl": [
      "STL/bh411.stl"
     ],
+    "color_3mf": [
+     "3MF/bh411.3mf"
+    ],
     "source": [
      "ソース/bh411.asm.txt"
     ],
@@ -23544,6 +23918,9 @@
     "stl": [
      "STL/bh4113.stl"
     ],
+    "color_3mf": [
+     "3MF/bh4113.3mf"
+    ],
     "source": [
      "ソース/bh4113.asm.txt"
     ],
@@ -23650,6 +24027,9 @@
     ],
     "stl": [
      "STL/bh421.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh421.3mf"
     ],
     "source": [
      "ソース/bh421.asm.txt"
@@ -23762,6 +24142,9 @@
     ],
     "stl": [
      "STL/bh431.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh431.3mf"
     ],
     "source": [
      "ソース/bh431.asm.txt"
@@ -23916,6 +24299,9 @@
     "stl": [
      "STL/bh441.stl"
     ],
+    "color_3mf": [
+     "3MF/bh441.3mf"
+    ],
     "source": [
      "ソース/bh441.asm.txt"
     ],
@@ -24016,6 +24402,9 @@
     "stl": [
      "STL/bh441s.stl"
     ],
+    "color_3mf": [
+     "3MF/bh441s.3mf"
+    ],
     "source": [
      "ソース/bh441s.asm.txt"
     ],
@@ -24114,6 +24503,9 @@
     ],
     "stl": [
      "STL/bh511.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh511.3mf"
     ],
     "source": [
      "ソース/bh511.asm.txt"
@@ -24267,6 +24659,9 @@
     "stl": [
      "STL/bh511d.stl"
     ],
+    "color_3mf": [
+     "3MF/bh511d.3mf"
+    ],
     "source": [
      "ソース/bh511d.asm.txt"
     ],
@@ -24418,6 +24813,9 @@
     ],
     "stl": [
      "STL/bh521.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh521.3mf"
     ],
     "source": [
      "ソース/bh521.asm.txt"
@@ -24581,6 +24979,9 @@
     ],
     "stl": [
      "STL/bh521d.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh521d.3mf"
     ],
     "source": [
      "ソース/bh521d.asm.txt"
@@ -24746,6 +25147,9 @@
     ],
     "stl": [
      "STL/bh521p.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh521p.3mf"
     ],
     "source": [
      "ソース/bh521p.asm.txt"
@@ -24949,6 +25353,9 @@
     "stl": [
      "STL/bh121.stl"
     ],
+    "color_3mf": [
+     "3MF/bh121.3mf"
+    ],
     "source": [
      "ソース/bh121.asm.txt"
     ],
@@ -25052,6 +25459,9 @@
     ],
     "stl": [
      "STL/sbh331.stl"
+    ],
+    "color_3mf": [
+     "3MF/sbh331.3mf"
     ],
     "source": [
      "ソース/sbh331.asm.txt"
@@ -25158,6 +25568,9 @@
     "stl": [
      "STL/sbh341.stl"
     ],
+    "color_3mf": [
+     "3MF/sbh341.3mf"
+    ],
     "source": [
      "ソース/sbh341.asm.txt"
     ],
@@ -25260,6 +25673,9 @@
     ],
     "stl": [
      "STL/sbh381.stl"
+    ],
+    "color_3mf": [
+     "3MF/sbh381.3mf"
     ],
     "source": [
      "ソース/sbh381.asm.txt"
@@ -25365,6 +25781,9 @@
     "stl": [
      "STL/sbh321n.stl"
     ],
+    "color_3mf": [
+     "3MF/sbh321n.3mf"
+    ],
     "source": [
      "ソース/sbh321n.asm.txt"
     ],
@@ -25468,6 +25887,9 @@
     ],
     "stl": [
      "STL/sbh421n.stl"
+    ],
+    "color_3mf": [
+     "3MF/sbh421n.3mf"
     ],
     "source": [
      "ソース/sbh421n.asm.txt"
@@ -25574,6 +25996,9 @@
     "stl": [
      "STL/sbh421.stl"
     ],
+    "color_3mf": [
+     "3MF/sbh421.3mf"
+    ],
     "source": [
      "ソース/sbh421.asm.txt"
     ],
@@ -25679,6 +26104,9 @@
     "stl": [
      "STL/sbh441.stl"
     ],
+    "color_3mf": [
+     "3MF/sbh441.3mf"
+    ],
     "source": [
      "ソース/sbh441.asm.txt"
     ],
@@ -25776,6 +26204,9 @@
     ],
     "stl": [
      "STL/bh9v.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh9v.3mf"
     ],
     "source": [
      "ソース/bh9v.asm.txt"
@@ -25916,6 +26347,9 @@
     "stl": [
      "STL/bh9vd.stl"
     ],
+    "color_3mf": [
+     "3MF/bh9vd.3mf"
+    ],
     "source": [
      "ソース/bh9vd.asm.txt"
     ],
@@ -26055,6 +26489,9 @@
     ],
     "stl": [
      "STL/bh9v3p.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh9v3p.3mf"
     ],
     "source": [
      "ソース/bh9v3p.asm.txt"
@@ -26233,6 +26670,9 @@
     "stl": [
      "STL/sbh9v.stl"
     ],
+    "color_3mf": [
+     "3MF/sbh9v.3mf"
+    ],
     "source": [
      "ソース/sbh9v.asm.txt"
     ],
@@ -26331,6 +26771,9 @@
     ],
     "stl": [
      "STL/bhc18650x2.stl"
+    ],
+    "color_3mf": [
+     "3MF/bhc18650x2.3mf"
     ],
     "source": [
      "ソース/bhc18650x2.asm.txt"
@@ -26484,6 +26927,9 @@
     "stl": [
      "STL/bhc18650smt.stl"
     ],
+    "color_3mf": [
+     "3MF/bhc18650smt.3mf"
+    ],
     "source": [
      "ソース/bhc18650smt.asm.txt"
     ],
@@ -26596,6 +27042,9 @@
     "stl": [
      "STL/bhccr123a.stl"
     ],
+    "color_3mf": [
+     "3MF/bhccr123a.3mf"
+    ],
     "source": [
      "ソース/bhccr123a.asm.txt"
     ],
@@ -26707,6 +27156,9 @@
     ],
     "stl": [
      "STL/bh36v.stl"
+    ],
+    "color_3mf": [
+     "3MF/bh36v.3mf"
     ],
     "source": [
      "ソース/bh36v.asm.txt"
@@ -26860,6 +27312,9 @@
     "stl": [
      "STL/bhhalf.stl"
     ],
+    "color_3mf": [
+     "3MF/bhhalf.3mf"
+    ],
     "source": [
      "ソース/bhhalf.asm.txt"
     ],
@@ -26958,6 +27413,9 @@
     ],
     "stl": [
      "STL/ch01.stl"
+    ],
+    "color_3mf": [
+     "3MF/ch01.3mf"
     ],
     "source": [
      "ソース/ch01.asm.txt"
@@ -27087,6 +27545,9 @@
     "stl": [
      "STL/abs28.stl"
     ],
+    "color_3mf": [
+     "3MF/abs28.3mf"
+    ],
     "source": [
      "ソース/abs28.asm.txt"
     ],
@@ -27210,6 +27671,9 @@
     "stl": [
      "STL/s42.stl"
     ],
+    "color_3mf": [
+     "3MF/s42.3mf"
+    ],
     "source": [
      "ソース/s42.asm.txt"
     ],
@@ -27316,6 +27780,9 @@
     "stl": [
      "STL/cs54.stl"
     ],
+    "color_3mf": [
+     "3MF/cs54.3mf"
+    ],
     "source": [
      "ソース/cs54.asm.txt"
     ],
@@ -27415,6 +27882,9 @@
     ],
     "stl": [
      "STL/sh16k4.stl"
+    ],
+    "color_3mf": [
+     "3MF/sh16k4.3mf"
     ],
     "source": [
      "ソース/sh16k4.asm.txt"
@@ -27589,6 +28059,9 @@
     ],
     "stl": [
      "STL/re160f.stl"
+    ],
+    "color_3mf": [
+     "3MF/re160f.3mf"
     ],
     "source": [
      "ソース/re160f.asm.txt"
@@ -27821,6 +28294,9 @@
     "stl": [
      "STL/la401vn.stl"
     ],
+    "color_3mf": [
+     "3MF/la401vn.3mf"
+    ],
     "source": [
      "ソース/la401vn.asm.txt"
     ],
@@ -27951,6 +28427,9 @@
     ],
     "stl": [
      "STL/c551srd.stl"
+    ],
+    "color_3mf": [
+     "3MF/c551srd.3mf"
     ],
     "source": [
      "ソース/c551srd.asm.txt"
@@ -28092,6 +28571,9 @@
     "stl": [
      "STL/osl10326.stl"
     ],
+    "color_3mf": [
+     "3MF/osl10326.3mf"
+    ],
     "source": [
      "ソース/osl10326.asm.txt"
     ],
@@ -28221,6 +28703,9 @@
     ],
     "stl": [
      "STL/osx10201.stl"
+    ],
+    "color_3mf": [
+     "3MF/osx10201.3mf"
     ],
     "source": [
      "ソース/osx10201.asm.txt"
@@ -28370,6 +28855,9 @@
     ],
     "stl": [
      "STL/sl4515n.stl"
+    ],
+    "color_3mf": [
+     "3MF/sl4515n.3mf"
     ],
     "source": [
      "ソース/sl4515n.asm.txt"
@@ -28574,6 +29062,9 @@
     "stl": [
      "STL/dts63.stl"
     ],
+    "color_3mf": [
+     "3MF/dts63.3mf"
+    ],
     "source": [
      "ソース/dts63.asm.txt"
     ],
@@ -28730,6 +29221,9 @@
     "stl": [
      "STL/ps21b.stl"
     ],
+    "color_3mf": [
+     "3MF/ps21b.3mf"
+    ],
     "source": [
      "ソース/ps21b.asm.txt"
     ],
@@ -28871,6 +29365,9 @@
     ],
     "stl": [
      "STL/rs2688.stl"
+    ],
+    "color_3mf": [
+     "3MF/rs2688.3mf"
     ],
     "source": [
      "ソース/rs2688.asm.txt"
@@ -29026,6 +29523,9 @@
     ],
     "stl": [
      "STL/eds104.stl"
+    ],
+    "color_3mf": [
+     "3MF/eds104.3mf"
     ],
     "source": [
      "ソース/eds104.asm.txt"
@@ -29216,6 +29716,9 @@
     ],
     "stl": [
      "STL/sc1602b.stl"
+    ],
+    "color_3mf": [
+     "3MF/sc1602b.3mf"
     ],
     "source": [
      "ソース/sc1602b.asm.txt"
@@ -29538,6 +30041,9 @@
     "stl": [
      "STL/ms8p.stl"
     ],
+    "color_3mf": [
+     "3MF/ms8p.3mf"
+    ],
     "source": [
      "ソース/ms8p.asm.txt"
     ],
@@ -29710,6 +30216,9 @@
     "stl": [
      "STL/mpb16l.stl"
     ],
+    "color_3mf": [
+     "3MF/mpb16l.3mf"
+    ],
     "source": [
      "ソース/mpb16l.asm.txt"
     ],
@@ -29872,6 +30381,9 @@
     ],
     "stl": [
      "STL/sc2004.stl"
+    ],
+    "color_3mf": [
+     "3MF/sc2004.3mf"
     ],
     "source": [
      "ソース/sc2004.asm.txt"
@@ -30194,6 +30706,9 @@
     "stl": [
      "STL/aqm1602y.stl"
     ],
+    "color_3mf": [
+     "3MF/aqm1602y.3mf"
+    ],
     "source": [
      "ソース/aqm1602y.asm.txt"
     ],
@@ -30380,6 +30895,9 @@
     ],
     "stl": [
      "STL/so1602.stl"
+    ],
+    "color_3mf": [
+     "3MF/so1602.3mf"
     ],
     "source": [
      "ソース/so1602.asm.txt"
@@ -30662,6 +31180,9 @@
     "stl": [
      "STL/al12832.stl"
     ],
+    "color_3mf": [
+     "3MF/al12832.3mf"
+    ],
     "source": [
      "ソース/al12832.asm.txt"
     ],
@@ -30847,6 +31368,9 @@
     ],
     "stl": [
      "STL/qt095b.stl"
+    ],
+    "color_3mf": [
+     "3MF/qt095b.3mf"
     ],
     "source": [
      "ソース/qt095b.asm.txt"
@@ -31036,6 +31560,9 @@
     "stl": [
      "STL/rv100f.stl"
     ],
+    "color_3mf": [
+     "3MF/rv100f.3mf"
+    ],
     "source": [
      "ソース/rv100f.asm.txt"
     ],
@@ -31215,6 +31742,9 @@
     ],
     "stl": [
      "STL/jh16k6.stl"
+    ],
+    "color_3mf": [
+     "3MF/jh16k6.3mf"
     ],
     "source": [
      "ソース/jh16k6.asm.txt"
@@ -31430,6 +31960,9 @@
     "stl": [
      "STL/ptl60.stl"
     ],
+    "color_3mf": [
+     "3MF/ptl60.3mf"
+    ],
     "source": [
      "ソース/ptl60.asm.txt"
     ],
@@ -31628,6 +32161,9 @@
     "stl": [
      "STL/ec10e.stl"
     ],
+    "color_3mf": [
+     "3MF/ec10e.3mf"
+    ],
     "source": [
      "ソース/ec10e.asm.txt"
     ],
@@ -31788,6 +32324,9 @@
     ],
     "stl": [
      "STL/sr1712f.stl"
+    ],
+    "color_3mf": [
+     "3MF/sr1712f.3mf"
     ],
     "source": [
      "ソース/sr1712f.asm.txt"
@@ -32051,6 +32590,9 @@
     "stl": [
      "STL/erd210.stl"
     ],
+    "color_3mf": [
+     "3MF/erd210.3mf"
+    ],
     "source": [
      "ソース/erd210.asm.txt"
     ],
@@ -32213,6 +32755,9 @@
     "stl": [
      "STL/erd116.stl"
     ],
+    "color_3mf": [
+     "3MF/erd116.3mf"
+    ],
     "source": [
      "ソース/erd116.asm.txt"
     ],
@@ -32364,6 +32909,9 @@
     ],
     "stl": [
      "STL/tvgp01.stl"
+    ],
+    "color_3mf": [
+     "3MF/tvgp01.3mf"
     ],
     "source": [
      "ソース/tvgp01.asm.txt"
@@ -32520,6 +33068,9 @@
     "stl": [
      "STL/ts06104.stl"
     ],
+    "color_3mf": [
+     "3MF/ts06104.3mf"
+    ],
     "source": [
      "ソース/ts06104.asm.txt"
     ],
@@ -32650,6 +33201,9 @@
     ],
     "stl": [
      "STL/skhhlp.stl"
+    ],
+    "color_3mf": [
+     "3MF/skhhlp.3mf"
     ],
     "source": [
      "ソース/skhhlp.asm.txt"
@@ -32822,6 +33376,9 @@
     ],
     "stl": [
      "STL/eps104.stl"
+    ],
+    "color_3mf": [
+     "3MF/eps104.3mf"
     ],
     "source": [
      "ソース/eps104.asm.txt"
@@ -33005,6 +33562,9 @@
     "stl": [
      "STL/abs648.stl"
     ],
+    "color_3mf": [
+     "3MF/abs648.3mf"
+    ],
     "source": [
      "ソース/abs648.asm.txt"
     ],
@@ -33103,6 +33663,9 @@
     ],
     "stl": [
      "STL/k29.stl"
+    ],
+    "color_3mf": [
+     "3MF/k29.3mf"
     ],
     "source": [
      "ソース/k29.asm.txt"
@@ -33203,6 +33766,9 @@
     "stl": [
      "STL/k90s.stl"
     ],
+    "color_3mf": [
+     "3MF/k90s.3mf"
+    ],
     "source": [
      "ソース/k90s.asm.txt"
     ],
@@ -33301,6 +33867,9 @@
     ],
     "stl": [
      "STL/k66.stl"
+    ],
+    "color_3mf": [
+     "3MF/k66.3mf"
     ],
     "source": [
      "ソース/k66.asm.txt"
@@ -33410,6 +33979,9 @@
     ],
     "stl": [
      "STL/bme280.stl"
+    ],
+    "color_3mf": [
+     "3MF/bme280.3mf"
     ],
     "source": [
      "ソース/bme280.asm.txt"
@@ -33571,6 +34143,9 @@
     "stl": [
      "STL/adt7410.stl"
     ],
+    "color_3mf": [
+     "3MF/adt7410.3mf"
+    ],
     "source": [
      "ソース/adt7410.asm.txt"
     ],
@@ -33712,6 +34287,9 @@
     ],
     "stl": [
      "STL/ft234x.stl"
+    ],
+    "color_3mf": [
+     "3MF/ft234x.3mf"
     ],
     "source": [
      "ソース/ft234x.asm.txt"
@@ -33859,6 +34437,9 @@
     ],
     "stl": [
      "STL/pca9306.stl"
+    ],
+    "color_3mf": [
+     "3MF/pca9306.3mf"
     ],
     "source": [
      "ソース/pca9306.asm.txt"
@@ -34029,6 +34610,9 @@
     ],
     "stl": [
      "STL/drv8835.stl"
+    ],
+    "color_3mf": [
+     "3MF/drv8835.3mf"
     ],
     "source": [
      "ソース/drv8835.asm.txt"
@@ -34235,6 +34819,9 @@
     ],
     "stl": [
      "STL/tb6612.stl"
+    ],
+    "color_3mf": [
+     "3MF/tb6612.3mf"
     ],
     "source": [
      "ソース/tb6612.asm.txt"
@@ -34502,6 +35089,9 @@
     "stl": [
      "STL/hx711.stl"
     ],
+    "color_3mf": [
+     "3MF/hx711.3mf"
+    ],
     "source": [
      "ソース/hx711.asm.txt"
     ],
@@ -34721,6 +35311,9 @@
     "stl": [
      "STL/mhz19c.stl"
     ],
+    "color_3mf": [
+     "3MF/mhz19c.3mf"
+    ],
     "source": [
      "ソース/mhz19c.asm.txt"
     ],
@@ -34909,6 +35502,9 @@
     "stl": [
      "STL/sb412a.stl"
     ],
+    "color_3mf": [
+     "3MF/sb412a.3mf"
+    ],
     "source": [
      "ソース/sb412a.asm.txt"
     ],
@@ -35016,6 +35612,9 @@
     ],
     "stl": [
      "STL/dht11.stl"
+    ],
+    "color_3mf": [
+     "3MF/dht11.3mf"
     ],
     "source": [
      "ソース/dht11.asm.txt"
@@ -35175,6 +35774,9 @@
     ],
     "stl": [
      "STL/lsm6dsv16x.stl"
+    ],
+    "color_3mf": [
+     "3MF/lsm6dsv16x.3mf"
     ],
     "source": [
      "ソース/lsm6dsv16x.asm.txt"
@@ -35403,6 +36005,9 @@
     "stl": [
      "STL/bno055.stl"
     ],
+    "color_3mf": [
+     "3MF/bno055.3mf"
+    ],
     "source": [
      "ソース/bno055.asm.txt"
     ],
@@ -35562,6 +36167,9 @@
     "stl": [
      "STL/bmx055.stl"
     ],
+    "color_3mf": [
+     "3MF/bmx055.3mf"
+    ],
     "source": [
      "ソース/bmx055.asm.txt"
     ],
@@ -35690,6 +36298,9 @@
     ],
     "stl": [
      "STL/modulino_mv.stl"
+    ],
+    "color_3mf": [
+     "3MF/modulino_mv.3mf"
     ],
     "source": [
      "ソース/modulino_mv.asm.txt"
@@ -35967,6 +36578,9 @@
     "stl": [
      "STL/bb102.stl"
     ],
+    "color_3mf": [
+     "3MF/bb102.3mf"
+    ],
     "source": [
      "ソース/bb102.asm.txt"
     ],
@@ -36114,6 +36728,9 @@
     ],
     "stl": [
      "STL/de550.stl"
+    ],
+    "color_3mf": [
+     "3MF/de550.3mf"
     ],
     "source": [
      "ソース/de550.asm.txt"
@@ -36326,6 +36943,9 @@
     "stl": [
      "STL/grove_l.stl"
     ],
+    "color_3mf": [
+     "3MF/grove_l.3mf"
+    ],
     "source": [
      "ソース/grove_l.asm.txt"
     ],
@@ -36475,6 +37095,9 @@
     ],
     "stl": [
      "STL/hsin941.stl"
+    ],
+    "color_3mf": [
+     "3MF/hsin941.3mf"
     ],
     "source": [
      "ソース/hsin941.asm.txt"
@@ -36657,6 +37280,9 @@
     "stl": [
      "STL/udb05.stl"
     ],
+    "color_3mf": [
+     "3MF/udb05.3mf"
+    ],
     "source": [
      "ソース/udb05.asm.txt"
     ],
@@ -36785,6 +37411,9 @@
     ],
     "stl": [
      "STL/pkm13.stl"
+    ],
+    "color_3mf": [
+     "3MF/pkm13.3mf"
     ],
     "source": [
      "ソース/pkm13.asm.txt"
@@ -36933,6 +37562,9 @@
     "stl": [
      "STL/xt30f.stl"
     ],
+    "color_3mf": [
+     "3MF/xt30f.3mf"
+    ],
     "source": [
      "ソース/xt30f.asm.txt"
     ],
@@ -37035,6 +37667,9 @@
     "stl": [
      "STL/xt30m.stl"
     ],
+    "color_3mf": [
+     "3MF/xt30m.3mf"
+    ],
     "source": [
      "ソース/xt30m.asm.txt"
     ],
@@ -37134,6 +37769,9 @@
     ],
     "stl": [
      "STL/mj179ph.stl"
+    ],
+    "color_3mf": [
+     "3MF/mj179ph.3mf"
     ],
     "source": [
      "ソース/mj179ph.asm.txt"
@@ -37354,6 +37992,9 @@
     "stl": [
      "STL/dcdip.stl"
     ],
+    "color_3mf": [
+     "3MF/dcdip.3mf"
+    ],
     "source": [
      "ソース/dcdip.asm.txt"
     ],
@@ -37546,6 +38187,9 @@
     "stl": [
      "STL/usba5075.stl"
     ],
+    "color_3mf": [
+     "3MF/usba5075.3mf"
+    ],
     "source": [
      "ソース/usba5075.asm.txt"
     ],
@@ -37724,6 +38368,9 @@
     ],
     "stl": [
      "STL/usbb5075.stl"
+    ],
+    "color_3mf": [
+     "3MF/usbb5075.3mf"
     ],
     "source": [
      "ソース/usbb5075.asm.txt"
@@ -37911,6 +38558,9 @@
     ],
     "stl": [
      "STL/usbminib.stl"
+    ],
+    "color_3mf": [
+     "3MF/usbminib.3mf"
     ],
     "source": [
      "ソース/usbminib.asm.txt"
@@ -38110,6 +38760,9 @@
     "stl": [
      "STL/usbzx62.stl"
     ],
+    "color_3mf": [
+     "3MF/usbzx62.3mf"
+    ],
     "source": [
      "ソース/usbzx62.asm.txt"
     ],
@@ -38238,6 +38891,9 @@
     ],
     "stl": [
      "STL/usbmrusb.stl"
+    ],
+    "color_3mf": [
+     "3MF/usbmrusb.3mf"
     ],
     "source": [
      "ソース/usbmrusb.asm.txt"
@@ -38369,6 +39025,9 @@
     ],
     "stl": [
      "STL/usbcujc.stl"
+    ],
+    "color_3mf": [
+     "3MF/usbcujc.3mf"
     ],
     "source": [
      "ソース/usbcujc.asm.txt"
@@ -38540,6 +39199,9 @@
     ],
     "stl": [
      "STL/usbadip.stl"
+    ],
+    "color_3mf": [
+     "3MF/usbadip.3mf"
     ],
     "source": [
      "ソース/usbadip.asm.txt"
@@ -38755,6 +39417,9 @@
     "stl": [
      "STL/mrusbdip.stl"
     ],
+    "color_3mf": [
+     "3MF/mrusbdip.3mf"
+    ],
     "source": [
      "ソース/mrusbdip.asm.txt"
     ],
@@ -38902,6 +39567,9 @@
     ],
     "stl": [
      "STL/cdip5077.stl"
+    ],
+    "color_3mf": [
+     "3MF/cdip5077.3mf"
     ],
     "source": [
      "ソース/cdip5077.asm.txt"
@@ -39105,6 +39773,9 @@
     ],
     "stl": [
      "STL/mbpnl.stl"
+    ],
+    "color_3mf": [
+     "3MF/mbpnl.3mf"
     ],
     "source": [
      "ソース/mbpnl.asm.txt"
@@ -39336,6 +40007,9 @@
     "stl": [
      "STL/cpnl.stl"
     ],
+    "color_3mf": [
+     "3MF/cpnl.3mf"
+    ],
     "source": [
      "ソース/cpnl.asm.txt"
     ],
@@ -39522,6 +40196,9 @@
     ],
     "stl": [
      "STL/pico.stl"
+    ],
+    "color_3mf": [
+     "3MF/pico.3mf"
     ],
     "source": [
      "ソース/pico.asm.txt"
@@ -40004,6 +40681,9 @@
     ],
     "stl": [
      "STL/pico2w.stl"
+    ],
+    "color_3mf": [
+     "3MF/pico2w.3mf"
     ],
     "source": [
      "ソース/pico2w.asm.txt"
@@ -40491,6 +41171,9 @@
     "stl": [
      "STL/uno_r3.stl"
     ],
+    "color_3mf": [
+     "3MF/uno_r3.3mf"
+    ],
     "source": [
      "ソース/uno_r3.asm.txt"
     ],
@@ -40873,6 +41556,9 @@
     ],
     "stl": [
      "STL/uno_r4m.stl"
+    ],
+    "color_3mf": [
+     "3MF/uno_r4m.3mf"
     ],
     "source": [
      "ソース/uno_r4m.asm.txt"
@@ -41327,6 +42013,9 @@
     "stl": [
      "STL/nano.stl"
     ],
+    "color_3mf": [
+     "3MF/nano.3mf"
+    ],
     "source": [
      "ソース/nano.asm.txt"
     ],
@@ -41711,6 +42400,9 @@
     "stl": [
      "STL/xiao_rp2040.stl"
     ],
+    "color_3mf": [
+     "3MF/xiao_rp2040.3mf"
+    ],
     "source": [
      "ソース/xiao_rp2040.asm.txt"
     ],
@@ -41905,6 +42597,9 @@
     "stl": [
      "STL/xiao_esp32s3.stl"
     ],
+    "color_3mf": [
+     "3MF/xiao_esp32s3.3mf"
+    ],
     "source": [
      "ソース/xiao_esp32s3.asm.txt"
     ],
@@ -42089,6 +42784,9 @@
     "stl": [
      "STL/fa130.stl"
     ],
+    "color_3mf": [
+     "3MF/fa130.3mf"
+    ],
     "source": [
      "ソース/fa130.asm.txt"
     ],
@@ -42267,6 +42965,9 @@
     "stl": [
      "STL/re280.stl"
     ],
+    "color_3mf": [
+     "3MF/re280.3mf"
+    ],
     "source": [
      "ソース/re280.asm.txt"
     ],
@@ -42432,6 +43133,9 @@
     ],
     "stl": [
      "STL/ttmotor.stl"
+    ],
+    "color_3mf": [
+     "3MF/ttmotor.3mf"
     ],
     "source": [
      "ソース/ttmotor.asm.txt"
@@ -42678,6 +43382,9 @@
     "stl": [
      "STL/mg996r.stl"
     ],
+    "color_3mf": [
+     "3MF/mg996r.3mf"
+    ],
     "source": [
      "ソース/mg996r.asm.txt"
     ],
@@ -42853,6 +43560,9 @@
     "stl": [
      "STL/fm90.stl"
     ],
+    "color_3mf": [
+     "3MF/fm90.3mf"
+    ],
     "source": [
      "ソース/fm90.asm.txt"
     ],
@@ -43017,6 +43727,9 @@
     ],
     "stl": [
      "STL/hcsr04.stl"
+    ],
+    "color_3mf": [
+     "3MF/hcsr04.3mf"
     ],
     "source": [
      "ソース/hcsr04.asm.txt"
@@ -43230,6 +43943,9 @@
     ],
     "stl": [
      "STL/pizero2w.stl"
+    ],
+    "color_3mf": [
+     "3MF/pizero2w.3mf"
     ],
     "source": [
      "ソース/pizero2w.asm.txt"
@@ -43672,6 +44388,9 @@
     ],
     "stl": [
      "STL/ae_pca9685.stl"
+    ],
+    "color_3mf": [
+     "3MF/ae_pca9685.3mf"
     ],
     "source": [
      "ソース/ae_pca9685.asm.txt"
@@ -44198,6 +44917,9 @@
     "stl": [
      "STL/ae_vl53l0x.stl"
     ],
+    "color_3mf": [
+     "3MF/ae_vl53l0x.3mf"
+    ],
     "source": [
      "ソース/ae_vl53l0x.asm.txt"
     ],
@@ -44347,6 +45069,9 @@
     "stl": [
      "STL/fs90r_wheel.stl"
     ],
+    "color_3mf": [
+     "3MF/fs90r_wheel.3mf"
+    ],
     "source": [
      "ソース/fs90r_wheel.asm.txt"
     ],
@@ -44480,6 +45205,9 @@
     ],
     "stl": [
      "STL/sol0420.stl"
+    ],
+    "color_3mf": [
+     "3MF/sol0420.3mf"
     ],
     "source": [
      "ソース/sol0420.asm.txt"
@@ -44672,6 +45400,9 @@
     "stl": [
      "STL/loadcell_sc616c.stl"
     ],
+    "color_3mf": [
+     "3MF/loadcell_sc616c.3mf"
+    ],
     "source": [
      "ソース/loadcell_sc616c.asm.txt"
     ],
@@ -44827,6 +45558,9 @@
     ],
     "stl": [
      "STL/matrix8x8.stl"
+    ],
+    "color_3mf": [
+     "3MF/matrix8x8.3mf"
     ],
     "source": [
      "ソース/matrix8x8.asm.txt"
@@ -45076,6 +45810,9 @@
     "stl": [
      "STL/fan3010.stl"
     ],
+    "color_3mf": [
+     "3MF/fan3010.3mf"
+    ],
     "source": [
      "ソース/fan3010.asm.txt"
     ],
@@ -45227,6 +45964,9 @@
     ],
     "stl": [
      "STL/sts3032.stl"
+    ],
+    "color_3mf": [
+     "3MF/sts3032.3mf"
     ],
     "source": [
      "ソース/sts3032.asm.txt"
@@ -45436,6 +46176,9 @@
     ],
     "stl": [
      "STL/mg1012.stl"
+    ],
+    "color_3mf": [
+     "3MF/mg1012.3mf"
     ],
     "source": [
      "ソース/mg1012.asm.txt"

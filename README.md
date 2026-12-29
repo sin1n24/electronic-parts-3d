@@ -1,10 +1,12 @@
 # 電子部品 3Dライブラリ
 
+[English](README.en.md)
+
 **[カタログページで探す](https://sin1.studio/electronic-parts-3d/)** 名前・型番・秋月コードで検索でき、3Dで回して見られます。
 
 版 1.15.0 / 2026-12-29 / 単位 mm
 
-**合計 400 種**の3Dデータです。内訳は、データシートから起こした部品 239 種、メーカーの公式データから作った M5Stack 64 種・Adafruit 70 種・Waveshare 20 種、作者の基板とキット 7 種です。
+**合計 435 種**の3Dデータです。内訳は、データシートから起こした部品 239 種、メーカーの公式データから作った M5Stack 64 種・Adafruit 70 種・Waveshare 20 種・Espressif 35 種、作者の基板とキット 7 種です。
 
 秋月電子通商で買える電子部品を中心にした 239 種 (秋月コード 244 件、形状ファイル 264 種) を、公開されているデータシートやカタログの数字から起こした3Dモデルです。角度センサー RDC50 の4種は秋月での取り扱いを確認できておらず、メーカーカタログから作りました。
 **実物ではまだ測っていません。** 基板・ケース・治具を作る前に、使う部品を測り、詳しい人に確認してもらってください。
@@ -14,15 +16,17 @@
 
 ![部品を並べた図](画像/hero.jpg)
 
-**使い方**: 緑の「Code」ボタン →「Download ZIP」で全部まとめて手に入ります。1点だけなら `STEP/` か `STL/` のファイルを開いてダウンロードしてください。`カタログ.html` は、ダウンロードしてからブラウザで開くと、画像つきで寸法・注意・出典を見られます。
+**使い方**: 緑の「Code」ボタン →「Download ZIP」で全部まとめて手に入ります。1点だけなら `STEP/` `STL/` `3MF/` のファイルを開いてダウンロードしてください。`カタログ.html` は、ダウンロードしてからブラウザで開くと、画像つきで寸法・注意・出典を見られます。
 
 **M5Stack の製品**は、公式が公開しているデータ (MIT) から外形を取り出し、製品写真に合わせて色と画面などを足して、[`M5Stack/`](M5Stack/) に64種入れました。こちらは STL と、色付きの 3MF です。
 
 **Adafruit と Waveshare の製品**は、公式が公開している STEP (Adafruit は MIT、Waveshare は Apache-2.0) を変換して、[`Adafruit/`](Adafruit/) に70種、[`Waveshare/`](Waveshare/) に20種入れました。STL と色付きの 3MF があり、STEP は公式へのリンクを載せています。
 
+**Espressif の無線モジュール (ESP32 シリーズ)** は、公式の STEP を変換して [`Espressif/`](Espressif/) に35種入れました。**このフォルダだけ [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) です。** 商用でも使えますが、形を変えて配る時は、変えた形も同じライセンスで公開してください。
+
 **作者 (sin1's studio) がスイッチサイエンスで販売している基板とキット**は、[`sin1s_studio/`](sin1s_studio/) に7種あります。
 
-> Free 3D models of 400 electronic parts and boards: 239 (STEP / STL) drawn from public datasheets, 64 M5Stack, 70 Adafruit and 20 Waveshare products (STL / 3MF) based on official data, and 7 boards and kits by the author. Unofficial. Not yet checked against real parts. CC BY 4.0. The `M5Stack/` and `Adafruit/` folders are based on official repositories and stay under the MIT License; `Waveshare/` stays under the Apache License 2.0.
+> Free 3D models of 435 electronic parts and boards: 239 (STEP / STL / 3MF) drawn from public datasheets, 64 M5Stack, 70 Adafruit, 20 Waveshare and 35 Espressif products (STL / 3MF) based on official data, and 7 boards and kits by the author. Unofficial. Not yet checked against real parts. CC BY 4.0. The `M5Stack/` and `Adafruit/` folders are based on official repositories and stay under the MIT License; `Waveshare/` stays under the Apache License 2.0, and `Espressif/` under CC BY-SA 4.0.
 
 | 秋月コード | 型番 | 名称 | 等級 | ファイル名 |
 |---|---|---|---|---|
@@ -272,10 +276,11 @@
 
 ## 中身
 - `カタログ.html` 画像つきの一覧。部品ごとの寸法・穴・注意・出典
-- `STEP/` `STL/` CAD用と3Dプリント・表示用。コネクタは 2,3,4,5,6,8 極
+- `STEP/` `STL/` `3MF/` CAD用、3Dプリント用、色付きの表示用。STEP にも色が入っている (STL は色を持てない形式)。色は商品写真などに合わせた近似。コネクタは 2,3,4,5,6,8 極
 - `STEP/rkjxv_envelope.step` ジョイスティックのレバーが動く範囲。原点は傾きの中心 (基板面から 5.9)
 - `M5Stack/` M5Stack 公式データから取り出した外形 (STL、色付き3MF。MITライセンス)。一覧は `データ/m5stack.json`
 - `Adafruit/` `Waveshare/` 公式の STEP を変換した形 (STL、色付き3MF。MIT と Apache-2.0)。一覧は `データ/adafruit.json` と `データ/waveshare.json`
+- `Espressif/` 公式の STEP を変換した無線モジュール (STL、色付き3MF。CC BY-SA 4.0)。一覧は `データ/espressif.json`
 - `sin1s_studio/` 作者の基板とキット (STL、色付き3MF、一部 STEP。CC BY 4.0)。一覧は `データ/sin1s_studio.json`
 - `ソース/` 元の設計 (Partdown 形式)。コネクタの `poles` を変えると 2〜16 極を作れる (確認したのは8極まで)
 - `データ/library.json` 全情報の元。`parts.csv` `dimensions.csv` `holes.csv` は同じ内容の表
@@ -353,7 +358,7 @@
 - 30mm ファンの厚さは、図面が 10.5±0.3、仕様の表と商品名が 10。モデルは 10.5
 
 ## 版の記録
-- 1.15.0 (2026-12-29): Adafruit 70種 (MIT) と Waveshare 20種 (Apache-2.0) を、公式の STEP から変換して追加。sin1's studio の基板とキット7種を追加。前からある部品の形は変えていない
+- 1.15.0 (2026-12-29): Adafruit 70種 (MIT) と Waveshare 20種 (Apache-2.0) を、公式の STEP から変換して追加。Espressif の無線モジュール35種 (CC BY-SA 4.0) を、フォルダを分けて追加。sin1's studio の基板とキット7種を追加。データシートから起こした部品のすべて (265ファイル) に色付きの 3MF を追加。M5Stamp 6種の 3MF と画像に、基板のふちの金色の端子を追加。英語の説明 `README.en.md` を追加。前からある部品の形は変えていない
 - 1.14.0 (2026-12-28): ロボット・電子工作の定番11点 (HC-SR04、Raspberry Pi Zero 2 W、AE-PCA9685、AE-VL53L0X、FS90R 用タイヤ、ソレノイド ZHO-0420S、ロードセル SC616C、8×8 マトリクスLED、30mm ファン、STS3032、ギヤードモーター MG1012) を追加。M5Stack 公式データ (MIT) から取り出した外形64種を `M5Stack/` に追加。公式のCADデータがある7点に、そのリンクを追加。前の228部品の形は変えていない
 - 1.13.0 (2026-12-28): マイコンボード7点 (Raspberry Pi Pico と Pico 2 W、Arduino UNO Rev3・UNO R4 Minima・Nano、XIAO RP2040・ESP32S3) と、モーター・サーボ5点 (FA-130、RE-280、TTモーター、MG996R、FM90) を追加。前の216部品の形は変えていない
 - 1.12.1 (2026-12-27): 公開の準備。名前を「電子部品 3Dライブラリ」に変え、ライセンスを CC BY 4.0 に決めた。画像を JPG に変えた。形は変えていない
@@ -392,6 +397,8 @@ Provided "as is", without warranty of any kind. Use at your own risk.
 
 `Adafruit/` フォルダは [MIT ライセンス](Adafruit/LICENSE) (Copyright (c) 2016 Adafruit Industries)、`Waveshare/` フォルダは [Apache License 2.0](Waveshare/LICENSE) (Copyright 2026 Waveshare) です。`catalog/` の中の `ada_*` と `ws_*` も、それぞれ同じです。変えた所は各フォルダの README に書いています。
 
+`Espressif/` フォルダは [CC BY-SA 4.0](Espressif/LICENSE) (Espressif Systems、公式の例外つき) です。形を変えて配る時は、変えた形も同じライセンスで公開してください。`catalog/` の中の `esp_*` も同じです。
+
 それ以外は次のとおりです。
 
 [クリエイティブ・コモンズ 表示 4.0 国際 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ja)。商用利用、改変、再配布ができます。
@@ -404,7 +411,7 @@ Provided "as is", without warranty of any kind. Use at your own risk.
 
 ## 商標・その他
 - 会社名・製品名・型番は、各社の商標または登録商標です。部品を特定するためだけに使っています。各社の承認や提携を示すものではありません
-- 会社やブランドのロゴは、モデルにも画像にも入れていません (`M5Stack/` `Adafruit/` `Waveshare/` は公式の形をもとにしているので、元のデータにあるロゴや文字が残っている物があります。`sin1s_studio/` には作者の名前の印刷があります)
+- 会社やブランドのロゴは、モデルにも画像にも入れていません (`M5Stack/` `Adafruit/` `Waveshare/` `Espressif/` は公式の形をもとにしているので、元のデータにあるロゴや文字が残っている物があります。`sin1s_studio/` には作者の名前の印刷があります)
 - このライセンスは、元の製品についての商標権・意匠権・特許権を許諾するものではありません
 - 形状の作成にはAI (Claude) を使っています
 - データシート・図面・商品写真は同梱していません。各メーカーの出典リンクを参照してください

@@ -4,7 +4,7 @@ try{const s=sessionStorage.getItem('list');if(s)for(const a of document.querySel
 const pre=$('.ai pre'),cp=$('#copy');
 cp.onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText(pre.textContent)}catch(e){const r=document.createRange();$('.ai details').open=true;r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand&&document.execCommand('copy')}cp.textContent=ok?'コピーしました':'コピーできませんでした。下の文を選んでコピーしてください';setTimeout(()=>cp.textContent='AIに渡す文をコピー',2600)};
 let cur=0;const sel=$('#var');
-function files(){const f=D.f[cur];const a=document.querySelectorAll('.dl a');a[0].href=f.step;a[1].href=f.stl;a[0].querySelector('small').textContent=f.sk;a[1].querySelector('small').textContent=f.tk;pre.textContent=f.ai}
+function files(){const f=D.f[cur];const a=document.querySelectorAll('.dl a');a[0].href=f.step;a[1].href=f.stl;if(f.c3){a[2].href=f.c3;a[2].querySelector('small').textContent=f.ck}a[0].querySelector('small').textContent=f.sk;a[1].querySelector('small').textContent=f.tk;pre.textContent=f.ai}
 const metal=new Set(D.metal),clear=new Set(['#b9d2cf','#dfe8ee','#f0e7c0','#eef0e6']);
 const gl=cv.getContext('webgl2',{antialias:true,alpha:false});
 const fail=m=>{cv.style.visibility='hidden';img.style.display='';$('#msg').textContent=m;$('#t3').setAttribute('aria-pressed',false);$('#tp').setAttribute('aria-pressed',true)};
