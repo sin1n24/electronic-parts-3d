@@ -1,4 +1,5 @@
 (()=>{
+const EN=document.documentElement.lang==='en';
 const $=s=>document.querySelector(s),q=$('.q'),size=$('#size'),grade=$('#grade'),sort=$('#sort'),ul=$('.grid'),cats=[...document.querySelectorAll('.cats button')];
 const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/[ー\-‐‑–−_・/()（）,.]/g,'');
 const T=[...ul.children].map((el,i)=>({el,i,c:el.dataset.c,g:el.dataset.g,m:+el.dataset.m,v:+el.dataset.v,t:norm(el.querySelector('b').textContent),p:norm(el.querySelector('i').textContent),k:el.dataset.k.split(' ').map(norm).join(' ')}));
@@ -15,9 +16,9 @@ function draw(save=true){
   const by=sort.value;T.sort((a,b)=>by==='s'?a.v-b.v||a.i-b.i:by==='l'?b.v-a.v||a.i-b.i:b.s-a.s||a.i-b.i);
   const od=T.map(x=>x.i).join();if(od!==last){last=od;ul.append(...T.map(x=>x.el))}let e=0;for(const x of T)if(x.on&&e++<16)x.el.querySelector('img').loading='eager';
   for(const b of cats){const c=b.dataset.c;b.setAttribute('aria-pressed',c===cat);b.querySelector('span').textContent=c?n[c]||0:all}
-  $('#num').textContent=hit.length+'種';$('#clear').hidden=!(w.length||cat||size.value||grade.value);$('.none').hidden=hit.length>0;
+  $('#num').textContent=hit.length+(EN?hit.length===1?' part':' parts':'種');$('#clear').hidden=!(w.length||cat||size.value||grade.value);$('.none').hidden=hit.length>0;
   const u=new URLSearchParams;if(q.value.trim())u.set('q',q.value.trim());if(cat)u.set('c',cat);if(size.value)u.set('size',size.value);if(grade.value)u.set('grade',grade.value);if(by)u.set('sort',by);
-  const s=u.toString();if(save){history.replaceState(null,'',s?'?'+s:location.pathname)}try{sessionStorage.setItem('list',s)}catch(e){}
+  const s=u.toString();if(save){history.replaceState(null,'',s?'?'+s:location.pathname)}try{sessionStorage.setItem(EN?'list_en':'list',s)}catch(e){}
 }
 function read(){const u=new URLSearchParams(location.search);q.value=u.get('q')||'';const c=u.get('c')||'';cat=cats.some(b=>b.dataset.c===c)?c:'';for(const[e,k]of[[size,'size'],[grade,'grade'],[sort,'sort']]){e.value=u.get(k)||'';if(e.selectedIndex<0)e.value=''}draw(false)}
 q.addEventListener('input',()=>draw());for(const e of[size,grade,sort])e.addEventListener('change',()=>draw());

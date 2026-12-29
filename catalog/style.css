@@ -47,3 +47,7 @@ button,input,select{font:inherit;color:inherit}img{display:block;max-width:100%;
 .log li{padding:3px 0;display:flex;gap:1em}
 .log time{flex:none;font-variant-numeric:tabular-nums}
 .log p{margin:6px 0 0;font-size:14px}
+.lang{color:var(--ac);white-space:nowrap}
+.bar .lang{margin-left:auto}
+.top .lang{position:absolute;right:146px;top:9px;padding:6px 0}
+@media(max-width:600px){.top .lang{right:16px;top:6px}}

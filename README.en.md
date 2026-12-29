@@ -2,7 +2,7 @@
 
 [日本語](README.md)
 
-**[Browse the catalog](https://sin1.studio/electronic-parts-3d/)** and rotate each part in 3D. The catalog and part names are in Japanese, but you can search by part number.
+**[Browse the catalog in English](https://sin1.studio/electronic-parts-3d/en/)** and rotate each part in 3D. Detailed notes for the 239 datasheet parts are in Japanese.
 
 Version 1.15.0 / 2026-12-29 / units: mm
 
@@ -44,7 +44,7 @@ Files outside the folders below are [CC BY 4.0](https://creativecommons.org/lice
 
 Files in `catalog/` starting with `m5_`, `ada_`, `ws_` and `esp_` follow the license of the matching folder.
 
-Please do not sell the data as is. This is a request from the author, not an added license condition.
+Please do not sell the part data on its own as a product. Building it into software, including paid versions, or using it in designs, products, articles and videos is welcome. This is a request from the author, not an added license condition.
 
 ## Notes
 
