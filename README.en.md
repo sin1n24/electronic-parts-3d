@@ -31,6 +31,10 @@ The full list with part numbers is in [README.md](README.md). Machine-readable d
 - The models are the size of the part itself. Add your own clearance when you design a case.
 - Each datasheet part has a grade. **A**: the main dimensions come from drawings. **B**: some dimensions were read off a drawing or estimated. **C**: important dimensions are estimated, so measure the part first.
 
+## Used by
+
+- [Solidra](https://solidra.duckdns.org/), a 3D CAD app: a feature for picking electronic parts and placing them in an assembly (in development). [Example on a breadboard](https://x.com/Solidra3D/status/2137749996422545720) (in Japanese)
+
 ## License
 
 Files outside the folders below are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Commercial use and changes are allowed with credit. If you change a shape, please say so. Example credit:
