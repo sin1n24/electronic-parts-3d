@@ -7,7 +7,7 @@ part "出力軸 SG92R" {
   param d: length = 4.8 in 4.6..5 "外径 (推定)"
   param teeth: count = 21 in 20..25 "歯数 (推定)"
   let r = d / 2
-  sketch gear_plan on xy(10.8) {
+  sketch gear_plan on xy(11.05) {
     core = circle(r: r - 0.3)
     tooth = polygon([[r - 0.4, -0.3], [r - 0.33, -0.3], [r, -0.08], [r, 0.08], [r - 0.33, 0.3], [r - 0.4, 0.3]])
     outline = core + spin(tooth, count: teeth)

@@ -8,7 +8,7 @@ Version 1.18.0 / 2026-12-30 / units: mm
 
 Free 3D models of **514** electronic parts and boards, for designing cases, jigs and mounts.
 
-**These models have not been checked against real parts yet.** Measure the parts you use, and have someone with experience check your design, before you make a board, case or jig.
+**Most of these models have not been checked against real parts yet** (we have started with the mounting holes of the SG92R servo). Measure the parts you use, and have someone with experience check your design, before you make a board, case or jig.
 
 ![A selection of the 435 parts](画像/ogp.jpg)
 
