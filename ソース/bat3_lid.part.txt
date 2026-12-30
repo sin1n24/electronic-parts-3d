@@ -3,22 +3,30 @@ part "ふた" {
   material "PP" (density: 0.00091 g/mm3)
   color "#1b1c1e"
   made by injection_mold
-  // ふたを付けた高さ16 (商品ページ) から本体の高さを引いた厚さ
-  param length: length = 63 in 62..65 "長さ (商品ページ)"
+  // 両側と線の側が本体の縁の外へ回り込む。ふたを付けた高さ16 は商品ページ、ほかは写真からの推定
   param width: length = 37 in 36..38 "幅 (商品ページ)"
-  param base: length = 12.5 in 12.2..13.5 "本体の高さ (推定)"
+  param base: length = 9.4 in 8.5..10.5 "回り込む所の下端 (推定)"
   param total: length = 16 in 15.5..16.5 "ふたを付けた高さ (商品ページ)"
-  sketch plan on xy(base) { outline = rect(length, width, corner: 1.5) }
+  let x0 = -29.4
+  let x1 = 31.5
+  sketch plan on xy(base) { outline = rect(x1 - x0, width, center: [(x0 + x1) / 2, 0], corner: 1) }
   lid = extrude(plan, total - base)
   top_rim = fillet(edges(lid.end), 0.8)
+  // 本体の縁が入る所。端の板の側は開いている
+  sketch rail_plan on xy(11.4) { r = rect(30.4 - x0 + 2, width - 1, center: [(30.4 + x0 - 2) / 2, 0]) }
+  rail = cut(rail_plan, depth: 11.4 - base)
   // 裏側のくぼみ
-  sketch inside_plan on xy(total - 1.5) { inside = rect(length - 2.8, width - 2.8, corner: 0.5) }
-  inside = cut(inside_plan, depth: total - base - 1.5)
-  // 両端の爪
-  sketch tab_plan on xy(base - 2.2) { t = repeat(rect(1.2, 5), at: [[length / 2 - 0.7, 10.4], [length / 2 - 0.7, -10.4], [-length / 2 + 0.7, 10.4], [-length / 2 + 0.7, -10.4]]) }
-  tabs = extrude(tab_plan, 2.4)
+  sketch inside_plan on xy(total - 1.5) { inside = rect(57.6, width - 2.4, center: [1, 0], corner: 0.5) }
+  inside = cut(inside_plan, depth: total - 1.5 - 11.3)
+  // ずらす時に電池の頭が通る逃げ (推定)
+  sketch pass_plan on xy(12.4) { p = rect(6, width - 2.4, center: [x0, 0]) }
+  pass_cut = cut(pass_plan, depth: 1.1)
+  // 端の板に差し込む爪
+  sketch tab_plan on yz(x0 + 0.5) { t = repeat(rect(6, 1.2), at: [[10.4, 13.9], [-10.4, 13.9]]) }
+  tabs = extrude(tab_plan, 1.4, down: true)
   // 小さな穴。位置は写真から採寸
-  sketch hole_plan on xy(total) { h = circle(d: 2, center: [-24, 7.4]) }
+  sketch hole_plan on xy(total) { h = circle(d: 2, center: [24.9, -7.4]) }
   screw_hole = cut(hole_plan, depth: 2)
+  frame slide = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

@@ -6,11 +6,17 @@ part "ケース本体" {
   // 原点は底の中央。+X がスイッチ側。長さと幅は商品ページ、ほかは商品写真からの採寸
   param length: length = 63 in 62..65 "長さ (商品ページ)"
   param width: length = 37 in 36..38 "幅 (商品ページ)"
-  param height: length = 12.5 in 12.2..13.5 "ふたなしの高さ (推定。作る前に実測)"
+  param height: length = 11.3 in 11..12 "底から縁まで (実測)"
+  param end_t: length = 2 in 1.5..2.5 "端の板の厚さ (実測)"
+  param shoulder: length = 9.4 in 8.5..10.5 "外側の段の高さ (写真からの推定)"
   param floor: length = 1.4 in 1..1.5 "底の厚さ (推定)"
   sketch plan on xy { outline = rect(length, width, corner: 1.5) }
   body = extrude(plan, height)
   bottom_rim = fillet(edges(body.start), 0.8)
+  // リード線と反対の端の板。厚さ 2 は実測、上端 16 はふたの上面と同じとした (写真)
+  sketch end_plan on yz(-length / 2) { p = rect(width, 16, center: [0, 8], corner: 1.2) }
+  end_plate = extrude(end_plan, end_t)
+  end_rim = fillet(edges(end_plate.start), 0.6)
   // 電池が3本並ぶ部屋。長さ52は、電池 44.5 とばねと接点の分
   sketch bay_plan on xy(height) { bay = rect(52, width - 2.1, center: [-3.9, 0]) }
   bay = cut(bay_plan, depth: height - floor)
@@ -26,8 +32,11 @@ part "ケース本体" {
   // リード線の出口
   sketch exit_plan on yz(length / 2) { e = repeat(circle(d: 1.7), at: [[-3.4, 4], [-5.4, 4]]) }
   wire_exit = cut(exit_plan, depth: 3)
-  // ふたの爪が入る切り欠き
-  sketch notch_plan on xy(height) { n = repeat(rect(4, 5.4), at: [[length / 2, 10.4], [length / 2, -10.4], [-length / 2, 10.4], [-length / 2, -10.4]]) }
-  notches = cut(notch_plan, depth: 2.4)
+  // 縁の段。外側が低く、内側の縁が 11.3 まで立つ。段の高さと縁の厚さは写真からの推定
+  sketch step_plan on xy(height) { ring = rect(length + 4, width + 4) - rect(length / 2 + 30.3, width - 1.1, center: [15.15 - length / 4, 0]) }
+  step = cut(step_plan, depth: height - shoulder)
+  // ふたの爪が入るくぼみ (写真から採寸)
+  sketch slot_plan on yz(-length / 2 + end_t) { s = repeat(rect(6.4, 1.6), at: [[10.4, 13.9], [-10.4, 13.9]]) }
+  slots = cut(slot_plan, depth: 1.2)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

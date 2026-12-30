@@ -13,9 +13,10 @@ assembly "電池ボックス 単4x3本 ふた・スイッチ付" {
   use knob = part("bat3_knob.part")
   frame rail = place(origin: [0, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
   joint on_off = prismatic(rail, knob.slide, same_way: true, limit: -1.5..1.5 mm, at: -1.5 mm)
-  // ふたは真上に外れる
+  // ふたはリード線の側へずらして外す (爪の向きからの推定)
   use lid = part("bat3_lid.part")
-  joint lid_off = prismatic(case.o, lid.o, same_way: true, limit: 0..60 mm, at: 0 mm)
+  frame lid_rail = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  joint lid_off = prismatic(lid_rail, lid.slide, same_way: true, limit: 0..70 mm, at: 0 mm)
   frame seat1 = place(origin: [-3.9, 12, 6.8], z: [1, 0, 0], x: [0, 0, 1])
   use spring1 = part("bat3_spring.part")
   joint j_spring1 = fixed(seat1, spring1.o, same_way: true)
