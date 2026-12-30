@@ -1,0 +1,582 @@
+{
+ "source": "https://github.com/arduino/docs-content",
+ "commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+ "retrieved": "2026-12-30",
+ "license": "CC BY-SA 4.0",
+ "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+ "copyright": "Arduino (arduino/docs-content)",
+ "changes": "STEPを三角形の形に変換し、向きと原点をそろえた。基板などの色を、公式の絵に近い色に変えた。形と大きさは変えていない (曲面は細かい平面で近似)",
+ "units": "mm",
+ "parts": [
+  {
+   "id": "ard_giga_r1_wifi",
+   "title": "GIGA R1 WiFi",
+   "sku": "ABX00063",
+   "kind": "マイコンボード",
+   "size_mm": [
+    104.0,
+    53.34000015258789,
+    12.079999923706055
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_giga_r1_wifi.stl",
+   "color_3mf": "Arduino/3MF/ard_giga_r1_wifi.3mf",
+   "image": "Arduino/画像/ard_giga_r1_wifi.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/mega/boards/giga-r1-wifi/downloads/ABX00063-step.zip",
+   "original_path": "content/hardware/mega/boards/giga-r1-wifi/downloads/ABX00063-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "f076520d0943832415bf1f64be52c37f70b8fb91"
+  },
+  {
+   "id": "ard_giga_display_shield",
+   "title": "GIGA Display Shield",
+   "sku": "ASX00039",
+   "kind": "拡張ボード",
+   "size_mm": [
+    106.0,
+    80.0,
+    16.65999984741211
+   ],
+   "note": "画面のある面を上にしています。画面と基板の間をつなぐ物は、公式データに入っていません",
+   "stl": "Arduino/STL/ard_giga_display_shield.stl",
+   "color_3mf": "Arduino/3MF/ard_giga_display_shield.3mf",
+   "image": "Arduino/画像/ard_giga_display_shield.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/mega/shields/giga-display-shield/downloads/ASX00039-step.zip",
+   "original_path": "content/hardware/mega/shields/giga-display-shield/downloads/ASX00039-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "a5dd214dacd50f9b8c0ce5e25088966e8eac83db"
+  },
+  {
+   "id": "ard_modulino_buttons",
+   "title": "Modulino Buttons",
+   "sku": "ABX00110",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    25.360000610351562,
+    4.579999923706055
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_modulino_buttons.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_buttons.3mf",
+   "image": "Arduino/画像/ard_modulino_buttons.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-buttons/downloads/ABX00110-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-buttons/downloads/ABX00110-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "f1ec938649776b59c4160720904deb65449acd47"
+  },
+  {
+   "id": "ard_modulino_buzzer",
+   "title": "Modulino Buzzer",
+   "sku": "ABX00108",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    25.360000610351562,
+    4.639999866485596
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_modulino_buzzer.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_buzzer.3mf",
+   "image": "Arduino/画像/ard_modulino_buzzer.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-buzzer/downloads/ABX00108-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-buzzer/downloads/ABX00108-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "87199d90e549f5faabb22a16b14acc4706aeb07f"
+  },
+  {
+   "id": "ard_modulino_distance",
+   "title": "Modulino Distance",
+   "sku": "ABX00102",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    25.360000610351562,
+    4.579999923706055
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_modulino_distance.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_distance.3mf",
+   "image": "Arduino/画像/ard_modulino_distance.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-distance/downloads/ABX00102-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-distance/downloads/ABX00102-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "128370a16164e7caedb7b785441ac0c1732e8f35"
+  },
+  {
+   "id": "ard_modulino_extender",
+   "title": "Modulino Extender",
+   "sku": "ABX00174",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    25.360000610351562,
+    4.579999923706055
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_modulino_extender.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_extender.3mf",
+   "image": "Arduino/画像/ard_modulino_extender.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-extender/downloads/ABX00174-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-extender/downloads/ABX00174-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "ae493d6f2c5b6ea812c04fb1c8b437a368b3bf6b"
+  },
+  {
+   "id": "ard_modulino_hub",
+   "title": "Modulino Hub",
+   "sku": "ABX00100",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    25.360000610351562,
+    5.929999828338623
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_modulino_hub.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_hub.3mf",
+   "image": "Arduino/画像/ard_modulino_hub.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-hub/downloads/ABX00100-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-hub/downloads/ABX00100-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "a48fa9dabbc1c57fd9fb51b8117ff3ddf33b6f03"
+  },
+  {
+   "id": "ard_modulino_joystick",
+   "title": "Modulino Joystick",
+   "sku": "ABX00135",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    27.5,
+    36.95000076293945
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_modulino_joystick.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_joystick.3mf",
+   "image": "Arduino/画像/ard_modulino_joystick.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-joystick/downloads/ABX00135-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-joystick/downloads/ABX00135-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "b953f3b985e791fd29e5fc4992303fc9ff385f7b"
+  },
+  {
+   "id": "ard_modulino_knob",
+   "title": "Modulino Knob",
+   "sku": "ABX00107",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    25.360000610351562,
+    21.1299991607666
+   ],
+   "note": "軸に付けるつまみは入っていません",
+   "stl": "Arduino/STL/ard_modulino_knob.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_knob.3mf",
+   "image": "Arduino/画像/ard_modulino_knob.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-knob/downloads/ABX00107-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-knob/downloads/ABX00107-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "7ececcc8bf09126d09ff7983ea0d634e8578f77b"
+  },
+  {
+   "id": "ard_modulino_latch_relay",
+   "title": "Modulino Latch Relay",
+   "sku": "ABX00138",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    25.360000610351562,
+    14.399999618530273
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_modulino_latch_relay.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_latch_relay.3mf",
+   "image": "Arduino/画像/ard_modulino_latch_relay.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-latch/downloads/ABX00138-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-latch/downloads/ABX00138-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "0705e9664da91b22bab60d00d697ad5ff4fd3f3a"
+  },
+  {
+   "id": "ard_modulino_light",
+   "title": "Modulino Light",
+   "sku": "ABX00111",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    25.360000610351562,
+    4.579999923706055
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_modulino_light.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_light.3mf",
+   "image": "Arduino/画像/ard_modulino_light.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-light/downloads/ABX00111-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-light/downloads/ABX00111-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "7cc79fdc73752a5ef2a984f4109a41daf4151ad4"
+  },
+  {
+   "id": "ard_modulino_led_matrix",
+   "title": "Modulino LED Matrix",
+   "sku": "ABX00152",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    25.360000610351562,
+    4.579999923706055
+   ],
+   "note": "公式のファイルは名前が .zip ですが、中身は tar.gz 形式です",
+   "stl": "Arduino/STL/ard_modulino_led_matrix.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_led_matrix.3mf",
+   "image": "Arduino/画像/ard_modulino_led_matrix.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-matrix/downloads/ABX00152-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-matrix/downloads/ABX00152-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "0a9905af9689415decb53d591df8f49377b8d54f"
+  },
+  {
+   "id": "ard_modulino_motors",
+   "title": "Modulino Motors",
+   "sku": "ABX00114",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    25.360000610351562,
+    12.149999618530273
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_modulino_motors.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_motors.3mf",
+   "image": "Arduino/画像/ard_modulino_motors.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-motors/downloads/ABX00114-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-motors/downloads/ABX00114-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "6a64418d8e6b58b43d1d371c4e4ca586bb56f296"
+  },
+  {
+   "id": "ard_modulino_movement",
+   "title": "Modulino Movement",
+   "sku": "ABX00101",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    25.360000610351562,
+    4.579999923706055
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_modulino_movement.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_movement.3mf",
+   "image": "Arduino/画像/ard_modulino_movement.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-movement/downloads/ABX00101-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-movement/downloads/ABX00101-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "377eb96e230fbbd8c89122931b0a925bc3f13154"
+  },
+  {
+   "id": "ard_modulino_pixels",
+   "title": "Modulino Pixels",
+   "sku": "ABX00109",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    25.360000610351562,
+    4.579999923706055
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_modulino_pixels.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_pixels.3mf",
+   "image": "Arduino/画像/ard_modulino_pixels.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-pixels/downloads/ABX00109-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-pixels/downloads/ABX00109-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "8f9c2f2dcf2e1d8d76bd0fd1c13e93b3b6ed4630"
+  },
+  {
+   "id": "ard_modulino_thermo",
+   "title": "Modulino Thermo",
+   "sku": "ABX00103",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    25.360000610351562,
+    4.579999923706055
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_modulino_thermo.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_thermo.3mf",
+   "image": "Arduino/画像/ard_modulino_thermo.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-thermo/downloads/ABX00103-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-thermo/downloads/ABX00103-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "53b1436a5d89ebcb3a1f9ee26c13369eceabbf83"
+  },
+  {
+   "id": "ard_modulino_vibro",
+   "title": "Modulino Vibro",
+   "sku": "ABX00130",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    41.0,
+    25.360000610351562,
+    5.21999979019165
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_modulino_vibro.stl",
+   "color_3mf": "Arduino/3MF/ard_modulino_vibro.3mf",
+   "image": "Arduino/画像/ard_modulino_vibro.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/modulino/modulino-nodes/modulino-vibro/downloads/ABX00130-step.zip",
+   "original_path": "content/hardware/modulino/modulino-nodes/modulino-vibro/downloads/ABX00130-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "d115d4e35fc62e5858de20a6d8ac2e65bae1e692"
+  },
+  {
+   "id": "ard_nano_esp32",
+   "title": "Nano ESP32",
+   "sku": "ABX00083",
+   "kind": "マイコンボード",
+   "size_mm": [
+    44.290000915527344,
+    17.780000686645508,
+    11.699999809265137
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_nano_esp32.stl",
+   "color_3mf": "Arduino/3MF/ard_nano_esp32.3mf",
+   "image": "Arduino/画像/ard_nano_esp32.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/nano/boards/nano-esp32/downloads/ABX00083-step.zip",
+   "original_path": "content/hardware/nano/boards/nano-esp32/downloads/ABX00083-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "59dd0c835a0c37bfa6a4416b34e4ef440b4096ec"
+  },
+  {
+   "id": "ard_nano_matter",
+   "title": "Nano Matter",
+   "sku": "ABX00112",
+   "kind": "マイコンボード",
+   "size_mm": [
+    44.290000915527344,
+    17.780000686645508,
+    4.78000020980835
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_nano_matter.stl",
+   "color_3mf": "Arduino/3MF/ard_nano_matter.3mf",
+   "image": "Arduino/画像/ard_nano_matter.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/nano/boards/nano-matter/downloads/ABX00112-step.zip",
+   "original_path": "content/hardware/nano/boards/nano-matter/downloads/ABX00112-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "ba50860f8bcbb8f31e66975bbc7695d36d379343"
+  },
+  {
+   "id": "ard_nano_r4",
+   "title": "Nano R4",
+   "sku": "ABX00142",
+   "kind": "マイコンボード",
+   "size_mm": [
+    44.290000915527344,
+    17.780000686645508,
+    4.809999942779541
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_nano_r4.stl",
+   "color_3mf": "Arduino/3MF/ard_nano_r4.3mf",
+   "image": "Arduino/画像/ard_nano_r4.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/nano/boards/nano-r4/downloads/ABX00142-step.zip",
+   "original_path": "content/hardware/nano/boards/nano-r4/downloads/ABX00142-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "eae68df8c138d2e5ef4f50a300c2637662702631"
+  },
+  {
+   "id": "ard_nano_connector_carrier",
+   "title": "Nano Connector Carrier",
+   "sku": "ASX00061",
+   "kind": "拡張ボード",
+   "size_mm": [
+    43.18000030517578,
+    30.06999969482422,
+    14.130000114440918
+   ],
+   "note": "Nano 本体は入っていません",
+   "stl": "Arduino/STL/ard_nano_connector_carrier.stl",
+   "color_3mf": "Arduino/3MF/ard_nano_connector_carrier.3mf",
+   "image": "Arduino/画像/ard_nano_connector_carrier.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/nano/carriers/nano-connector-carrier/downloads/ASX00061-step.zip",
+   "original_path": "content/hardware/nano/carriers/nano-connector-carrier/downloads/ASX00061-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "e1b064172f5b054f11ec9200e0ca079d4bff52f1"
+  },
+  {
+   "id": "ard_nicla_sense_env",
+   "title": "Nicla Sense Env",
+   "sku": "ABX00089",
+   "kind": "センサー・入出力モジュール",
+   "size_mm": [
+    22.860000610351562,
+    22.860000610351562,
+    5.429999828338623
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_nicla_sense_env.stl",
+   "color_3mf": "Arduino/3MF/ard_nicla_sense_env.3mf",
+   "image": "Arduino/画像/ard_nicla_sense_env.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/nicla/boards/nicla-sense-env/downloads/ABX00089-step.zip",
+   "original_path": "content/hardware/nicla/boards/nicla-sense-env/downloads/ABX00089-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "11462a7e00b98b7c333f98d31a8cb54ae0482448"
+  },
+  {
+   "id": "ard_nicla_sense_me",
+   "title": "Nicla Sense ME",
+   "sku": "ABX00050",
+   "kind": "マイコンボード",
+   "size_mm": [
+    22.860000610351562,
+    24.170000076293945,
+    5.400000095367432
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_nicla_sense_me.stl",
+   "color_3mf": "Arduino/3MF/ard_nicla_sense_me.3mf",
+   "image": "Arduino/画像/ard_nicla_sense_me.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/nicla/boards/nicla-sense-me/downloads/ABX00050-step.zip",
+   "original_path": "content/hardware/nicla/boards/nicla-sense-me/downloads/ABX00050-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "d3f189c725a23726350b8ff26f5db7379b58298c"
+  },
+  {
+   "id": "ard_nicla_vision",
+   "title": "Nicla Vision",
+   "sku": "ABX00051",
+   "kind": "マイコンボード",
+   "size_mm": [
+    22.860000610351562,
+    32.83000183105469,
+    8.979999542236328
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_nicla_vision.stl",
+   "color_3mf": "Arduino/3MF/ard_nicla_vision.3mf",
+   "image": "Arduino/画像/ard_nicla_vision.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/nicla/boards/nicla-vision/downloads/ABX00051-step.zip",
+   "original_path": "content/hardware/nicla/boards/nicla-vision/downloads/ABX00051-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "9b74009764ead8a625292da904b66aff147a4ad9"
+  },
+  {
+   "id": "ard_nicla_voice",
+   "title": "Nicla Voice",
+   "sku": "ABX00061",
+   "kind": "マイコンボード",
+   "size_mm": [
+    22.860000610351562,
+    24.170000076293945,
+    5.400000095367432
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_nicla_voice.stl",
+   "color_3mf": "Arduino/3MF/ard_nicla_voice.3mf",
+   "image": "Arduino/画像/ard_nicla_voice.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/nicla/boards/nicla-voice/downloads/ABX00061-step.zip",
+   "original_path": "content/hardware/nicla/boards/nicla-voice/downloads/ABX00061-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "25c2ea8c236b025d63a504f65a6dd61ae5ea6030"
+  },
+  {
+   "id": "ard_portenta_c33",
+   "title": "Portenta C33",
+   "sku": "ABX00074",
+   "kind": "マイコンボード",
+   "size_mm": [
+    66.93000030517578,
+    25.399999618530273,
+    11.699999809265137
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_portenta_c33.stl",
+   "color_3mf": "Arduino/3MF/ard_portenta_c33.3mf",
+   "image": "Arduino/画像/ard_portenta_c33.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/pro/boards/portenta-c33/downloads/ABX00074-step.zip",
+   "original_path": "content/hardware/pro/boards/portenta-c33/downloads/ABX00074-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "26c8e447b5c219fa5c0bce495f286a53eb58f4e7"
+  },
+  {
+   "id": "ard_uno_q",
+   "title": "UNO Q",
+   "sku": "ABX00162",
+   "kind": "マイコンボード",
+   "size_mm": [
+    69.0999984741211,
+    53.34000015258789,
+    16.0
+   ],
+   "note": "公式の簡略版 (simplified)。部品は箱に近い形です。公式の色が1色だけなので、基板と部品を色分けしました",
+   "stl": "Arduino/STL/ard_uno_q.stl",
+   "color_3mf": "Arduino/3MF/ard_uno_q.3mf",
+   "image": "Arduino/画像/ard_uno_q.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/uno/boards/uno-q/downloads/ABX00162-step.zip",
+   "original_path": "content/hardware/uno/boards/uno-q/downloads/ABX00162-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "0dcbd04031ebb03b8af3c6055ad55b2a670a0fb4"
+  },
+  {
+   "id": "ard_uno_r4_wifi",
+   "title": "UNO R4 WiFi",
+   "sku": "ABX00087",
+   "kind": "マイコンボード",
+   "size_mm": [
+    70.54000091552734,
+    53.34000015258789,
+    14.5
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_uno_r4_wifi.stl",
+   "color_3mf": "Arduino/3MF/ard_uno_r4_wifi.3mf",
+   "image": "Arduino/画像/ard_uno_r4_wifi.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/uno/boards/uno-r4-wifi/downloads/ABX00087-step.zip",
+   "original_path": "content/hardware/uno/boards/uno-r4-wifi/downloads/ABX00087-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "1fdf43444c9367be01c34f6de0a49c3eb65d0067"
+  },
+  {
+   "id": "ard_uno_breakout_carrier",
+   "title": "UNO Breakout Carrier",
+   "sku": "ASX00085",
+   "kind": "拡張ボード",
+   "size_mm": [
+    107.5999984741211,
+    53.34000015258789,
+    12.699999809265137
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_uno_breakout_carrier.stl",
+   "color_3mf": "Arduino/3MF/ard_uno_breakout_carrier.3mf",
+   "image": "Arduino/画像/ard_uno_breakout_carrier.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/uno/carriers/uno-breakout-carrier/downloads/ASX00085-step.zip",
+   "original_path": "content/hardware/uno/carriers/uno-breakout-carrier/downloads/ASX00085-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "7577e8740243945e360725ad375b1a707c11d28f"
+  },
+  {
+   "id": "ard_uno_media_carrier",
+   "title": "UNO Media Carrier",
+   "sku": "ASX00083",
+   "kind": "拡張ボード",
+   "size_mm": [
+    68.58000183105469,
+    56.5,
+    12.149999618530273
+   ],
+   "note": "",
+   "stl": "Arduino/STL/ard_uno_media_carrier.stl",
+   "color_3mf": "Arduino/3MF/ard_uno_media_carrier.3mf",
+   "image": "Arduino/画像/ard_uno_media_carrier.jpg",
+   "original": "https://github.com/arduino/docs-content/blob/35a348a5c24b00d6e41bd9d2e762e6a8b9302f38/content/hardware/uno/carriers/uno-media-carrier/downloads/ASX00083-step.zip",
+   "original_path": "content/hardware/uno/carriers/uno-media-carrier/downloads/ASX00083-step.zip",
+   "original_commit": "35a348a5c24b00d6e41bd9d2e762e6a8b9302f38",
+   "original_git_blob": "bc4931a66c89beaf4d87f6fa8d4e9eacd73e998c"
+  }
+ ]
+}

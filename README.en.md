@@ -4,9 +4,9 @@
 
 **[Browse the catalog in English](https://sin1.studio/electronic-parts-3d/en/)** and rotate each part in 3D. Detailed notes for the 239 datasheet parts are in Japanese.
 
-Version 1.15.1 / 2026-12-30 / units: mm
+Version 1.16.0 / 2026-12-30 / units: mm
 
-Free 3D models of **435** electronic parts and boards, for designing cases, jigs and mounts.
+Free 3D models of **465** electronic parts and boards, for designing cases, jigs and mounts.
 
 **These models have not been checked against real parts yet.** Measure the parts you use, and have someone with experience check your design, before you make a board, case or jig.
 
@@ -21,6 +21,7 @@ Free 3D models of **435** electronic parts and boards, for designing cases, jigs
 | [`Adafruit/`](Adafruit/) | 70 boards, converted from the official STEP files | STL, color 3MF | MIT |
 | [`Waveshare/`](Waveshare/) | 20 ESP32 boards, converted from the official STEP files | STL, color 3MF | Apache 2.0 |
 | [`Espressif/`](Espressif/) | 35 ESP32 modules, converted from the official STEP files | STL, color 3MF | **CC BY-SA 4.0** |
+| [`Arduino/`](Arduino/) | 30 boards and modules, converted from the official STEP files | STL, color 3MF | **CC BY-SA 4.0** |
 | [`sin1s_studio/`](sin1s_studio/) | 7 boards and kits by the author | STL, color 3MF, some STEP | CC BY 4.0 |
 
 The full list with part numbers is in [README.md](README.md). Machine-readable data is in `データ/` (`library.json`, `parts.csv`, `dimensions.csv`, `holes.csv`).
@@ -47,8 +48,9 @@ Files outside the folders below are [CC BY 4.0](https://creativecommons.org/lice
 - `Adafruit/`: MIT, Copyright (c) 2016 Adafruit Industries
 - `Waveshare/`: Apache License 2.0, Copyright 2026 Waveshare
 - `Espressif/`: CC BY-SA 4.0, Espressif Systems, with its official exception. If you share a changed shape, share it under the same license.
+- `Arduino/`: CC BY-SA 4.0, Arduino. If you share a changed shape, share it under the same license.
 
-Files in `catalog/` starting with `m5_`, `ada_`, `ws_` and `esp_` follow the license of the matching folder.
+Files in `catalog/` starting with `m5_`, `ada_`, `ws_`, `esp_` and `ard_` follow the license of the matching folder.
 
 Please do not sell the part data on its own as a product. Building it into software, including paid versions, or using it in designs, products, articles and videos is welcome. This is a request from the author, not an added license condition.
 

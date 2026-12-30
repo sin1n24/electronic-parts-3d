@@ -20,3 +20,8 @@ Exception: the Espressif/ folder is adapted from https://github.com/espressif/ki
 is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0), with the
 exception stated in Espressif/LICENSE. https://creativecommons.org/licenses/by-sa/4.0/legalcode
 Adapted versions must be shared under the same license. The same applies to catalog/mesh/esp_* and catalog/thumb/esp_*.
+
+Exception: the Arduino/ folder is adapted from https://github.com/arduino/docs-content by Arduino and is licensed under
+the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0). See Arduino/LICENSE.
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Adapted versions must be shared under the same license. The same applies to catalog/mesh/ard_* and catalog/thumb/ard_*.

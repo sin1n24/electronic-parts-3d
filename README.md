@@ -4,9 +4,9 @@
 
 **[カタログページで探す](https://sin1.studio/electronic-parts-3d/)** 名前・型番・秋月コードで検索でき、3Dで回して見られます。
 
-版 1.15.1 / 2026-12-30 / 単位 mm
+版 1.16.0 / 2026-12-30 / 単位 mm
 
-**合計 435 種**の3Dデータです。内訳は、データシートから起こした部品 239 種、メーカーの公式データから作った M5Stack 64 種・Adafruit 70 種・Waveshare 20 種・Espressif 35 種、作者の基板とキット 7 種です。
+**合計 465 種**の3Dデータです。内訳は、データシートから起こした部品 239 種、メーカーの公式データから作った M5Stack 64 種・Adafruit 70 種・Waveshare 20 種・Espressif 35 種・Arduino 30 種、作者の基板とキット 7 種です。
 
 秋月電子通商で買える電子部品を中心にした 239 種 (秋月コード 244 件、形状ファイル 264 種) を、公開されているデータシートやカタログの数字から起こした3Dモデルです。角度センサー RDC50 の4種は秋月での取り扱いを確認できておらず、メーカーカタログから作りました。
 **実物ではまだ測っていません。** 基板・ケース・治具を作る前に、使う部品を測り、詳しい人に確認してもらってください。
@@ -22,11 +22,13 @@
 
 **Adafruit と Waveshare の製品**は、公式が公開している STEP (Adafruit は MIT、Waveshare は Apache-2.0) を変換して、[`Adafruit/`](Adafruit/) に70種、[`Waveshare/`](Waveshare/) に20種入れました。STL と色付きの 3MF があり、STEP は公式へのリンクを載せています。
 
-**Espressif の無線モジュール (ESP32 シリーズ)** は、公式の STEP を変換して [`Espressif/`](Espressif/) に35種入れました。**このフォルダだけ [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) です。** 商用でも使えますが、形を変えて配る時は、変えた形も同じライセンスで公開してください。
+**Espressif の無線モジュール (ESP32 シリーズ)** は、公式の STEP を変換して [`Espressif/`](Espressif/) に35種入れました。**このフォルダは [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) です。** 商用でも使えますが、形を変えて配る時は、変えた形も同じライセンスで公開してください。
+
+**Arduino の製品 (UNO R4 WiFi、Nano ESP32、Modulino など)** は、公式の STEP を変換して [`Arduino/`](Arduino/) に30種入れました。こちらも **CC BY-SA 4.0** で、使い方の条件は Espressif と同じです。
 
 **作者 (sin1's studio) がスイッチサイエンスで販売している基板とキット**は、[`sin1s_studio/`](sin1s_studio/) に7種あります。
 
-> Free 3D models of 435 electronic parts and boards: 239 (STEP / STL / 3MF) drawn from public datasheets, 64 M5Stack, 70 Adafruit, 20 Waveshare and 35 Espressif products (STL / 3MF) based on official data, and 7 boards and kits by the author. Unofficial. Not yet checked against real parts. CC BY 4.0. The `M5Stack/` and `Adafruit/` folders are based on official repositories and stay under the MIT License; `Waveshare/` stays under the Apache License 2.0, and `Espressif/` under CC BY-SA 4.0.
+> Free 3D models of 465 electronic parts and boards: 239 (STEP / STL / 3MF) drawn from public datasheets, 64 M5Stack, 70 Adafruit, 20 Waveshare, 35 Espressif and 30 Arduino products (STL / 3MF) based on official data, and 7 boards and kits by the author. Unofficial. Not yet checked against real parts. CC BY 4.0. The `M5Stack/` and `Adafruit/` folders are based on official repositories and stay under the MIT License; `Waveshare/` stays under the Apache License 2.0, and `Espressif/` and `Arduino/` under CC BY-SA 4.0.
 
 | 秋月コード | 型番 | 名称 | 等級 | ファイル名 |
 |---|---|---|---|---|
@@ -281,6 +283,7 @@
 - `M5Stack/` M5Stack 公式データから取り出した外形 (STL、色付き3MF。MITライセンス)。一覧は `データ/m5stack.json`
 - `Adafruit/` `Waveshare/` 公式の STEP を変換した形 (STL、色付き3MF。MIT と Apache-2.0)。一覧は `データ/adafruit.json` と `データ/waveshare.json`
 - `Espressif/` 公式の STEP を変換した無線モジュール (STL、色付き3MF。CC BY-SA 4.0)。一覧は `データ/espressif.json`
+- `Arduino/` 公式の STEP を変換した形 (STL、色付き3MF。CC BY-SA 4.0)。一覧は `データ/arduino.json`
 - `sin1s_studio/` 作者の基板とキット (STL、色付き3MF、一部 STEP。CC BY 4.0)。一覧は `データ/sin1s_studio.json`
 - `ソース/` 元の設計 (Partdown 形式)。コネクタの `poles` を変えると 2〜16 極を作れる (確認したのは8極まで)
 - `データ/library.json` 全情報の元。`parts.csv` `dimensions.csv` `holes.csv` は同じ内容の表
@@ -359,6 +362,7 @@
 - 30mm ファンの厚さは、図面が 10.5±0.3、仕様の表と商品名が 10。モデルは 10.5
 
 ## 版の記録
+- 1.16.0 (2026-12-30): Arduino 30種 (UNO R4 WiFi、UNO Q、GIGA R1 WiFi、Nano ESP32、Nano R4、Nicla、Modulino など。CC BY-SA 4.0) を、公式の STEP から変換して `Arduino/` に追加。前からある部品の形は変えていない
 - 1.15.1 (2026-12-30): ご指摘を受けて、電池ボックス56種の STL と 3MF を軽くした (STL は合計 187MB から 39MB)。細かすぎたばねの面の分け方を粗くした。ばねの寸法と巻き数、ほかの部分の形、STEP は変えていない。点検してくださった方、ありがとうございました
 - 1.15.0 (2026-12-29): Adafruit 70種 (MIT) と Waveshare 20種 (Apache-2.0) を、公式の STEP から変換して追加。Espressif の無線モジュール35種 (CC BY-SA 4.0) を、フォルダを分けて追加。sin1's studio の基板とキット7種を追加。データシートから起こした部品のすべて (265ファイル) に色付きの 3MF を追加。M5Stamp 6種の 3MF と画像に、基板のふちの金色の端子を追加。英語の説明 `README.en.md` を追加。前からある部品の形は変えていない
 - 1.14.0 (2026-12-28): ロボット・電子工作の定番11点 (HC-SR04、Raspberry Pi Zero 2 W、AE-PCA9685、AE-VL53L0X、FS90R 用タイヤ、ソレノイド ZHO-0420S、ロードセル SC616C、8×8 マトリクスLED、30mm ファン、STS3032、ギヤードモーター MG1012) を追加。M5Stack 公式データ (MIT) から取り出した外形64種を `M5Stack/` に追加。公式のCADデータがある7点に、そのリンクを追加。前の228部品の形は変えていない
@@ -404,6 +408,8 @@ Provided "as is", without warranty of any kind. Use at your own risk.
 
 `Espressif/` フォルダは [CC BY-SA 4.0](Espressif/LICENSE) (Espressif Systems、公式の例外つき) です。形を変えて配る時は、変えた形も同じライセンスで公開してください。`catalog/` の中の `esp_*` も同じです。
 
+`Arduino/` フォルダは [CC BY-SA 4.0](Arduino/LICENSE) (Arduino、[arduino/docs-content](https://github.com/arduino/docs-content) から) です。形を変えて配る時は、変えた形も同じライセンスで公開してください。`catalog/` の中の `ard_*` も同じです。
+
 それ以外は次のとおりです。
 
 [クリエイティブ・コモンズ 表示 4.0 国際 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ja)。商用利用、改変、再配布ができます。
@@ -416,7 +422,7 @@ Provided "as is", without warranty of any kind. Use at your own risk.
 
 ## 商標・その他
 - 会社名・製品名・型番は、各社の商標または登録商標です。部品を特定するためだけに使っています。各社の承認や提携を示すものではありません
-- 会社やブランドのロゴは、モデルにも画像にも入れていません (`M5Stack/` `Adafruit/` `Waveshare/` `Espressif/` は公式の形をもとにしているので、元のデータにあるロゴや文字が残っている物があります。`sin1s_studio/` には作者の名前の印刷があります)
+- 会社やブランドのロゴは、モデルにも画像にも入れていません (`M5Stack/` `Adafruit/` `Waveshare/` `Espressif/` `Arduino/` は公式の形をもとにしているので、元のデータにあるロゴや文字が残っている物があります。`sin1s_studio/` には作者の名前の印刷があります)
 - このライセンスは、元の製品についての商標権・意匠権・特許権を許諾するものではありません
 - 形状の作成にはAI (Claude) を使っています
 - データシート・図面・商品写真は同梱していません。各メーカーの出典リンクを参照してください
