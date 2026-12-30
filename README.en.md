@@ -4,7 +4,7 @@
 
 **[Browse the catalog in English](https://sin1.studio/electronic-parts-3d/en/)** and rotate each part in 3D. Detailed notes for the 239 datasheet parts are in Japanese.
 
-Version 1.15.0 / 2026-12-29 / units: mm
+Version 1.15.1 / 2026-12-30 / units: mm
 
 Free 3D models of **435** electronic parts and boards, for designing cases, jigs and mounts.
 
