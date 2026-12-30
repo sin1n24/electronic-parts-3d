@@ -14,7 +14,7 @@ button,input,select{font:inherit;color:inherit}img{display:block;max-width:100%;
 .cats button{display:flex;justify-content:space-between;gap:10px;min-height:44px;align-items:center;text-align:left;border:0;background:none;padding:6px 12px;border-radius:6px;cursor:pointer}.cats button span{color:var(--sub);font-variant-numeric:tabular-nums}
 .cats button small{font-size:12px;white-space:nowrap;color:var(--sub);margin-right:auto}.cats button[aria-pressed=true] small{color:#fff}
 @media(min-width:901px){.cats{top:84px;gap:1px;max-height:calc(100vh - 92px);overflow-y:auto;padding:3px}.cats button{font-size:15px;line-height:1.3;gap:6px;padding:4px 9px;flex:none}}
-@media(min-width:901px) and (pointer:fine){.cats button{min-height:30px}}
+@media(min-width:901px) and (pointer:fine){.cats button{min-height:28px}}
 .cats button:hover{background:#dfe4ea}.cats button[aria-pressed=true]{background:var(--ink);color:#fff}.cats button[aria-pressed=true] span{color:#fff}
 .n{margin:0 0 12px;display:flex;gap:14px;align-items:center;min-height:32px}.nt{font-size:14px;color:var(--sub);margin-left:auto}.n button{border:0;background:none;color:var(--ac);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:4px;min-height:32px}
 .grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:12px}
