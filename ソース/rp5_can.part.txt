@@ -1,0 +1,11 @@
+partdown 2
+part "無線モジュールのふた" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c6c4bc"
+  made by stamp
+  // rough: 大きさは図、高さ 1.5 は推定
+  sketch can_plan on xy(1.4) { s = rect(10.47, 13.09, center: [-30.065, 14.325]) }
+  can = extrude(can_plan, 1.5)
+  rim = fillet(edges(can.end), 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

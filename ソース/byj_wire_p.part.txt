@@ -1,0 +1,10 @@
+partdown 2
+part "リード線 (桃)" {
+  material "PVC" (density: 0.002 g/mm3)
+  color "#e39ac6"
+  made by "extrusion"
+  // rough: 太さは写真からの採寸で推定。実物は長い (100〜250) が、向きが分かるように 20 で切った形
+  sketch plan on xz(23.1) { w = circle(d: 1, center: [-1, -9]) }
+  wire = extrude(plan, 22)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

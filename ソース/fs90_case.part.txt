@@ -10,6 +10,7 @@ part "サーボ本体" {
   param flange: length = 32.3 in 32.2..32.4 "フランジの長さ (図面 32.3±0.1)"
   param pitch: length = 27.7 in 27.6..27.8 "取付穴の間隔 (図面 27.7±0.1)"
   param hole_to_axis: length = 8.7 in 8.6..8.8 "取付穴から軸 (図面 8.7±0.1)"
+  param exit_z: length = -10.9 in -13..-10 "ケーブルの出口の高さ (写真から採寸)"
   let mid_x = hole_to_axis - pitch / 2
   // 本体。上面は底から below + 6.7
   sketch body_plan on xy(-below) { outline = rect(length, width, center: [mid_x, 0], corner: 0.4) }
@@ -41,5 +42,8 @@ part "サーボ本体" {
   // 銘板のくぼみ (位置と大きさは採寸)
   sketch label_plan on xy(6.7) { label = rect(6.4, 9.5, center: [-12.4, 0], corner: 0.3) }
   label = cut(label_plan, depth: 0.1)
+  // ケーブルの出口。rough: 高さは写真から採寸
+  sketch exit_plan on yz(mid_x + length / 2) { e = repeat(circle(d: 1.2), at: [[-1.2, exit_z], [0, exit_z], [1.2, exit_z]]) }
+  cable_exit = cut(exit_plan, depth: 2)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

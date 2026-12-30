@@ -1,0 +1,10 @@
+partdown 2
+part "電源ボタン" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#e9e7e0"
+  made by injection_mold
+  // 端から 0.45 出る。中心は下の端から 18.4 (図面)
+  sketch p0 on xy(2.11) { r = rect(0.84, 2.01, center: [-42.53, -9.62]) }
+  b0 = extrude(p0, 1.97)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

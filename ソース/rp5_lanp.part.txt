@@ -1,0 +1,10 @@
+partdown 2
+part "LAN の端子" {
+  material "360 brass"
+  color "#d9b44a"
+  made by stamp
+  // rough: 位置は推定
+  sketch p0 on xy(4.8) { r = repeat(rect(10, 0.35), at: [[37.6, -21.38], [37.6, -20.36], [37.6, -19.34], [37.6, -18.32], [37.6, -17.3], [37.6, -16.28], [37.6, -15.26], [37.6, -14.24]]) }
+  b0 = extrude(p0, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

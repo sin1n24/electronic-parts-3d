@@ -1,0 +1,31 @@
+{
+ "source": "https://github.com/TheRobotStudio/SO-ARM100",
+ "commit": "141aea7bcac2744d92998e30268c413202a56f96",
+ "retrieved": "2026-12-30",
+ "license": "Apache-2.0",
+ "copyright": "The Robot Studio (SO-ARM100)",
+ "changes": "STEPを三角形の形に変換し、原点をそろえ、色を付けた。形と大きさは変えていない (曲面は細かい平面で近似)",
+ "units": "mm",
+ "parts": [
+  {
+   "id": "sts3215",
+   "title": "シリアルサーボ STS3215",
+   "sku": "STS3215",
+   "kind": "モーター",
+   "size_mm": [
+    45.400001525878906,
+    24.799999237060547,
+    39.599998474121094
+   ],
+   "note": "元のデータが1色だけなので、ケース・円板・ねじ・線の出口を色分けしました。色は実物と違うことがあります。裏側の6本の円柱 (3本×2組) が、ケーブルのつながる所です。ケーブルは入っていません",
+   "stl": "SO-ARM100/STL/sts3215.stl",
+   "color_3mf": "SO-ARM100/3MF/sts3215.3mf",
+   "image": "SO-ARM100/画像/sts3215.jpg",
+   "original": "https://github.com/TheRobotStudio/SO-ARM100/blob/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO100/STS3215_03a.step",
+   "original_path": "STEP/SO100/STS3215_03a.step",
+   "original_commit": "141aea7bcac2744d92998e30268c413202a56f96",
+   "original_git_blob": "133997c1e2a6c1acd10b753572569438153a9d0e",
+   "manufacturer": "Feetech"
+  }
+ ]
+}

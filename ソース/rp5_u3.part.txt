@@ -1,0 +1,15 @@
+partdown 2
+part "USB 3.0 の金具" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cfd0d2"
+  made by stamp
+  // 中心は下の端から 29.1 (図面)、大きさは図
+  // rough: 口の高さの位置は推定
+  sketch b_plan on yz(28.44) { s = rect(13, 15.6, center: [1.1, 9.5]) }
+  b = extrude(b_plan, 16.6)
+  sketch f_plan on yz(45.04) { s = rect(14.6, 16.4, center: [1.1, 9.5]) - rect(12.5, 14.9, center: [1.1, 9.5]) }
+  f = extrude(f_plan, 0.34)
+  sketch m_plan on yz(45.04) { s = rect(12.5, 5.12, center: [1.1, 6]) + rect(12.5, 5.12, center: [1.1, 13.4]) }
+  m = cut(m_plan, depth: 14)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

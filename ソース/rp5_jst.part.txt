@@ -1,0 +1,21 @@
+partdown 2
+part "電池・UART・ファンのコネクター" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#eee9dc"
+  made by injection_mold
+  // 大きさは図、高さ 4.4 は図面
+  // rough: 口の形は推定
+  sketch w0_plan on xy(1.4) { s = rect(4.02, 2.89, center: [-23.52, -23.265]) }
+  w0 = extrude(w0_plan, 4.38)
+  sketch c0_plan on xy(5.78) { s = rect(3.02, 1.89, center: [-23.52, -23.265]) }
+  c0 = cut(c0_plan, depth: 3.2)
+  sketch w1_plan on xy(1.4) { s = rect(5.33, 3.21, center: [-10.165, -24.125]) }
+  w1 = extrude(w1_plan, 4.38)
+  sketch c1_plan on xy(5.78) { s = rect(4.33, 2.21, center: [-10.165, -24.125]) }
+  c1 = cut(c1_plan, depth: 3.2)
+  sketch w2_plan on xy(1.4) { s = rect(3, 5.99, center: [24.23, 23.975]) }
+  w2 = extrude(w2_plan, 4.38)
+  sketch c2_plan on xy(5.78) { s = rect(2, 4.99, center: [24.23, 23.975]) }
+  c2 = cut(c2_plan, depth: 3.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

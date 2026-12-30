@@ -1,0 +1,18 @@
+partdown 2
+part "IC などの黒い部品" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#232427"
+  made by injection_mold
+  // rough: 位置と大きさは公式の寸法図の線から。高さは図に見えないものが推定
+  sketch p0 on xy(1.4) { r = rect(14.5, 10.02, center: [-9.36, 11.03]) + rect(1.32, 2.93, center: [13.56, 19.93]) + rect(2.01, 1.19, center: [-37.16, -14.12]) + rect(2.01, 1.2, center: [-37.16, -10.7]) }
+  b0 = extrude(p0, 1)
+  sketch p1 on xy(1.4) { r = rect(1.98, 1.19, center: [-25.46, -14.12]) + rect(1.98, 1.2, center: [-25.46, -10.7]) + repeat(rect(1.2, 2.01), at: [[-34.17, -18.66], [-30.75, -18.66], [-28.18, -18.66]]) }
+  b1 = extrude(p1, 1)
+  sketch p2 on xy(1.4) { r = rect(11.99, 12, center: [15.88, 6.97]) }
+  b2 = extrude(p2, 1.2)
+  sketch p3 on xy(1.4) { r = rect(6, 6, center: [-31.32, -12.82]) + rect(2.02, 3, center: [0.38, -16.65]) }
+  b3 = extrude(p3, 0.8)
+  sketch p4 on xy(1.4) { r = rect(4.31, 7.31, center: [24.98, 15.98]) }
+  b4 = extrude(p4, 1.9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -11,4 +11,8 @@ assembly "ソレノイド ZHO-0420S-05A4.5" {
   joint j3 = fixed(frame.o, pl.o, same_way: true)
   joint j4 = fixed(frame.o, ring.o, same_way: true)
   joint j5 = fixed(frame.o, sp.o, same_way: true)
+  use wire_1 = part("sol_wire_1.part")
+  use wire_2 = part("sol_wire_2.part")
+  joint c0 = fixed(frame.o, wire_1.o, same_way: true)
+  joint c1 = fixed(frame.o, wire_2.o, same_way: true)
 }

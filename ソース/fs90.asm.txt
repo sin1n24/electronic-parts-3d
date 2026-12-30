@@ -3,4 +3,10 @@ assembly "サーボ FS90" {
   use case = part("fs90_case.part", below: 15.7)
   use output = part("fs90_output.part")
   joint turn = revolute(case.o, output.o, same_way: true, limit: -90..90 deg, at: 0 deg)
+  use wire_gnd = part("servo_wire_gnd.part", y: -1.2, z0: -10.9, x0: 6.1)
+  use wire_vcc = part("servo_wire_vcc.part", y: 0.0, z0: -10.9, x0: 6.1)
+  use wire_sig = part("servo_wire_sig.part", y: 1.2, z0: -10.9, x0: 6.1)
+  joint c0 = fixed(case.o, wire_gnd.o, same_way: true)
+  joint c1 = fixed(case.o, wire_vcc.o, same_way: true)
+  joint c2 = fixed(case.o, wire_sig.o, same_way: true)
 }

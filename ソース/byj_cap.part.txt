@@ -8,5 +8,8 @@ part "線の出口のカバー" {
   cap = extrude(plan, 16.6)
   sketch tongue_plan on xy { t = rect(12.7, 9.05, center: [0, -19.1]) }
   tongue_seat = cut(tongue_plan, depth: 0.8)
+  // 線の出口。rough: 高さは写真からの推定
+  sketch exit_plan on xz(25.1) { s = repeat(circle(d: 1), at: [[-2, -9], [-1, -9], [0, -9], [1, -9], [2, -9]]) }
+  cable_exit = cut(exit_plan, depth: 2)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

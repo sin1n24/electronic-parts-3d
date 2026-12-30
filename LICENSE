@@ -25,3 +25,13 @@ Exception: the Arduino/ folder is adapted from https://github.com/arduino/docs-c
 the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0). See Arduino/LICENSE.
 https://creativecommons.org/licenses/by-sa/4.0/legalcode
 Adapted versions must be shared under the same license. The same applies to catalog/mesh/ard_* and catalog/thumb/ard_*.
+
+Exception: the KiCad/ folder is adapted from https://gitlab.com/kicad/libraries/kicad-packages3D by the KiCad Libraries
+contributors and is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)
+with the KiCad library exception. See KiCad/LICENSE. The same applies to catalog/mesh/kc_* and catalog/thumb/kc_*.
+
+Exception: the SO-ARM100/ folder is adapted from https://github.com/TheRobotStudio/SO-ARM100 and is licensed under the
+Apache License 2.0. See SO-ARM100/LICENSE. The same applies to catalog/mesh/sts3215.* and catalog/thumb/sts3215.*.
+
+Exception: the LILYGO/ folder is adapted from repositories of https://github.com/Xinyuan-LilyGO and is licensed under the
+MIT License. See LILYGO/LICENSE. The same applies to catalog/mesh/lg_* and catalog/thumb/lg_*.

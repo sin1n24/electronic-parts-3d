@@ -4,10 +4,11 @@ part "ケーブル (茶)" {
   color "#6b4030"
   made by "extrusion"
   param y: length = 0 in -2..2 "位置"
-  param z0: length = -12 in -15..-10 "高さ"
-  param x0: length = 6 in 5..7 "本体の端"
-  // rough: 太さ1.2は推定。長いケーブルを6で切った形
-  sketch plan on yz(x0 - 2) { w = circle(d: 1.2, center: [y, z0]) }
-  wire = extrude(plan, 8)
+  param z0: length = -12 in -25..-10 "高さ"
+  param x0: length = 6 in 5..18 "出口の端"
+  param d: length = 1.2 in 1..1.6 "太さ"
+  // rough: 太さは写真からの採寸で推定。実物は長い (100〜250) が、向きが分かるように 20 で切った形
+  sketch plan on yz(x0 - 2) { w = circle(d: d, center: [y, z0]) }
+  wire = extrude(plan, 22)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

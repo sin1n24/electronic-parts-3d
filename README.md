@@ -4,11 +4,11 @@
 
 **[カタログページで探す](https://sin1.studio/electronic-parts-3d/)** 名前・型番・秋月コードで検索でき、3Dで回して見られます。
 
-版 1.16.0 / 2026-12-30 / 単位 mm
+版 1.17.0 / 2026-12-30 / 単位 mm
 
-**合計 465 種**の3Dデータです。内訳は、データシートから起こした部品 239 種、メーカーの公式データから作った M5Stack 64 種・Adafruit 70 種・Waveshare 20 種・Espressif 35 種・Arduino 30 種、作者の基板とキット 7 種です。
+**合計 500 種**の3Dデータです。内訳は、データシートから起こした部品 240 種、メーカーの公式データから作った M5Stack 64 種・Adafruit 70 種・Waveshare 20 種・Espressif 35 種・Arduino 30 種・LILYGO 2 種、KiCad の公式ライブラリの31種、SO-ARM100 の1種、作者の基板とキット 7 種です。
 
-秋月電子通商で買える電子部品を中心にした 239 種 (秋月コード 244 件、形状ファイル 264 種) を、公開されているデータシートやカタログの数字から起こした3Dモデルです。角度センサー RDC50 の4種は秋月での取り扱いを確認できておらず、メーカーカタログから作りました。
+秋月電子通商で買える電子部品を中心にした 240 種 (秋月コード 245 件、形状ファイル 265 種) を、公開されているデータシートやカタログの数字から起こした3Dモデルです。角度センサー RDC50 の4種は秋月での取り扱いを確認できておらず、メーカーカタログから作りました。
 **実物ではまだ測っていません。** 基板・ケース・治具を作る前に、使う部品を測り、詳しい人に確認してもらってください。
 秋月電子通商および各メーカーとは関係のない、個人が作った非公式のモデルです。
 
@@ -26,9 +26,13 @@
 
 **Arduino の製品 (UNO R4 WiFi、Nano ESP32、Modulino など)** は、公式の STEP を変換して [`Arduino/`](Arduino/) に30種入れました。こちらも **CC BY-SA 4.0** で、使い方の条件は Espressif と同じです。
 
+**電子工作の定番部品 (DIP IC、ICソケット、TO-220、端子台、XT60、リレーなど)** は、基板設計ソフト KiCad の公式ライブラリを変換して [`KiCad/`](KiCad/) に31種入れました。**CC BY-SA 4.0 に KiCad の例外が付いたもの**で、自分の基板や機器の設計に使うだけなら、公開も出どころの表示もいりません。形を集めて配り直す時は、同じライセンスになります。
+
+**シリアルサーボ STS3215** は、ロボットアーム SO-ARM100 の公開データ (Apache-2.0) を変換して [`SO-ARM100/`](SO-ARM100/) に、**LILYGO の T-Display と T-Display-S3** は公式の STEP (MIT) を変換して [`LILYGO/`](LILYGO/) に入れました。
+
 **作者 (sin1's studio) がスイッチサイエンスで販売している基板とキット**は、[`sin1s_studio/`](sin1s_studio/) に7種あります。
 
-> Free 3D models of 465 electronic parts and boards: 239 (STEP / STL / 3MF) drawn from public datasheets, 64 M5Stack, 70 Adafruit, 20 Waveshare, 35 Espressif and 30 Arduino products (STL / 3MF) based on official data, and 7 boards and kits by the author. Unofficial. Not yet checked against real parts. CC BY 4.0. The `M5Stack/` and `Adafruit/` folders are based on official repositories and stay under the MIT License; `Waveshare/` stays under the Apache License 2.0, and `Espressif/` and `Arduino/` under CC BY-SA 4.0.
+> Free 3D models of 500 electronic parts and boards: 240 (STEP / STL / 3MF) drawn from public datasheets, 64 M5Stack, 70 Adafruit, 20 Waveshare, 35 Espressif, 30 Arduino and 2 LILYGO products, 31 common parts from the KiCad library and the STS3215 servo (STL / 3MF) based on official or open data, and 7 boards and kits by the author. Unofficial. Not yet checked against real parts. CC BY 4.0. The `M5Stack/` and `Adafruit/` folders are based on official repositories and stay under the MIT License; `Waveshare/` stays under the Apache License 2.0, and `Espressif/`, `Arduino/` and `KiCad/` (with the KiCad exception) under CC BY-SA 4.0. `LILYGO/` is MIT and `SO-ARM100/` is Apache-2.0.
 
 | 秋月コード | 型番 | 名称 | 等級 | ファイル名 |
 |---|---|---|---|---|
@@ -262,6 +266,7 @@
 | 114801 | FM90 | ギヤードモーター FM90 (サーボ形) | A | fm90 |
 | 111009 | HC-SR04 | 超音波距離センサー HC-SR04 | B | hcsr04 |
 | 117398 | SC1176 | Raspberry Pi Zero 2 W | B | pizero2w |
+| 129326 | SC1112 | Raspberry Pi 5 | B | rpi5 |
 | 110350 | AE-PCA9685 | 16チャンネル サーボ&PWM駆動キット AE-PCA9685 | B | ae_pca9685 |
 | 112590 | AE-VL53L0X | レーザー測距センサーモジュール AE-VL53L0X | B | ae_vl53l0x |
 | 113207 | FS90R-W | タイヤ FS90R-W (φ60) | B | fs90r_wheel |
@@ -284,6 +289,7 @@
 - `Adafruit/` `Waveshare/` 公式の STEP を変換した形 (STL、色付き3MF。MIT と Apache-2.0)。一覧は `データ/adafruit.json` と `データ/waveshare.json`
 - `Espressif/` 公式の STEP を変換した無線モジュール (STL、色付き3MF。CC BY-SA 4.0)。一覧は `データ/espressif.json`
 - `Arduino/` 公式の STEP を変換した形 (STL、色付き3MF。CC BY-SA 4.0)。一覧は `データ/arduino.json`
+- `KiCad/` `SO-ARM100/` `LILYGO/` 公開されている STEP を変換した形 (STL、色付き3MF。CC BY-SA 4.0 と KiCad の例外、Apache-2.0、MIT)。一覧は `データ/` の `kicad.json` `so_arm100.json` `lilygo.json`
 - `sin1s_studio/` 作者の基板とキット (STL、色付き3MF、一部 STEP。CC BY 4.0)。一覧は `データ/sin1s_studio.json`
 - `ソース/` 元の設計 (Partdown 形式)。コネクタの `poles` を変えると 2〜16 極を作れる (確認したのは8極まで)
 - `データ/library.json` 全情報の元。`parts.csv` `dimensions.csv` `holes.csv` は同じ内容の表
@@ -297,7 +303,7 @@
 - 穴の座標は部品面 (上) から見た位置。はんだ面から見るときは左右が逆
 
 ## 確かめたこと
-- 図面・カタログ・商品ページの数字 2088 項目と、書き出した形状の測定値の比較: すべて許容内。図面に公差がない寸法は、±0.2 などこちらで決めた幅で判定した
+- 図面・カタログ・商品ページの数字 2115 項目と、書き出した形状の測定値の比較: すべて許容内。図面に公差がない寸法は、±0.2 などこちらで決めた幅で判定した
 - 図面とモデルの線の重ね合わせ 92 図 (縦横の縮尺と位置は図ごとに合わせた。図自体の縦横比が違うものがあるため、これは形の確認で、寸法の証明ではない)。ずれの中央値は最大 0.075 mm
 - 部品どうしの重なりがないこと。ジョイスティックは各軸を単独で±23°動かして確認し、斜めは6点だけ確認。2軸を同時に23°ずつ倒すと枠に当たる (図面の範囲の外)
 - STL に穴がないこと、STEP の体の数が合うこと
@@ -306,7 +312,7 @@
 ## 確かめていないこと
 - 実物との比較
 - 電解コンデンサの図との重ね合わせ (カタログの寸法表の数字だけで照合)。SG92R、MG90S、単4×3本の電池ボックスは寸法図がないので、重ね合わせができない
-- 版 1.5.0 で足した22点、版 1.6.0 で足した10点、版 1.7.0 で足した電池ボックス64点、版 1.8.0 と 1.9.0 で足した操作・表示の部品37点、版 1.10.0 で足したセンサー・モジュール14点、版 1.11.0 で足した10点、版 1.12.0 で足したUSBコネクター11点、版 1.13.0 で足した12点、版 1.14.0 で足した11点の、図面との線の重ね合わせ (数字だけで照合)
+- 版 1.5.0 で足した22点、版 1.6.0 で足した10点、版 1.7.0 で足した電池ボックス64点、版 1.8.0 と 1.9.0 で足した操作・表示の部品37点、版 1.10.0 で足したセンサー・モジュール14点、版 1.11.0 で足した10点、版 1.12.0 で足したUSBコネクター11点、版 1.13.0 で足した12点、版 1.14.0 で足した11点、版 1.17.0 で足した1点の、図面との線の重ね合わせ (数字だけで照合)
 - 作者自身は、他のCADソフトでSTEPを開いて確かめていない
 - リードスイッチ・ドアセンサー・マイク・LED・アンプの電気の特性
 - メーカー公式の3Dデータがあるか。ある場合はそちらを優先してください
@@ -362,6 +368,7 @@
 - 30mm ファンの厚さは、図面が 10.5±0.3、仕様の表と商品名が 10。モデルは 10.5
 
 ## 版の記録
+- 1.17.0 (2026-12-30): サーボ9種 (FS90、FS90R、SG90、SG92R、MG90S、SG90-HV、MG996R、FM90、STS3032)、28BYJ-48、TTモーター、ソレノイドに、出る向きと色が分かるケーブル (根元の約20mm) を足した。**SG90・SG92R・MG90S・SG90-HV は、ケーブルの色の並びが逆だったので直した。** STS3032 はケーブルの出口の高さも直した。取付穴と本体の寸法は変えていない。Raspberry Pi 5 を公式の寸法図から作成。KiCad 公式ライブラリの定番部品31種 (CC BY-SA 4.0 と KiCad の例外) を `KiCad/` に、STS3215 (Apache-2.0) を `SO-ARM100/` に、LILYGO の T-Display 2種 (MIT) を `LILYGO/` に追加し、合計500種
 - 1.16.0 (2026-12-30): Arduino 30種 (UNO R4 WiFi、UNO Q、GIGA R1 WiFi、Nano ESP32、Nano R4、Nicla、Modulino など。CC BY-SA 4.0) を、公式の STEP から変換して `Arduino/` に追加。前からある部品の形は変えていない
 - 1.15.1 (2026-12-30): ご指摘を受けて、電池ボックス56種の STL と 3MF を軽くした (STL は合計 187MB から 39MB)。細かすぎたばねの面の分け方を粗くした。ばねの寸法と巻き数、ほかの部分の形、STEP は変えていない。点検してくださった方、ありがとうございました
 - 1.15.0 (2026-12-29): Adafruit 70種 (MIT) と Waveshare 20種 (Apache-2.0) を、公式の STEP から変換して追加。Espressif の無線モジュール35種 (CC BY-SA 4.0) を、フォルダを分けて追加。sin1's studio の基板とキット7種を追加。データシートから起こした部品のすべて (265ファイル) に色付きの 3MF を追加。M5Stamp 6種の 3MF と画像に、基板のふちの金色の端子を追加。英語の説明 `README.en.md` を追加。前からある部品の形は変えていない
@@ -410,6 +417,10 @@ Provided "as is", without warranty of any kind. Use at your own risk.
 
 `Arduino/` フォルダは [CC BY-SA 4.0](Arduino/LICENSE) (Arduino、[arduino/docs-content](https://github.com/arduino/docs-content) から) です。形を変えて配る時は、変えた形も同じライセンスで公開してください。`catalog/` の中の `ard_*` も同じです。
 
+`KiCad/` フォルダは [CC BY-SA 4.0 に KiCad の例外が付いたもの](KiCad/LICENSE) (KiCad Libraries contributors、[kicad-packages3D](https://gitlab.com/kicad/libraries/kicad-packages3D) から) です。`catalog/` の中の `kc_*` も同じです。
+
+`SO-ARM100/` フォルダは [Apache-2.0](SO-ARM100/LICENSE) (The Robot Studio) で、`catalog/` の中の `sts3215` も同じです。`LILYGO/` フォルダは [MIT](LILYGO/LICENSE) (Xinyuan-LilyGO) で、`catalog/` の中の `lg_*` も同じです。
+
 それ以外は次のとおりです。
 
 [クリエイティブ・コモンズ 表示 4.0 国際 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ja)。商用利用、改変、再配布ができます。
@@ -422,7 +433,7 @@ Provided "as is", without warranty of any kind. Use at your own risk.
 
 ## 商標・その他
 - 会社名・製品名・型番は、各社の商標または登録商標です。部品を特定するためだけに使っています。各社の承認や提携を示すものではありません
-- 会社やブランドのロゴは、モデルにも画像にも入れていません (`M5Stack/` `Adafruit/` `Waveshare/` `Espressif/` `Arduino/` は公式の形をもとにしているので、元のデータにあるロゴや文字が残っている物があります。`sin1s_studio/` には作者の名前の印刷があります)
+- 会社やブランドのロゴは、モデルにも画像にも入れていません (`M5Stack/` `Adafruit/` `Waveshare/` `Espressif/` `Arduino/` `KiCad/` `SO-ARM100/` `LILYGO/` は公開されているの形をもとにしているので、元のデータにあるロゴや文字が残っている物があります。`sin1s_studio/` には作者の名前の印刷があります)
 - このライセンスは、元の製品についての商標権・意匠権・特許権を許諾するものではありません
 - 形状の作成にはAI (Claude) を使っています
 - データシート・図面・商品写真は同梱していません。各メーカーの出典リンクを参照してください

@@ -1,0 +1,633 @@
+{
+ "source": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+ "commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+ "retrieved": "2026-12-30",
+ "license": "CC BY-SA 4.0",
+ "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+ "license_exception": "https://www.kicad.org/libraries/license/",
+ "copyright": "KiCad Libraries contributors",
+ "changes": "STEPを三角形の形に変換し、原点をそろえた。形・大きさ・色は変えていない (曲面は細かい平面で近似)",
+ "units": "mm",
+ "parts": [
+  {
+   "id": "kc_to220",
+   "title": "TO-220 パッケージ 3ピン (縦)",
+   "sku": "TO-220-3_Vertical",
+   "kind": "半導体",
+   "size_mm": [
+    10.25,
+    4.460000038146973,
+    28.520000457763672
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_to220.stl",
+   "color_3mf": "KiCad/3MF/kc_to220.3mf",
+   "image": "KiCad/画像/kc_to220.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step",
+   "original_path": "Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "c004111e8b0761c383ba0712022e5abe7ead9402",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_to92",
+   "title": "TO-92 パッケージ 3ピン",
+   "sku": "TO-92_Inline",
+   "kind": "半導体",
+   "size_mm": [
+    4.820000171661377,
+    3.740000009536743,
+    9.800000190734863
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_to92.stl",
+   "color_3mf": "KiCad/3MF/kc_to92.3mf",
+   "image": "KiCad/画像/kc_to92.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_TO_SOT_THT.3dshapes/TO-92_Inline.step",
+   "original_path": "Package_TO_SOT_THT.3dshapes/TO-92_Inline.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "49dbf564021370cac6e5787c647271f3ed9685a0",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_to247",
+   "title": "TO-247 パッケージ 3ピン (縦)",
+   "sku": "TO-247-3_Vertical",
+   "kind": "半導体",
+   "size_mm": [
+    15.899999618530273,
+    5.03000020980835,
+    41.099998474121094
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_to247.stl",
+   "color_3mf": "KiCad/3MF/kc_to247.3mf",
+   "image": "KiCad/画像/kc_to247.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_TO_SOT_THT.3dshapes/TO-247-3_Vertical.step",
+   "original_path": "Package_TO_SOT_THT.3dshapes/TO-247-3_Vertical.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "ebb4758077fecfa9e5cc4b79c05f1cb4fd9f8e6e",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_to126",
+   "title": "TO-126 パッケージ 3ピン (縦)",
+   "sku": "TO-126-3_Vertical",
+   "kind": "半導体",
+   "size_mm": [
+    8.0,
+    3.25,
+    23.75
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_to126.stl",
+   "color_3mf": "KiCad/3MF/kc_to126.3mf",
+   "image": "KiCad/画像/kc_to126.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_TO_SOT_THT.3dshapes/TO-126-3_Vertical.step",
+   "original_path": "Package_TO_SOT_THT.3dshapes/TO-126-3_Vertical.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "12eb12865778a013c14dac90ca226f0bed4b9a47",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_dip8",
+   "title": "DIP IC 8ピン",
+   "sku": "DIP-8_W7.62mm",
+   "kind": "IC",
+   "size_mm": [
+    7.869999885559082,
+    9.270000457763672,
+    6.980000019073486
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_dip8.stl",
+   "color_3mf": "KiCad/3MF/kc_dip8.3mf",
+   "image": "KiCad/画像/kc_dip8.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-8_W7.62mm.step",
+   "original_path": "Package_DIP.3dshapes/DIP-8_W7.62mm.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "fa3992eee2ab09535c50e9181e8e5edc066c6fa1",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_dip14",
+   "title": "DIP IC 14ピン",
+   "sku": "DIP-14_W7.62mm",
+   "kind": "IC",
+   "size_mm": [
+    7.869999885559082,
+    19.049999237060547,
+    6.980000019073486
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_dip14.stl",
+   "color_3mf": "KiCad/3MF/kc_dip14.3mf",
+   "image": "KiCad/画像/kc_dip14.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-14_W7.62mm.step",
+   "original_path": "Package_DIP.3dshapes/DIP-14_W7.62mm.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "ec1d91c130d01a6840ce249c0fc00a4437baa10b",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_dip16",
+   "title": "DIP IC 16ピン",
+   "sku": "DIP-16_W7.62mm",
+   "kind": "IC",
+   "size_mm": [
+    7.869999885559082,
+    19.18000030517578,
+    6.980000019073486
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_dip16.stl",
+   "color_3mf": "KiCad/3MF/kc_dip16.3mf",
+   "image": "KiCad/画像/kc_dip16.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-16_W7.62mm.step",
+   "original_path": "Package_DIP.3dshapes/DIP-16_W7.62mm.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "03c0c490a360a1b6e3c2b3f405cfbd8062bb3fae",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_dip20",
+   "title": "DIP IC 20ピン",
+   "sku": "DIP-20_W7.62mm",
+   "kind": "IC",
+   "size_mm": [
+    7.869999885559082,
+    26.15999984741211,
+    6.980000019073486
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_dip20.stl",
+   "color_3mf": "KiCad/3MF/kc_dip20.3mf",
+   "image": "KiCad/画像/kc_dip20.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-20_W7.62mm.step",
+   "original_path": "Package_DIP.3dshapes/DIP-20_W7.62mm.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "0e093cfb5c65a5533bfae198dc73675936d2c103",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_dip28",
+   "title": "DIP IC 28ピン (幅7.62mm)",
+   "sku": "DIP-28_W7.62mm",
+   "kind": "IC",
+   "size_mm": [
+    7.869999885559082,
+    35.560001373291016,
+    6.980000019073486
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_dip28.stl",
+   "color_3mf": "KiCad/3MF/kc_dip28.3mf",
+   "image": "KiCad/画像/kc_dip28.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-28_W7.62mm.step",
+   "original_path": "Package_DIP.3dshapes/DIP-28_W7.62mm.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "d9f34038c391166fffa2e5214ea4a6eb396827c1",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_dip40",
+   "title": "DIP IC 40ピン (幅15.24mm)",
+   "sku": "DIP-40_W15.24mm",
+   "kind": "IC",
+   "size_mm": [
+    15.489999771118164,
+    50.79999923706055,
+    6.980000019073486
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_dip40.stl",
+   "color_3mf": "KiCad/3MF/kc_dip40.3mf",
+   "image": "KiCad/画像/kc_dip40.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-40_W15.24mm.step",
+   "original_path": "Package_DIP.3dshapes/DIP-40_W15.24mm.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "f8f2e606330afdef06013ba2d1f6de90be3742c0",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_dip8s",
+   "title": "ICソケット 8ピン 丸ピン",
+   "sku": "DIP-8_W7.62mm_Socket",
+   "kind": "ソケット",
+   "size_mm": [
+    10.15999984741211,
+    10.15999984741211,
+    7.789999961853027
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_dip8s.stl",
+   "color_3mf": "KiCad/3MF/kc_dip8s.3mf",
+   "image": "KiCad/画像/kc_dip8s.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-8_W7.62mm_Socket.step",
+   "original_path": "Package_DIP.3dshapes/DIP-8_W7.62mm_Socket.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "c725bcae49ed661e1b28079c1d2cfef91f306305",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_dip14s",
+   "title": "ICソケット 14ピン 丸ピン",
+   "sku": "DIP-14_W7.62mm_Socket",
+   "kind": "ソケット",
+   "size_mm": [
+    10.15999984741211,
+    17.780000686645508,
+    7.789999961853027
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_dip14s.stl",
+   "color_3mf": "KiCad/3MF/kc_dip14s.3mf",
+   "image": "KiCad/画像/kc_dip14s.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-14_W7.62mm_Socket.step",
+   "original_path": "Package_DIP.3dshapes/DIP-14_W7.62mm_Socket.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "bf11133808da61724c94735c93d47244250784cf",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_dip16s",
+   "title": "ICソケット 16ピン 丸ピン",
+   "sku": "DIP-16_W7.62mm_Socket",
+   "kind": "ソケット",
+   "size_mm": [
+    10.15999984741211,
+    20.31999969482422,
+    7.789999961853027
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_dip16s.stl",
+   "color_3mf": "KiCad/3MF/kc_dip16s.3mf",
+   "image": "KiCad/画像/kc_dip16s.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-16_W7.62mm_Socket.step",
+   "original_path": "Package_DIP.3dshapes/DIP-16_W7.62mm_Socket.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "c254e0511347466502cf3c54870ffe5a2a5a3028",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_dip28s",
+   "title": "ICソケット 28ピン 丸ピン (幅7.62mm)",
+   "sku": "DIP-28_W7.62mm_Socket",
+   "kind": "ソケット",
+   "size_mm": [
+    10.15999984741211,
+    35.560001373291016,
+    7.789999961853027
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_dip28s.stl",
+   "color_3mf": "KiCad/3MF/kc_dip28s.3mf",
+   "image": "KiCad/画像/kc_dip28s.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-28_W7.62mm_Socket.step",
+   "original_path": "Package_DIP.3dshapes/DIP-28_W7.62mm_Socket.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "ad4b860cf46cf77caf330971a31ab816c9ce8cfc",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_b3296w",
+   "title": "半固定抵抗 多回転 3296W",
+   "sku": "Potentiometer_Bourns_3296W_Vertical",
+   "kind": "抵抗",
+   "size_mm": [
+    9.529999732971191,
+    4.829999923706055,
+    17.06999969482422
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_b3296w.stl",
+   "color_3mf": "KiCad/3MF/kc_b3296w.3mf",
+   "image": "KiCad/画像/kc_b3296w.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3296W_Vertical.step",
+   "original_path": "Potentiometer_THT.3dshapes/Potentiometer_Bourns_3296W_Vertical.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "8ec54fc33f96c1f8d5e8b191e41271cb6fddfa91",
+   "manufacturer": "Bourns"
+  },
+  {
+   "id": "kc_b3266w",
+   "title": "半固定抵抗 多回転 小型 3266W",
+   "sku": "Potentiometer_Bourns_3266W_Vertical",
+   "kind": "抵抗",
+   "size_mm": [
+    6.710000038146973,
+    4.5,
+    13.140000343322754
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_b3266w.stl",
+   "color_3mf": "KiCad/3MF/kc_b3266w.3mf",
+   "image": "KiCad/画像/kc_b3266w.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3266W_Vertical.step",
+   "original_path": "Potentiometer_THT.3dshapes/Potentiometer_Bourns_3266W_Vertical.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "74cf6438ad9c14afd0d9ad5ba5a7c225c5df0c1d",
+   "manufacturer": "Bourns"
+  },
+  {
+   "id": "kc_b3386w",
+   "title": "半固定抵抗 1回転 3386W",
+   "sku": "Potentiometer_Bourns_3386W_Horizontal",
+   "kind": "抵抗",
+   "size_mm": [
+    9.529999732971191,
+    4.829999923706055,
+    15.5
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_b3386w.stl",
+   "color_3mf": "KiCad/3MF/kc_b3386w.3mf",
+   "image": "KiCad/画像/kc_b3386w.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3386W_Horizontal.step",
+   "original_path": "Potentiometer_THT.3dshapes/Potentiometer_Bourns_3386W_Horizontal.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "5e4c0d37e16a480b998433e152e5f94c19efda0f",
+   "manufacturer": "Bourns"
+  },
+  {
+   "id": "kc_mkds2",
+   "title": "端子台 2極 5.08mm MKDS 1,5",
+   "sku": "TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+   "kind": "コネクタ",
+   "size_mm": [
+    10.899999618530273,
+    9.800000190734863,
+    17.299999237060547
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_mkds2.stl",
+   "color_3mf": "KiCad/3MF/kc_mkds2.3mf",
+   "image": "KiCad/画像/kc_mkds2.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MKDS-1%2C5-2-5.08_1x02_P5.08mm_Horizontal.step",
+   "original_path": "TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "be8238d3c104f062c382cffd19d553bc0b1a3912",
+   "manufacturer": "Phoenix Contact"
+  },
+  {
+   "id": "kc_mkds3",
+   "title": "端子台 3極 5.08mm MKDS 1,5",
+   "sku": "TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",
+   "kind": "コネクタ",
+   "size_mm": [
+    15.979999542236328,
+    9.800000190734863,
+    17.299999237060547
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_mkds3.stl",
+   "color_3mf": "KiCad/3MF/kc_mkds3.3mf",
+   "image": "KiCad/画像/kc_mkds3.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MKDS-1%2C5-3-5.08_1x03_P5.08mm_Horizontal.step",
+   "original_path": "TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "96096375452a7415a9e0c7799eeccfbd377b3dd2",
+   "manufacturer": "Phoenix Contact"
+  },
+  {
+   "id": "kc_xt60f",
+   "title": "XT60 コネクター メス 基板用 (縦)",
+   "sku": "AMASS_XT60-F_1x02_P7.2mm_Vertical",
+   "kind": "コネクタ",
+   "size_mm": [
+    15.899999618530273,
+    8.100000381469727,
+    21.200000762939453
+   ],
+   "note": "基板に縦に付ける形です。電線に付ける XT60 とは後ろ側が違います",
+   "stl": "KiCad/STL/kc_xt60f.stl",
+   "color_3mf": "KiCad/3MF/kc_xt60f.3mf",
+   "image": "KiCad/画像/kc_xt60f.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Connector_AMASS.3dshapes/AMASS_XT60-F_1x02_P7.2mm_Vertical.step",
+   "original_path": "Connector_AMASS.3dshapes/AMASS_XT60-F_1x02_P7.2mm_Vertical.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "92b26b55d79a3407bc1a8c5786c5ef6d63370310",
+   "manufacturer": "AMASS"
+  },
+  {
+   "id": "kc_xt60m",
+   "title": "XT60 コネクター オス 基板用 (縦)",
+   "sku": "AMASS_XT60-M_1x02_P7.2mm_Vertical",
+   "kind": "コネクタ",
+   "size_mm": [
+    15.899999618530273,
+    8.100000381469727,
+    20.5
+   ],
+   "note": "基板に縦に付ける形です。電線に付ける XT60 とは後ろ側が違います",
+   "stl": "KiCad/STL/kc_xt60m.stl",
+   "color_3mf": "KiCad/3MF/kc_xt60m.3mf",
+   "image": "KiCad/画像/kc_xt60m.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Connector_AMASS.3dshapes/AMASS_XT60-M_1x02_P7.2mm_Vertical.step",
+   "original_path": "Connector_AMASS.3dshapes/AMASS_XT60-M_1x02_P7.2mm_Vertical.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "92d6f20d91945d5c8bdcf903e9b10be963f19f3d",
+   "manufacturer": "AMASS"
+  },
+  {
+   "id": "kc_rj45",
+   "title": "LANコネクター RJ45 RJHSE538X",
+   "sku": "RJ45_Amphenol_RJHSE538X",
+   "kind": "コネクタ",
+   "size_mm": [
+    16.510000228881836,
+    16.049999237060547,
+    18.68000030517578
+   ],
+   "note": "シールド付き・LED付きの形です",
+   "stl": "KiCad/STL/kc_rj45.stl",
+   "color_3mf": "KiCad/3MF/kc_rj45.3mf",
+   "image": "KiCad/画像/kc_rj45.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Connector_RJ.3dshapes/RJ45_Amphenol_RJHSE538X.step",
+   "original_path": "Connector_RJ.3dshapes/RJ45_Amphenol_RJHSE538X.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "8c9e4315d2a68c22d7cbb67288441074f88fdbc0",
+   "manufacturer": "Amphenol"
+  },
+  {
+   "id": "kc_hdmi_a",
+   "title": "HDMI コネクター A 208658-1001",
+   "sku": "HDMI_A_Molex_208658-1001_Horizontal",
+   "kind": "コネクタ",
+   "size_mm": [
+    12.149999618530273,
+    15.0,
+    8.390000343322754
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_hdmi_a.stl",
+   "color_3mf": "KiCad/3MF/kc_hdmi_a.3mf",
+   "image": "KiCad/画像/kc_hdmi_a.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Connector_Video.3dshapes/HDMI_A_Molex_208658-1001_Horizontal.step",
+   "original_path": "Connector_Video.3dshapes/HDMI_A_Molex_208658-1001_Horizontal.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "8f648a44d6400c96496e3dea29445147eaffbd85",
+   "manufacturer": "Molex"
+  },
+  {
+   "id": "kc_hdmi_d",
+   "title": "micro HDMI コネクター D 46765",
+   "sku": "HDMI_Micro-D_Molex_46765-0xxx",
+   "kind": "コネクタ",
+   "size_mm": [
+    6.5,
+    7.5,
+    2.9000000953674316
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_hdmi_d.stl",
+   "color_3mf": "KiCad/3MF/kc_hdmi_d.3mf",
+   "image": "KiCad/画像/kc_hdmi_d.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Connector_Video.3dshapes/HDMI_Micro-D_Molex_46765-0xxx.step",
+   "original_path": "Connector_Video.3dshapes/HDMI_Micro-D_Molex_46765-0xxx.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "70699683c72c1fb278a4bd1c18bc68b764d26a02",
+   "manufacturer": "Molex"
+  },
+  {
+   "id": "kc_dm3at",
+   "title": "microSD カードソケット DM3AT",
+   "sku": "microSD_HC_Hirose_DM3AT-SF-PEJM5",
+   "kind": "コネクタ",
+   "size_mm": [
+    13.850000381469727,
+    16.149999618530273,
+    1.6799999475479126
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_dm3at.stl",
+   "color_3mf": "KiCad/3MF/kc_dm3at.3mf",
+   "image": "KiCad/画像/kc_dm3at.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Connector_Card.3dshapes/microSD_HC_Hirose_DM3AT-SF-PEJM5.step",
+   "original_path": "Connector_Card.3dshapes/microSD_HC_Hirose_DM3AT-SF-PEJM5.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "aa35135b0ffb823292b99ebd8d3d7272fec4cc7c",
+   "manufacturer": "Hirose"
+  },
+  {
+   "id": "kc_srd",
+   "title": "リレー 1回路 5V用など SRD",
+   "sku": "Relay_SPDT_SANYOU_SRD_Series_Form_C",
+   "kind": "リレー",
+   "size_mm": [
+    19.600000381469727,
+    15.399999618530273,
+    19.0
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_srd.stl",
+   "color_3mf": "KiCad/3MF/kc_srd.3mf",
+   "image": "KiCad/画像/kc_srd.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Relay_THT.3dshapes/Relay_SPDT_SANYOU_SRD_Series_Form_C.step",
+   "original_path": "Relay_THT.3dshapes/Relay_SPDT_SANYOU_SRD_Series_Form_C.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "4cf49d36111b55f1f727fa43b1bf2c323292021d",
+   "manufacturer": "SANYOU"
+  },
+  {
+   "id": "kc_g5v1",
+   "title": "小型リレー 1回路 G5V-1",
+   "sku": "Relay_SPDT_Omron_G5V-1",
+   "kind": "リレー",
+   "size_mm": [
+    7.300000190734863,
+    12.300000190734863,
+    13.399999618530273
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_g5v1.stl",
+   "color_3mf": "KiCad/3MF/kc_g5v1.3mf",
+   "image": "KiCad/画像/kc_g5v1.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Relay_THT.3dshapes/Relay_SPDT_Omron_G5V-1.step",
+   "original_path": "Relay_THT.3dshapes/Relay_SPDT_Omron_G5V-1.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "bc11861e752da888868c4389a30b361fd6a65137",
+   "manufacturer": "Omron"
+  },
+  {
+   "id": "kc_esp12e",
+   "title": "Wi-Fiモジュール ESP-12E (ESP8266)",
+   "sku": "ESP-12E",
+   "kind": "無線モジュール",
+   "size_mm": [
+    16.0,
+    24.0,
+    3.200000047683716
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_esp12e.stl",
+   "color_3mf": "KiCad/3MF/kc_esp12e.3mf",
+   "image": "KiCad/画像/kc_esp12e.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/RF_Module.3dshapes/ESP-12E.step",
+   "original_path": "RF_Module.3dshapes/ESP-12E.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "55e836dc3a72182753cee2da9e713466b9d3fcf0",
+   "manufacturer": "Ai-Thinker"
+  },
+  {
+   "id": "kc_hlkpm",
+   "title": "AC-DC 電源モジュール HLK-PM01 など",
+   "sku": "Converter_ACDC_Hi-Link_HLK-PMxx",
+   "kind": "電源",
+   "size_mm": [
+    34.79999923706055,
+    20.5,
+    20.0
+   ],
+   "note": "100V につながる部品です。ケースでは、端子に手が触れない形にしてください",
+   "stl": "KiCad/STL/kc_hlkpm.stl",
+   "color_3mf": "KiCad/3MF/kc_hlkpm.3mf",
+   "image": "KiCad/画像/kc_hlkpm.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Converter_ACDC.3dshapes/Converter_ACDC_Hi-Link_HLK-PMxx.step",
+   "original_path": "Converter_ACDC.3dshapes/Converter_ACDC_Hi-Link_HLK-PMxx.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "1081e14e6701c59e8bf91f15641d63002dfe9a4f",
+   "manufacturer": "Hi-Link"
+  },
+  {
+   "id": "kc_idc10",
+   "title": "ボックスヘッダー 2×5ピン 2.54mm",
+   "sku": "IDC-Header_2x05_P2.54mm_Vertical",
+   "kind": "コネクタ",
+   "size_mm": [
+    9.100000381469727,
+    20.360000610351562,
+    12.100000381469727
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_idc10.stl",
+   "color_3mf": "KiCad/3MF/kc_idc10.3mf",
+   "image": "KiCad/画像/kc_idc10.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Connector_IDC.3dshapes/IDC-Header_2x05_P2.54mm_Vertical.step",
+   "original_path": "Connector_IDC.3dshapes/IDC-Header_2x05_P2.54mm_Vertical.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "2f5a6af87f217e242c4c83363d792cd9ec9af800",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_idc40",
+   "title": "ボックスヘッダー 2×20ピン 2.54mm",
+   "sku": "IDC-Header_2x20_P2.54mm_Vertical",
+   "kind": "コネクタ",
+   "size_mm": [
+    9.100000381469727,
+    58.459999084472656,
+    12.100000381469727
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_idc40.stl",
+   "color_3mf": "KiCad/3MF/kc_idc40.3mf",
+   "image": "KiCad/画像/kc_idc40.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Connector_IDC.3dshapes/IDC-Header_2x20_P2.54mm_Vertical.step",
+   "original_path": "Connector_IDC.3dshapes/IDC-Header_2x20_P2.54mm_Vertical.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "0e7cbf795a6734a0521c19730646dbc9f180dd59",
+   "manufacturer": ""
+  }
+ ]
+}

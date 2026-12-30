@@ -1,9 +1,9 @@
 partdown 2
 assembly "サーボ SG90-HV" {
   use case = part("sg90hv_case.part")
-  use wire_gnd = part("servo_wire_gnd.part", y: 1.2, z0: -13.1, x0: 6.1)
+  use wire_gnd = part("servo_wire_gnd.part", y: -1.2, z0: -13.1, x0: 6.1)
   use wire_vcc = part("servo_wire_vcc.part", y: 0, z0: -13.1, x0: 6.1)
-  use wire_sig = part("servo_wire_sig.part", y: -1.2, z0: -13.1, x0: 6.1)
+  use wire_sig = part("servo_wire_sig.part", y: 1.2, z0: -13.1, x0: 6.1)
   joint w1 = fixed(case.o, wire_gnd.o, same_way: true)
   joint w2 = fixed(case.o, wire_vcc.o, same_way: true)
   joint w3 = fixed(case.o, wire_sig.o, same_way: true)

@@ -1,6 +1,6 @@
 {
  "name": "電子部品 3Dライブラリ",
- "version": "1.16.0",
+ "version": "1.17.0",
  "date": "2026-12-30",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
@@ -60,7 +60,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/thbp07.step"
@@ -261,7 +261,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/tvdp01.step"
@@ -443,7 +443,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/tcf062.step"
@@ -622,7 +622,7 @@
    "motion": "2軸。どの向きにも、合成した傾きで23°まで (斜め45°なら各16.4°)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/rkjxv122400r.step",
@@ -881,24 +881,27 @@
    "grade_reason": "取付寸法は図面の数字どおり",
    "origin": "出力軸の軸線とフランジ下面の交点",
    "orientation": "本体が −X 側に伸びる向き",
-   "terminals": "ケーブル: 茶 GND / 赤 電源 / 橙 信号 (商品写真で確認した色。機能は一般的な並びで、使う前に確認)",
+   "terminals": "ケーブルは、出力軸に近い側 (+X) の下から出る。−Y から 茶 GND / 赤 電源 / 橙 信号 (色と並びは商品写真で確認。機能は一般的な並びで、使う前に確認)",
    "simplified": [
-    "ケーブル、ホーン、ねじ、ラベルは省略",
+    "ホーン、ねじ、ラベルは省略",
+    "ケーブルは根元の約20mmだけ。実物はもっと長く、先にコネクターが付く",
     "ケースは中身の詰まった形。実物は半透明の青で中の基板が見える"
    ],
    "estimated": [
     "スプラインの歯の深さと形",
-    "軸のねじ穴 φ1.9"
+    "軸のねじ穴 φ1.9",
+    "ケーブルの太さと出口の高さ (写真から採寸)"
    ],
    "cautions": [
-    "スプラインは見た目用。ホーンの穴を作るときは実物で合わせる"
+    "スプラインは見た目用。ホーンの穴を作るときは実物で合わせる",
+    "ケーブルの出る所に、ケースの逃げが必要。モデルの大きさには、切ったケーブルの長さも入っている"
    ],
    "poles": null,
    "variants": null,
    "motion": "出力軸 −90〜+90°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/fs90.step"
@@ -1078,24 +1081,27 @@
    "grade_reason": "取付寸法は図面の数字どおり",
    "origin": "出力軸の軸線とフランジ下面の交点",
    "orientation": "本体が −X 側に伸びる向き",
-   "terminals": "ケーブル: FS90 と同じ色",
+   "terminals": "ケーブルは、出力軸に近い側 (+X) の下から出る。−Y から 茶 GND / 赤 電源 / 橙 信号 (色と並びは商品写真で確認。機能は一般的な並びで、使う前に確認)",
    "simplified": [
-    "FS90 と同じ。底の中点調整用の穴も省略"
+    "ホーン、ねじ、ラベル、底の中点調整用の穴は省略",
+    "ケーブルは根元の約20mmだけ。実物はもっと長く、先にコネクターが付く"
    ],
    "estimated": [
     "スプラインの歯の深さと形",
-    "軸のねじ穴 φ1.9"
+    "軸のねじ穴 φ1.9",
+    "ケーブルの太さと出口の高さ (写真から採寸)"
    ],
    "cautions": [
     "底からフランジまでが FS90 より 1.0mm 長い (16.7)。ほかの寸法は同じ",
-    "寸法は秋月の図面で照合した。形の重ね合わせは同じ寸法の Pololu 配布版 (2019-04-03) を使った"
+    "寸法は秋月の図面で照合した。形の重ね合わせは同じ寸法の Pololu 配布版 (2019-04-03) を使った",
+    "ケーブルの出る所に、ケースの逃げが必要。モデルの大きさには、切ったケーブルの長さも入っている"
    ],
    "poles": null,
    "variants": null,
    "motion": "出力軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/fs90r.step"
@@ -1293,7 +1299,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/gp2y0a21yk.step"
@@ -1540,7 +1546,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/esp32_wroom32e.step"
@@ -1769,7 +1775,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/b2b_ph_2p.step",
@@ -2365,7 +2371,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/s2b_ph_2p.step",
@@ -2956,7 +2962,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/b2b_xh_2p.step",
@@ -3564,7 +3570,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/s2b_xh_2p.step",
@@ -4152,7 +4158,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ch224.step"
@@ -4317,7 +4323,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ss10gl13.step"
@@ -4557,7 +4563,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/st005g.step"
@@ -4822,7 +4828,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/him1273.step"
@@ -5029,7 +5035,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ms3_toggle.step"
@@ -5206,24 +5212,27 @@
    "grade_reason": "胴・取付穴・軸は図面の数字どおり",
    "origin": "出力軸の軸線と取付面",
    "orientation": "軸が +Z。胴の中心は (0, −8)、青いカバーが −Y",
-   "terminals": "線の色: 青・桃・赤 (共通)・橙・黄",
+   "terminals": "線は青いカバーの中央から −Y へ出る。+X から 黄・橙・赤 (共通)・桃・青 (並びは商品写真で確認)。コネクターは 1 青 / 2 桃 / 3 黄 / 4 橙 / 5 赤",
    "simplified": [
-    "配線とコネクタ、内部の歯車は省略"
+    "内部の歯車は省略",
+    "線は根元の約20mmだけ。実物は長さ 250 で、先に5ピンのコネクターが付く"
    ],
    "estimated": [
-    "取付面にあるかしめ跡 (写真から)"
+    "取付面にあるかしめ跡 (写真から)",
+    "線の出口の高さと太さ"
    ],
    "cautions": [
     "軸は胴の中心から 8 ずれている",
     "軸は φ5 (+0/−0.1)、二面幅 3 (+0/−0.1)。はめる穴は試し刷りで合わせる",
-    "線の出る側に、ケースの逃げが必要"
+    "線の出る側に、ケースの逃げが必要",
+    "モデルの大きさには、切った線の長さも入っている"
    ],
    "poles": null,
    "variants": null,
    "motion": "出力軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/byj48.step"
@@ -5446,7 +5455,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/msp2807.step"
@@ -5840,7 +5849,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/hs30pc030.step"
@@ -5990,7 +5999,7 @@
    "motion": "軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/re111f.step"
@@ -6180,7 +6189,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/mpj8004_3p.step"
@@ -6403,7 +6412,7 @@
    "motion": "羽根 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/t318c2.step"
@@ -6606,7 +6615,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ecap_px_5x11.step",
@@ -6876,7 +6885,7 @@
    "motion": "レバー ±11° (推定)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ms1_toggle.step"
@@ -7075,7 +7084,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/mka10110.step"
@@ -7191,7 +7200,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/sps320.step"
@@ -7359,7 +7368,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/led5_red.step",
@@ -7662,7 +7671,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ws2812b.step"
@@ -7790,7 +7799,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ws2812c2020.step"
@@ -7925,7 +7934,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/c9767.step"
@@ -8067,7 +8076,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/cr2032.step"
@@ -8172,7 +8181,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/dcjack18742.step"
@@ -8386,7 +8395,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/usbc5077.step"
@@ -8687,7 +8696,7 @@
    "motion": "軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ec12led.step"
@@ -8975,7 +8984,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/jt8p.step"
@@ -9226,7 +9235,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/pam8012.step"
@@ -9336,7 +9345,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/xiao_esp32c3.step"
@@ -9577,7 +9586,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/esp32_devkitc.step"
@@ -9936,10 +9945,10 @@
    "grade_reason": "本体とフランジの外形は図の数字。取付穴と軸まわりは推定",
    "origin": "出力軸の軸線とフランジ下面の交点",
    "orientation": "本体が −X 側に伸びる向き",
-   "terminals": "ケーブル: 茶 GND / 赤 電源 / 橙 信号 (商品写真で確認した色。機能は一般的な並びで、使う前に確認)",
+   "terminals": "ケーブルは、出力軸に近い側 (+X) の下から出る。−Y から 茶 GND / 赤 電源 / 橙 信号 (色と並びは商品写真で確認。機能は一般的な並びで、使う前に確認)",
    "simplified": [
     "ホーン、ねじ、ラベル、メーカー名は省略",
-    "ケーブルは根元の6mmだけ",
+    "ケーブルは根元の約20mmだけ。実物はもっと長く、先にコネクターが付く",
     "ケースは中身の詰まった形。実物は半透明で中が見える"
    ],
    "estimated": [
@@ -9954,14 +9963,16 @@
     "資料の図は 22.2×11.8、秋月の商品ページは 22.8×12.6×26.7 で食い違う。モデルの本体は図、底から塔の上面までの 26.7 は商品ページの値",
     "図の全高 31 はホーンを付けた高さ。ホーンは作っていないので、モデルの全高 29.9 とは違う",
     "スプラインは見た目用。ホーンの穴を作るときは実物で合わせる",
-    "同じ名前で寸法の違う品が出回っている。手元の品を測る"
+    "同じ名前で寸法の違う品が出回っている。手元の品を測る",
+    "ケーブルの出る所に、ケースの逃げが必要。モデルの大きさには、切ったケーブルの長さも入っている",
+    "版 1.16.0 までは、ケーブルの色の並びが逆だった"
    ],
    "poles": null,
    "variants": null,
    "motion": "出力軸 −90〜+90°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/sg90.step"
@@ -10087,10 +10098,10 @@
    "grade_reason": "寸法図がない。本体の外形 23×12.2×27 だけがメーカーの数字",
    "origin": "出力軸の軸線とフランジ下面の交点",
    "orientation": "本体が −X 側に伸びる向き",
-   "terminals": "ケーブル: 茶 GND / 赤 電源 / 橙 信号 (商品写真で確認した色。機能は一般的な並びで、使う前に確認)",
+   "terminals": "ケーブルは、出力軸に近い側 (+X) の下から出る。−Y から 茶 GND / 赤 電源 / 橙 信号 (色と並びは商品写真で確認。機能は一般的な並びで、使う前に確認)",
    "simplified": [
     "ホーン、ねじ、ラベル、メーカー名は省略",
-    "ケーブルは根元の6mmだけ",
+    "ケーブルは根元の約20mmだけ。実物はもっと長く、先にコネクターが付く",
     "ケースは中身の詰まった形。実物は半透明で中が見える"
    ],
    "estimated": [
@@ -10107,14 +10118,16 @@
     "取付穴とフランジの寸法は、すべて推定。ケースや治具を作る前に実測が必要",
     "秋月の表は 22.8×12.6×26.7 で、メーカーのページと食い違う。モデルはメーカーの値",
     "秋月にある SG92R の資料は中身が SG90 のものなので、寸法の根拠にしていない",
-    "スプラインは見た目用。ホーンの穴を作るときは実物で合わせる"
+    "スプラインは見た目用。ホーンの穴を作るときは実物で合わせる",
+    "ケーブルの出る所に、ケースの逃げが必要。モデルの大きさには、切ったケーブルの長さも入っている",
+    "版 1.16.0 までは、ケーブルの色の並びが逆だった"
    ],
    "poles": null,
    "variants": null,
    "motion": "出力軸 −90〜+90°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "メーカーの商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/sg92r.step"
@@ -10213,10 +10226,10 @@
    "grade_reason": "寸法図がない。本体の外形 22.8×12.2×28.5 だけがメーカーの数字",
    "origin": "出力軸の軸線とフランジ下面の交点",
    "orientation": "本体が −X 側に伸びる向き",
-   "terminals": "ケーブル: 茶 GND / 赤 電源 / 橙 信号 (商品写真で確認した色。機能は一般的な並びで、使う前に確認)",
+   "terminals": "ケーブルは、出力軸に近い側 (+X) の下から出る。−Y から 茶 GND / 赤 電源 / 橙 信号 (色と並びは商品写真で確認。機能は一般的な並びで、使う前に確認)",
    "simplified": [
     "ホーン、ねじ、ラベル、メーカー名は省略",
-    "ケーブルは根元の6mmだけ",
+    "ケーブルは根元の約20mmだけ。実物はもっと長く、先にコネクターが付く",
     "ケースは中身の詰まった形。実物は半透明で中が見える"
    ],
    "estimated": [
@@ -10233,14 +10246,16 @@
     "取付穴とフランジの寸法は、すべて推定。ケースや治具を作る前に実測が必要",
     "フランジの高さは特に不確か。高さの差がフランジの下にあると仮定した",
     "スプラインは見た目用。ホーンの穴を作るときは実物で合わせる",
-    "同じ名前で寸法の違う品が出回っている。手元の品を測る"
+    "同じ名前で寸法の違う品が出回っている。手元の品を測る",
+    "ケーブルの出る所に、ケースの逃げが必要。モデルの大きさには、切ったケーブルの長さも入っている",
+    "版 1.16.0 までは、ケーブルの色の並びが逆だった"
    ],
    "poles": null,
    "variants": null,
    "motion": "出力軸 −90〜+90°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "メーカーの商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/mg90s.step"
@@ -10360,7 +10375,7 @@
    "motion": "つまみ 2mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ss12d01g4.step"
@@ -10565,7 +10580,7 @@
    "motion": "回転部 360° (電気的に有効なのは 320°)",
    "color_basis": "カタログの写真を見て合わせた近似",
    "shape_source": "メーカーカタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/rdc501.step"
@@ -10844,7 +10859,7 @@
    "motion": "回転部 360° (電気的に有効なのは 320°)",
    "color_basis": "カタログの写真を見て合わせた近似",
    "shape_source": "メーカーカタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/rdc502.step"
@@ -11064,7 +11079,7 @@
    "motion": "回転部 360° (電気的に有効なのは 320°)",
    "color_basis": "カタログの写真を見て合わせた近似",
    "shape_source": "メーカーカタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/rdc503.step"
@@ -11326,7 +11341,7 @@
    "motion": "回転部 360° (電気的に有効なのは 320°)",
    "color_basis": "カタログの写真を見て合わせた近似",
    "shape_source": "メーカーカタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/rdc506.step"
@@ -11571,7 +11586,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ 3mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/bat3aaa.step"
@@ -11673,7 +11688,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ph1x40.step"
@@ -12067,7 +12082,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ph1x40_low95.step"
@@ -12452,7 +12467,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ph1x40_low77.step"
@@ -12831,7 +12846,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ph1x40l.step"
@@ -13202,7 +13217,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ph2x40l.step"
@@ -13813,7 +13828,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/fh2x7.step"
@@ -14044,7 +14059,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/fhu1x42.step"
@@ -14435,7 +14450,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/fh2mm1x10.step"
@@ -14634,7 +14649,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/rs1x40.step"
@@ -15012,7 +15027,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/qi_2p.step"
@@ -15108,7 +15123,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/qi_3p.step"
@@ -15206,7 +15221,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/qi_contact.step"
@@ -15345,7 +15360,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/bh311.step"
@@ -15482,7 +15497,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/bhc18650.step"
@@ -15646,7 +15661,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ 3mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/sbh321.step"
@@ -15794,7 +15809,7 @@
    "motion": "つまみ 3mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ss12f15g6.step"
@@ -15985,7 +16000,7 @@
    "motion": "つまみ 2mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/sk12d11vg3.step"
@@ -16172,7 +16187,7 @@
    "motion": "レバー (角度は推定)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/tgl1ms1.step"
@@ -16328,7 +16343,7 @@
    "motion": "レバー (角度は推定)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/tgl1ms4.step"
@@ -16499,7 +16514,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/edlc1f.step"
@@ -16590,10 +16605,10 @@
    "grade_reason": "本体とフランジの外形は資料の表。取付穴と軸まわりは推定",
    "origin": "出力軸の軸線とフランジ下面の交点",
    "orientation": "本体が −X 側に伸びる向き",
-   "terminals": "ケーブル: 茶 / 赤 / 橙 (機能は使う前に確認)",
+   "terminals": "ケーブルは、出力軸に近い側 (+X) の下から出る。−Y から 茶 GND / 赤 電源 / 橙 信号 (色と並びは商品写真で確認。機能は一般的な並びで、使う前に確認)",
    "simplified": [
     "ホーン、ねじ、ラベル、メーカー名は省略",
-    "ケーブルは根元の6mmだけ",
+    "ケーブルは根元の約20mmだけ。実物はもっと長く、先にコネクターが付く",
     "ケースは中身の詰まった形"
    ],
    "estimated": [
@@ -16606,14 +16621,16 @@
    "cautions": [
     "取付穴の数字は資料にない。取り付ける前に実測が必要",
     "資料の中で、仕様の 23×12.5×22 と寸法表の 22.7×12.2×27 が食い違う。モデルは寸法表の値",
-    "スプラインは見た目用。ホーンの穴を作るときは実物で合わせる"
+    "スプラインは見た目用。ホーンの穴を作るときは実物で合わせる",
+    "ケーブルの出る所に、ケースの逃げが必要。モデルの大きさには、切ったケーブルの長さも入っている",
+    "版 1.16.0 までは、ケーブルの色の並びが逆だった"
    ],
    "poles": null,
    "variants": null,
    "motion": "出力軸 連続回転",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/sg90hv.step"
@@ -16762,7 +16779,7 @@
    "motion": "回転子を回すと4段の歯車と出力軸が連動。前の板は上に外れる",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "図面と公開の分解記事",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/byj48_gears.step"
@@ -16972,7 +16989,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/oled096.step"
@@ -17243,7 +17260,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/aqm0802a.step"
@@ -17502,7 +17519,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/las216h.step"
@@ -17672,7 +17689,7 @@
    "motion": "押し込み。オンの位置 1.1mm、押し切り 1.9mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/pb22e60l.step"
@@ -17898,7 +17915,7 @@
    "motion": "操作部 左右あわせて 30°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/ds850k.step"
@@ -18072,7 +18089,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/mj14.step"
@@ -18251,7 +18268,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/mj073h.step"
@@ -18403,7 +18420,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/led516s.step"
@@ -18518,7 +18535,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/way50.step"
@@ -18633,7 +18650,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "files": {
     "step": [
      "STEP/univ_c.step"
@@ -18813,7 +18830,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -19023,7 +19040,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -19235,7 +19252,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -19374,7 +19391,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -19613,7 +19630,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -19817,7 +19834,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -19939,7 +19956,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -20061,7 +20078,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -20176,7 +20193,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -20368,7 +20385,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -20492,7 +20509,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -20633,7 +20650,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -20795,7 +20812,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -20959,7 +20976,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21073,7 +21090,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21231,7 +21248,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21366,7 +21383,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21530,7 +21547,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21646,7 +21663,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21762,7 +21779,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21877,7 +21894,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22001,7 +22018,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22142,7 +22159,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22266,7 +22283,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22406,7 +22423,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22532,7 +22549,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22634,7 +22651,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22759,7 +22776,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22885,7 +22902,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22992,7 +23009,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23132,7 +23149,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23274,7 +23291,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23375,7 +23392,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23492,7 +23509,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23621,7 +23638,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23784,7 +23801,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23909,7 +23926,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24019,7 +24036,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24134,7 +24151,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24290,7 +24307,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24393,7 +24410,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24495,7 +24512,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24650,7 +24667,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24805,7 +24822,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24971,7 +24988,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25139,7 +25156,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25344,7 +25361,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25451,7 +25468,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25559,7 +25576,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25665,7 +25682,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25772,7 +25789,7 @@
    "motion": "ふた (上に外れる)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25879,7 +25896,7 @@
    "motion": "ふた (上に外れる)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25987,7 +26004,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26095,7 +26112,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26196,7 +26213,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26338,7 +26355,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26481,7 +26498,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26661,7 +26678,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26763,7 +26780,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26918,7 +26935,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27033,7 +27050,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27148,7 +27165,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27303,7 +27320,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27405,7 +27422,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27536,7 +27553,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27662,7 +27679,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27771,7 +27788,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27874,7 +27891,7 @@
    "motion": "軸 −150〜+150°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -28051,7 +28068,7 @@
    "motion": "軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -28285,7 +28302,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -28419,7 +28436,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -28562,7 +28579,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -28695,7 +28712,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -28847,7 +28864,7 @@
    "motion": "レバー −22.5〜+22.5mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -29053,7 +29070,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -29212,7 +29229,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -29357,7 +29374,7 @@
    "motion": "軸 0〜330°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -29515,7 +29532,7 @@
    "motion": "つまみ 4つ (前後に 2.2mm)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -29708,7 +29725,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -30032,7 +30049,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -30207,7 +30224,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -30373,7 +30390,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -30697,7 +30714,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -30887,7 +30904,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -31171,7 +31188,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -31360,7 +31377,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -31551,7 +31568,7 @@
    "motion": "円盤 −135〜+135°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -31734,7 +31751,7 @@
    "motion": "軸 −150〜+150°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -31951,7 +31968,7 @@
    "motion": "レバー −30〜+30mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -32152,7 +32169,7 @@
    "motion": "軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -32316,7 +32333,7 @@
    "motion": "軸 0〜240°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -32581,7 +32598,7 @@
    "motion": "軸 0〜324°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -32746,7 +32763,7 @@
    "motion": "円盤 0〜337.5°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -32901,7 +32918,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33059,7 +33076,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33193,7 +33210,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33368,7 +33385,7 @@
    "motion": "つまみ 4つ (上下に 1.3mm)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33553,7 +33570,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33655,7 +33672,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33757,7 +33774,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33859,7 +33876,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33971,7 +33988,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -34134,7 +34151,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -34279,7 +34296,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -34429,7 +34446,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -34602,7 +34619,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -34811,7 +34828,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -35080,7 +35097,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -35302,7 +35319,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -35493,7 +35510,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -35604,7 +35621,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -35766,7 +35783,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -35996,7 +36013,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -36158,7 +36175,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -36290,7 +36307,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -36569,7 +36586,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -36720,7 +36737,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -36934,7 +36951,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -37087,7 +37104,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -37271,7 +37288,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -37403,7 +37420,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -37553,7 +37570,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -37658,7 +37675,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -37761,7 +37778,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -37983,7 +38000,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -38178,7 +38195,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -38360,7 +38377,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -38550,7 +38567,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -38751,7 +38768,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -38883,7 +38900,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -39017,7 +39034,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -39191,7 +39208,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -39408,7 +39425,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -39559,7 +39576,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -39765,7 +39782,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -39998,7 +40015,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -40188,7 +40205,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -40673,7 +40690,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -41162,7 +41179,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -41548,7 +41565,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -42004,7 +42021,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -42391,7 +42408,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "公式ページの寸法と写真",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -42588,7 +42605,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "公式ページの寸法と写真",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -42775,7 +42792,7 @@
    "motion": "軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -42956,7 +42973,7 @@
    "motion": "軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -43103,29 +43120,32 @@
    "grade_reason": "外形・軸・穴の位置は図面の数字どおり。取付穴の径は採寸",
    "origin": "出力軸の中心と、軸の出る面",
    "orientation": "出力軸が +Z、モーターが +Y",
-   "terminals": "モーターの後ろに端子が2つ (モデルでは省略)",
+   "terminals": "線は2本。モーターの後ろの、出力軸と反対の面 (−Z) から出る。+X が赤、−X が黒 (商品写真で確認)",
    "simplified": [
     "中の歯車は省略し、詰めた形",
-    "モーターを押さえる帯と爪、リード線は省略"
+    "モーターを押さえる帯と爪は省略",
+    "リード線は根元の約20mmだけ。実物は長さ 150"
    ],
    "estimated": [
     "取付穴の径 3.0 (図から採寸)",
     "角の丸み",
     "モーターを抱える枠の厚さ 17.4 (図から採寸)",
     "モーターの幅 20.1 (FA-130 と同じとした)",
-    "軸のねじ穴"
+    "軸のねじ穴",
+    "線の出口の位置と太さ (写真から採寸)"
    ],
    "cautions": [
     "中が詰まっているので、体積から重さは計算できない",
     "同じ形の「TTモーター」は多くの会社が作っていて、軸や穴が少し違うことがある。使う品を測る",
-    "軸は片側だけに出る形"
+    "軸は片側だけに出る形",
+    "線の出る所に、ケースの逃げが必要。モデルの大きさには、切った線の長さも入っている"
    ],
    "poles": null,
    "variants": null,
    "motion": "出力軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -43351,29 +43371,31 @@
    "grade_reason": "外形と取付穴は資料の数字どおり。資料の表と商品ページの大きさが少し違う",
    "origin": "出力軸の軸線とフランジ下面の交点",
    "orientation": "本体が −X 側に伸びる向き",
-   "terminals": "ケーブルの色と並びは資料で確かめる",
+   "terminals": "ケーブルは、出力軸に近い側 (+X) の下から出る。−Y から 橙 信号 / 赤 電源 / 茶 GND (色と並びは商品写真で確認。小型の SG90 などとは逆。機能は一般的な並びで、使う前に確認)",
    "simplified": [
     "中のモーターと歯車は省略",
-    "ケーブルは根元だけ",
+    "ケーブルは根元の約20mmだけ。実物はもっと長く、先にコネクターが付く",
     "銘板の文字は省略"
    ],
    "estimated": [
     "フランジの幅 17.8 と厚さ 2.5",
     "穴の切れ目の幅 2.8",
     "上の面の段と、ボスの径",
-    "出力軸 25歯・外径 5.9 (この形のサーボで一般的な値)"
+    "出力軸 25歯・外径 5.9 (この形のサーボで一般的な値)",
+    "ケーブルの太さと、ゴムの根元の長さ・高さ (写真から採寸)"
    ],
    "cautions": [
     "中が詰まっているので、体積から重さは計算できない",
     "商品ページの大きさは 40.7×19.7×42.9、資料の表は 40.9×20×42.7。取り付ける前に実測する",
-    "同じ名前で形の少し違う品が多い"
+    "同じ名前で形の少し違う品が多い",
+    "ケーブルの出る所に、ケースの逃げが必要。モデルの大きさには、切ったケーブルの長さも入っている"
    ],
    "poles": null,
    "variants": null,
    "motion": "出力軸 ±90° (動く範囲は資料で確かめる)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -43533,25 +43555,27 @@
    "grade_reason": "取付寸法は図面の数字どおり",
    "origin": "出力軸の軸線とフランジ下面の交点",
    "orientation": "本体が −X 側に伸びる向き",
-   "terminals": "2本線 (赤と黒)。制御回路はなく、DCモーターとして回す",
+   "terminals": "2本線。出力軸に近い側 (+X) の下から出る。−Y から 黒 / 赤 (商品写真で確認)。制御回路はなく、DCモーターとして回す",
    "simplified": [
-    "ケーブルは根元だけ",
+    "ケーブルは根元の約20mmだけ。実物はもっと長く、先にコネクターが付く",
     "中のモーターと歯車は省略"
    ],
    "estimated": [
     "スプラインの歯の深さと形",
-    "軸のねじ穴"
+    "軸のねじ穴",
+    "ケーブルの太さと出口の高さ (写真から採寸)"
    ],
    "cautions": [
     "外形の数字は FS90 と同じなので、同じ形を使った。角度は制御できない",
-    "中が詰まっているので、体積から重さは計算できない"
+    "中が詰まっているので、体積から重さは計算できない",
+    "ケーブルの出る所に、ケースの逃げが必要。モデルの大きさには、切ったケーブルの長さも入っている"
    ],
    "poles": null,
    "variants": null,
    "motion": "出力軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -43719,7 +43743,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -43935,7 +43959,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -44334,6 +44358,590 @@
    ]
   },
   {
+   "id": "rpi5",
+   "title": "Raspberry Pi 5",
+   "category": "マイコンボード",
+   "akizuki": [
+    {
+     "code": "129326",
+     "note": "8GB",
+     "url": "https://akizukidenshi.com/catalog/g/g129326/"
+    }
+   ],
+   "mpn": "SC1112",
+   "manufacturer": "Raspberry Pi",
+   "datasheet": {
+    "url": "https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-mechanical-drawing.pdf",
+    "version": "寸法図 RP-008347-DS-1 (2026-12-30 に確認)",
+    "sha256": "5dd680d6c1f5e7aa9c7b020695e315d04aac862df82ff01d4e9041cd0668d7f2",
+    "retrieved": "2026-12-30",
+    "kind": "メーカーの寸法図"
+   },
+   "datasheets_more": [],
+   "grade": "B",
+   "grade_reason": "基板・取付穴・端子・主なコネクターの中心は図面の数字どおり。ほかの部品は図から採寸、高さの一部は推定",
+   "origin": "基板の中心、裏の面",
+   "orientation": "部品面が +Z、GPIO が +Y、USB と LAN が +X、USB-C と micro HDMI が −Y",
+   "terminals": "2×20 の GPIO。1番は −X 側の内側 (−Y 側) の列、奇数番が内側の列。右下の 2×2 は PoE 用",
+   "simplified": [
+    "印刷の文字、配線、細い通し穴、裏の面の小さい部品は省略",
+    "小さい部品は箱の形",
+    "microSD カード、冷却ファン、RTC用の電池は含まない",
+    "FPC コネクターの端子は省略"
+   ],
+   "estimated": [
+    "プロセッサーのふた、無線モジュール、ICの高さ",
+    "小さい部品の位置と大きさ (図から採寸)",
+    "コネクターの口の中の形",
+    "端子の穴の径 1.0"
+   ],
+   "cautions": [
+    "公式の3Dデータもある (下のリンク)。このモデルは公式の寸法図から新しく作った別の形",
+    "部品の高さの一部は推定。ケースを作る前に実測する",
+    "冷却ファンやヒートシンクを付ける時は、その高さも足す",
+    "秋月コードは 8GB の品。メモリーの違う品でも、寸法図は共通"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "メーカーの寸法図",
+   "model_version": "1.17.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/rpi5.step"
+    ],
+    "stl": [
+     "STL/rpi5.stl"
+    ],
+    "color_3mf": [
+     "3MF/rpi5.3mf"
+    ],
+    "source": [
+     "ソース/rpi5.asm.txt"
+    ],
+    "image": "画像/rpi5.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "rpi5",
+     "name": "長さ",
+     "nominal": 85.0,
+     "tolerance": 0.05,
+     "model": 85.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "幅",
+     "nominal": 56.0,
+     "tolerance": 0.05,
+     "model": 56.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "取付穴の数",
+     "nominal": 4.0,
+     "tolerance": 0.0,
+     "model": 4.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "取付穴の横の間隔",
+     "nominal": 58.0,
+     "tolerance": 0.05,
+     "model": 58.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "取付穴の縦の間隔",
+     "nominal": 49.0,
+     "tolerance": 0.05,
+     "model": 49.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "取付穴の端から",
+     "nominal": 3.5,
+     "tolerance": 0.05,
+     "model": 3.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "取付穴の下の端から",
+     "nominal": 3.5,
+     "tolerance": 0.05,
+     "model": 3.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "φ3 の穴の数",
+     "nominal": 2.0,
+     "tolerance": 0.0,
+     "model": 2.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "φ3 の穴と取付穴の間",
+     "nominal": 6.0,
+     "tolerance": 0.05,
+     "model": 6.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "φ3 の穴と取付穴の間 (右上)",
+     "nominal": 6.0,
+     "tolerance": 0.05,
+     "model": 6.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "GPIO の穴の数",
+     "nominal": 40.0,
+     "tolerance": 0.0,
+     "model": 40.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "GPIO の中心 (左の取付穴から)",
+     "nominal": 29.0,
+     "tolerance": 0.05,
+     "model": 29.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "GPIO の並び (2.54×19)",
+     "nominal": 48.26,
+     "tolerance": 0.05,
+     "model": 48.26,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "USB-C の中心 (左の端から)",
+     "nominal": 11.2,
+     "tolerance": 0.05,
+     "model": 11.2,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "micro HDMI 1 の中心 (左の端から)",
+     "nominal": 25.8,
+     "tolerance": 0.05,
+     "model": 25.8,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "micro HDMI 2 の中心 (左の端から)",
+     "nominal": 39.2,
+     "tolerance": 0.05,
+     "model": 39.2,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "LAN の中心 (下の端から)",
+     "nominal": 10.2,
+     "tolerance": 0.05,
+     "model": 10.19,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "USB 3.0 の中心 (下の端から)",
+     "nominal": 29.1,
+     "tolerance": 0.05,
+     "model": 29.1,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "USB 2.0 の中心 (下の端から)",
+     "nominal": 47.0,
+     "tolerance": 0.05,
+     "model": 47.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "LED の中心 (下の端から)",
+     "nominal": 13.3,
+     "tolerance": 0.05,
+     "model": 13.3,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "電源ボタンの中心 (下の端から)",
+     "nominal": 18.4,
+     "tolerance": 0.05,
+     "model": 18.38,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "電源ボタンの出",
+     "nominal": 0.45,
+     "tolerance": 0.05,
+     "model": 0.45,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "LAN の出 (右の端から)",
+     "nominal": 3.0,
+     "tolerance": 0.05,
+     "model": 2.98,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "USB-C の高さ (基板の上から)",
+     "nominal": 3.2,
+     "tolerance": 0.05,
+     "model": 3.2,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "micro HDMI の高さ (基板の上から)",
+     "nominal": 3.4,
+     "tolerance": 0.05,
+     "model": 3.4,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "白いコネクターの高さ (基板の上から)",
+     "nominal": 4.4,
+     "tolerance": 0.05,
+     "model": 4.38,
+     "basis": "図面"
+    },
+    {
+     "variant": "rpi5",
+     "name": "FPC コネクターの高さ (基板の上から)",
+     "nominal": 4.1,
+     "tolerance": 0.05,
+     "model": 4.1,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "取付穴 2.7 と φ3 は図面。端子の穴の径は推定",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 2.7,
+      "x": -39,
+      "y": -24.5
+     },
+     {
+      "name": "取付穴 2",
+      "d": 2.7,
+      "x": 19,
+      "y": -24.5
+     },
+     {
+      "name": "取付穴 3",
+      "d": 2.7,
+      "x": -39,
+      "y": 24.5
+     },
+     {
+      "name": "取付穴 4",
+      "d": 2.7,
+      "x": 19,
+      "y": 24.5
+     },
+     {
+      "name": "ヒートシンク用の穴 1",
+      "d": 3,
+      "x": -39,
+      "y": -18.5
+     },
+     {
+      "name": "ヒートシンク用の穴 2",
+      "d": 3,
+      "x": 19,
+      "y": 18.5
+     },
+     {
+      "name": "1",
+      "d": 1,
+      "x": -34.13,
+      "y": 23.23
+     },
+     {
+      "name": "2",
+      "d": 1,
+      "x": -34.13,
+      "y": 25.77
+     },
+     {
+      "name": "3",
+      "d": 1,
+      "x": -31.59,
+      "y": 23.23
+     },
+     {
+      "name": "4",
+      "d": 1,
+      "x": -31.59,
+      "y": 25.77
+     },
+     {
+      "name": "5",
+      "d": 1,
+      "x": -29.05,
+      "y": 23.23
+     },
+     {
+      "name": "6",
+      "d": 1,
+      "x": -29.05,
+      "y": 25.77
+     },
+     {
+      "name": "7",
+      "d": 1,
+      "x": -26.51,
+      "y": 23.23
+     },
+     {
+      "name": "8",
+      "d": 1,
+      "x": -26.51,
+      "y": 25.77
+     },
+     {
+      "name": "9",
+      "d": 1,
+      "x": -23.97,
+      "y": 23.23
+     },
+     {
+      "name": "10",
+      "d": 1,
+      "x": -23.97,
+      "y": 25.77
+     },
+     {
+      "name": "11",
+      "d": 1,
+      "x": -21.43,
+      "y": 23.23
+     },
+     {
+      "name": "12",
+      "d": 1,
+      "x": -21.43,
+      "y": 25.77
+     },
+     {
+      "name": "13",
+      "d": 1,
+      "x": -18.89,
+      "y": 23.23
+     },
+     {
+      "name": "14",
+      "d": 1,
+      "x": -18.89,
+      "y": 25.77
+     },
+     {
+      "name": "15",
+      "d": 1,
+      "x": -16.35,
+      "y": 23.23
+     },
+     {
+      "name": "16",
+      "d": 1,
+      "x": -16.35,
+      "y": 25.77
+     },
+     {
+      "name": "17",
+      "d": 1,
+      "x": -13.81,
+      "y": 23.23
+     },
+     {
+      "name": "18",
+      "d": 1,
+      "x": -13.81,
+      "y": 25.77
+     },
+     {
+      "name": "19",
+      "d": 1,
+      "x": -11.27,
+      "y": 23.23
+     },
+     {
+      "name": "20",
+      "d": 1,
+      "x": -11.27,
+      "y": 25.77
+     },
+     {
+      "name": "21",
+      "d": 1,
+      "x": -8.73,
+      "y": 23.23
+     },
+     {
+      "name": "22",
+      "d": 1,
+      "x": -8.73,
+      "y": 25.77
+     },
+     {
+      "name": "23",
+      "d": 1,
+      "x": -6.19,
+      "y": 23.23
+     },
+     {
+      "name": "24",
+      "d": 1,
+      "x": -6.19,
+      "y": 25.77
+     },
+     {
+      "name": "25",
+      "d": 1,
+      "x": -3.65,
+      "y": 23.23
+     },
+     {
+      "name": "26",
+      "d": 1,
+      "x": -3.65,
+      "y": 25.77
+     },
+     {
+      "name": "27",
+      "d": 1,
+      "x": -1.11,
+      "y": 23.23
+     },
+     {
+      "name": "28",
+      "d": 1,
+      "x": -1.11,
+      "y": 25.77
+     },
+     {
+      "name": "29",
+      "d": 1,
+      "x": 1.43,
+      "y": 23.23
+     },
+     {
+      "name": "30",
+      "d": 1,
+      "x": 1.43,
+      "y": 25.77
+     },
+     {
+      "name": "31",
+      "d": 1,
+      "x": 3.97,
+      "y": 23.23
+     },
+     {
+      "name": "32",
+      "d": 1,
+      "x": 3.97,
+      "y": 25.77
+     },
+     {
+      "name": "33",
+      "d": 1,
+      "x": 6.51,
+      "y": 23.23
+     },
+     {
+      "name": "34",
+      "d": 1,
+      "x": 6.51,
+      "y": 25.77
+     },
+     {
+      "name": "35",
+      "d": 1,
+      "x": 9.05,
+      "y": 23.23
+     },
+     {
+      "name": "36",
+      "d": 1,
+      "x": 9.05,
+      "y": 25.77
+     },
+     {
+      "name": "37",
+      "d": 1,
+      "x": 11.59,
+      "y": 23.23
+     },
+     {
+      "name": "38",
+      "d": 1,
+      "x": 11.59,
+      "y": 25.77
+     },
+     {
+      "name": "39",
+      "d": 1,
+      "x": 14.13,
+      "y": 23.23
+     },
+     {
+      "name": "40",
+      "d": 1,
+      "x": 14.13,
+      "y": 25.77
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "27項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "基板 85×56",
+    "取付穴の間隔 58×49",
+    "基板の厚さ (図面 1.4)",
+    "USB と LAN の張り出し (図面 3)",
+    "プロセッサーのふたの高さ (推定 2.4)"
+   ],
+   "official_cad": {
+    "label": "公式の3Dデータ",
+    "url": "https://pip.raspberrypi.com/categories/892-raspberry-pi-5",
+    "checked": "2026-12-30"
+   }
+  },
+  {
    "id": "ae_pca9685",
    "title": "16チャンネル サーボ&PWM駆動キット AE-PCA9685",
    "category": "基板・モジュール",
@@ -44380,7 +44988,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -44908,7 +45516,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -45060,7 +45668,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -45174,30 +45782,32 @@
    "grade_reason": "枠・鉄心・穴の位置は図面の数字どおり。板の厚さなどは採寸",
    "origin": "軸の中心と、枠の底の面",
    "orientation": "押し棒が −Z へ出る。穴のある面が +X",
-   "terminals": "リード線2本 (黒)、PH 2.0 の2ピン。線とコネクターは省略",
+   "terminals": "リード線2本 (黒)。枠の底の端 (+Y 側、−X の角) から −Z へ出る。先は PH 2.0 の2ピン",
    "simplified": [
     "コイルは詰めた形",
     "戻しばねは、重ねた輪で代用",
-    "リード線は省略"
+    "リード線は根元の約20mmだけ。コネクターは省略"
    ],
    "estimated": [
     "枠の板の厚さ 1.0 と 1.1",
     "爪の形",
     "コイルの外形 (写真から採寸)",
     "止め輪の大きさと位置",
-    "穴のねじの有無"
+    "穴のねじの有無",
+    "リード線の出口の位置と太さ (写真から採寸)"
    ],
    "cautions": [
     "通電して押し出した位置の形。切ると、ばねで +Z へ戻る",
     "穴の片側だけを図のとおり作った。反対の面に穴があるかは図で確かめられない",
-    "中が詰まっているので、体積から重さは計算できない"
+    "中が詰まっているので、体積から重さは計算できない",
+    "モデルの大きさには、切った線の長さも入っている"
    ],
    "poles": null,
    "variants": null,
    "motion": "モデルは固定 (押し出した位置)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -45391,7 +46001,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -45550,7 +46160,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -45801,7 +46411,7 @@
    "motion": "羽根 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -45935,9 +46545,9 @@
    "grade_reason": "外形と、軸から穴までの距離は図面の数字どおり。穴の横の間隔は採寸",
    "origin": "出力軸の軸線とフランジ下面の交点",
    "orientation": "本体が −X 側に伸びる向き",
-   "terminals": "3本線 (信号・電源・GND)。並びは資料で確かめる",
+   "terminals": "3本線。出力軸に近い側 (+X) の下から出る。−Y から 白 信号 / 黒 電源 / 黒 GND (色と並びは写真、機能は資料のコネクター図と合わせて判断。黒2本は見分けにくいので、つなぐ前にテスターで確かめる)",
    "simplified": [
-    "ケーブルは根元だけ",
+    "ケーブルは根元の約20mmだけ。実物はもっと長く、先にコネクターが付く",
     "中のモーターと歯車は省略",
     "付属のホーンは含まない"
    ],
@@ -45945,18 +46555,20 @@
     "取付穴の横の間隔 7.1",
     "穴の横の切れ目 2.1×3.4",
     "軸のまわりの台 φ9.0",
-    "歯の形と、軸のねじ穴の深さ"
+    "歯の形と、軸のねじ穴の深さ",
+    "ケーブルの太さと出口の高さ (写真から採寸)"
    ],
    "cautions": [
     "取付穴の横の間隔は図面に数字がない。取付部品を作る前に実測する",
-    "中が詰まっているので、体積から重さは計算できない"
+    "中が詰まっているので、体積から重さは計算できない",
+    "ケーブルの出る所に、ケースの逃げが必要。モデルの大きさには、切ったケーブルの長さも入っている"
    ],
    "poles": null,
    "variants": null,
    "motion": "出力軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -46168,7 +46780,7 @@
    "motion": "軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.15.0",
+   "model_version": "1.17.0",
    "same_shape_as": null,
    "files": {
     "step": [

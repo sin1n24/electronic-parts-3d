@@ -5,4 +5,10 @@ assembly "サーボ MG996R" {
   use output = part("mg_out.part")
   joint j1 = fixed(case.o, label.o, same_way: true)
   joint turn = revolute(case.o, output.o, same_way: true, limit: -90..90 deg, at: 0 deg)
+  use wire_sig = part("servo_wire_sig.part", y: -1.3, z0: -21, x0: 16.2, d: 1.3)
+  use wire_vcc = part("servo_wire_vcc.part", y: 0.0, z0: -21, x0: 16.2, d: 1.3)
+  use wire_gnd = part("servo_wire_gnd.part", y: 1.3, z0: -21, x0: 16.2, d: 1.3)
+  joint c0 = fixed(case.o, wire_sig.o, same_way: true)
+  joint c1 = fixed(case.o, wire_vcc.o, same_way: true)
+  joint c2 = fixed(case.o, wire_gnd.o, same_way: true)
 }

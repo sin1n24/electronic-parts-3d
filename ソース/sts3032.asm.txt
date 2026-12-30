@@ -3,4 +3,10 @@ assembly "シリアルサーボ STS3032" {
   use case = part("st3_case.part")
   use output = part("st3_out.part")
   joint turn = revolute(case.o, output.o, same_way: true, limit: -180..180 deg, at: 0 deg)
+  use wire_sig = part("servo_wire_w.part", y: -1.2, z0: -13.8, x0: 8.55)
+  use wire_vcc = part("servo_wire_k.part", y: 0, z0: -13.8, x0: 8.55)
+  use wire_gnd = part("servo_wire_k.part", y: 1.2, z0: -13.8, x0: 8.55)
+  joint c0 = fixed(case.o, wire_sig.o, same_way: true)
+  joint c1 = fixed(case.o, wire_vcc.o, same_way: true)
+  joint c2 = fixed(case.o, wire_gnd.o, same_way: true)
 }

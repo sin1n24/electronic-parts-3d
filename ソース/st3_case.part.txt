@@ -5,7 +5,7 @@ part "サーボ本体" {
   made by cnc_mill
   // 原点は出力軸の軸線と、取付フランジの下面の交点。長さ 23、幅 12、フランジ 32×厚さ 1.5、底からフランジの下 20.5、上の面 27.5 (図面)
   // 取付穴 4×φ2.5 が軸から 8.21 と 19.79、角 R2、軸から端 5.71 (図面)
-  // rough: 穴の横の間隔 7.1、切れ目 2.1×3.4、軸のまわりの台 φ9.0 は図からの採寸 (図の縦横の比を直した値)。ケーブルは根元だけ
+  // rough: 穴の横の間隔 7.1、切れ目 2.1×3.4、軸のまわりの台 φ9.0 は図からの採寸 (図の縦横の比を直した値)。ケーブルは20で切った形
   sketch body_plan on xy(-20.5) { s = rect(23, 12, center: [-5.79, 0], corner: 0.8) }
   body = extrude(body_plan, 27.5)
   top_e = fillet(edges(body.end), 0.4)
@@ -21,7 +21,12 @@ part "サーボ本体" {
   seam1 = cut(seam1_plan, depth: 0.2)
   sketch seam2_plan on xy(-0.8) { s = rect(30, 20, center: [-5.79, 0]) - rect(22.7, 11.7, center: [-5.79, 0], corner: 0.7) }
   seam2 = cut(seam2_plan, depth: 0.2)
-  sketch lead_plan on xy(-17) { s = rect(1.9, 4.5, center: [6.6, 0]) }
-  lead = extrude(lead_plan, 2.6)
+  // rough: ゴムの根元は写真から採寸 (底から中心まで 6.7)
+  sketch lead_plan on xy(-15.7) { s = rect(1.9, 5, center: [6.1, 0]) }
+  lead = extrude(lead_plan, 3.8)
+  sketch lead2_plan on xy(-15.2) { s = rect(1.6, 4.4, center: [7.75, 0]) }
+  lead2 = extrude(lead2_plan, 2.8)
+  sketch exit_plan on yz(8.55) { s = repeat(circle(d: 1.2), at: [[-1.2, -13.8], [0, -13.8], [1.2, -13.8]]) }
+  cable_exit = cut(exit_plan, depth: 2)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

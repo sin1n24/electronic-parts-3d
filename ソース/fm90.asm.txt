@@ -3,4 +3,8 @@ assembly "ギヤードモーター FM90" {
   use case = part("fm_case.part")
   use output = part("fm_output.part")
   joint turn = revolute(case.o, output.o, same_way: true, limit: -180..180 deg, at: 0 deg)
+  use wire_k = part("servo_wire_k.part", y: -0.6, z0: -10.9, x0: 6.1)
+  use wire_vcc = part("servo_wire_vcc.part", y: 0.6, z0: -10.9, x0: 6.1)
+  joint c0 = fixed(case.o, wire_k.o, same_way: true)
+  joint c1 = fixed(case.o, wire_vcc.o, same_way: true)
 }

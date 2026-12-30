@@ -1,0 +1,50 @@
+{
+ "source": "https://github.com/Xinyuan-LilyGO",
+ "retrieved": "2026-12-30",
+ "license": "MIT",
+ "copyright": "Copyright (c) 2020, 2022 Xinyuan-LilyGO",
+ "changes": "STEPを三角形の形に変換し、向きと原点をそろえた。T-Display-S3 は仮の色を見やすい色に変えた。T-Display は、いちばん長い辺が1.7mm未満の小さな部品を同じ大きさの箱に置き換え、0.35mm未満の物は省いた。ほかの形と大きさは変えていない (曲面は細かい平面で近似)",
+ "units": "mm",
+ "parts": [
+  {
+   "id": "lg_t_display_s3",
+   "title": "T-Display-S3",
+   "sku": "T-Display-S3",
+   "kind": "マイコンボード",
+   "size_mm": [
+    26.309999465942383,
+    61.97999954223633,
+    9.880000114440918
+   ],
+   "note": "画面のある面を上にしています。公式の色が仮の色だったので、見やすい色に変えました",
+   "stl": "LILYGO/STL/lg_t_display_s3.stl",
+   "color_3mf": "LILYGO/3MF/lg_t_display_s3.3mf",
+   "image": "LILYGO/画像/lg_t_display_s3.jpg",
+   "original": "https://github.com/Xinyuan-LilyGO/T-Display-S3/blob/39f2468b4c49f47cde5cfdf060696c8564103a01/dimensions/t-display-s3-full.stp",
+   "original_path": "dimensions/t-display-s3-full.stp",
+   "original_commit": "39f2468b4c49f47cde5cfdf060696c8564103a01",
+   "original_git_blob": "93346117d238a3f9151c91934ab6d57aa69c5313",
+   "manufacturer": "LILYGO"
+  },
+  {
+   "id": "lg_t_display",
+   "title": "T-Display (ESP32)",
+   "sku": "T-Display",
+   "kind": "マイコンボード",
+   "size_mm": [
+    25.450000762939453,
+    52.84000015258789,
+    11.899999618530273
+   ],
+   "note": "画面のある面を上にしています。小さな部品は同じ大きさの箱に置き換えています",
+   "stl": "LILYGO/STL/lg_t_display.stl",
+   "color_3mf": "LILYGO/3MF/lg_t_display.3mf",
+   "image": "LILYGO/画像/lg_t_display.jpg",
+   "original": "https://github.com/Xinyuan-LilyGO/TTGO-T-Display/blob/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/3d_file/T-Display.step",
+   "original_path": "3d_file/T-Display.step",
+   "original_commit": "6f89cddcde7152b84f7afc1831b6a1dee1fc3206",
+   "original_git_blob": "aac992c5e4da8180add03442c81e13f667e77a08",
+   "manufacturer": "LILYGO"
+  }
+ ]
+}
