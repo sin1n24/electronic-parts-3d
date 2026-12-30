@@ -8,13 +8,14 @@ part "ケース本体" {
   param width: length = 37 in 36..38 "幅 (商品ページ)"
   param height: length = 11.3 in 11..12 "底から縁まで (実測)"
   param end_t: length = 2 in 1.5..2.5 "端の板の厚さ (実測)"
+  param end_h: length = 15.35 in 14..16 "底から端の板の上端まで (実測)"
   param shoulder: length = 9.4 in 8.5..10.5 "外側の段の高さ (写真からの推定)"
   param floor: length = 1.4 in 1..1.5 "底の厚さ (推定)"
   sketch plan on xy { outline = rect(length, width, corner: 1.5) }
   body = extrude(plan, height)
   bottom_rim = fillet(edges(body.start), 0.8)
-  // リード線と反対の端の板。厚さ 2 は実測、上端 16 はふたの上面と同じとした (写真)
-  sketch end_plan on yz(-length / 2) { p = rect(width, 16, center: [0, 8], corner: 1.2) }
+  // リード線と反対の端の板。厚さ 2 と上端 15.35 は実測
+  sketch end_plan on yz(-length / 2) { p = rect(width, end_h, center: [0, end_h / 2], corner: 1.2) }
   end_plate = extrude(end_plan, end_t)
   end_rim = fillet(edges(end_plate.start), 0.6)
   // 電池が3本並ぶ部屋。長さ52は、電池 44.5 とばねと接点の分
