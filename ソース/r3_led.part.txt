@@ -1,0 +1,10 @@
+partdown 2
+part "状態表示の LED" {
+  material "PC" (density: 0.0012 g/mm3)
+  color "#f0ead2"
+  made by injection_mold
+  // rough: 位置と大きさは公式の寸法図の線から。高さは図に無いものが推定
+  sketch p0 on xy(1.4) { r = repeat(rect(1.05, 1.5), at: [[-41.58, -20.15], [-41.58, -16.55]]) }
+  b0 = extrude(p0, 0.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

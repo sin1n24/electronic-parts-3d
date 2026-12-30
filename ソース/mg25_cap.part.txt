@@ -1,0 +1,11 @@
+partdown 2
+part "電解コンデンサ" {
+  material "6061 aluminum"
+  color "#d5d7da"
+  made by stamp
+  // rough: φ6.3、高さ 5.4 は一般的な値
+  sketch can_plan on xy(2.4) { s = circle(d: 6.3, center: [17.526, -32.385]) + circle(d: 6.3, center: [17.526, -25.273]) }
+  can = extrude(can_plan, 4.9)
+  rim = fillet(edges(can.end), 0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

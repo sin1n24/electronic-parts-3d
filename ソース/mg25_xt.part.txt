@@ -1,0 +1,13 @@
+partdown 2
+part "水晶振動子" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c9ccd0"
+  made by stamp
+  // rough: 高さ 4.0 は推定
+  sketch foot_plan on xy(1.6) { s = rect(4.9, 6.5, center: [0.635, -32.385]) + circle(d: 4.9, center: [0.635, -35.635]) + circle(d: 4.9, center: [0.635, -29.135]) }
+  foot = extrude(foot_plan, 0.5)
+  sketch can_plan on xy(2.1) { s = rect(4.1, 6.5, center: [0.635, -32.385]) + circle(d: 4.1, center: [0.635, -35.635]) + circle(d: 4.1, center: [0.635, -29.135]) }
+  can = extrude(can_plan, 3.5)
+  rim = fillet(edges(can.end), 0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

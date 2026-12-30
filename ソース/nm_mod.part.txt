@@ -1,0 +1,10 @@
+partdown 2
+part "無線モジュール ESP-12E の基板" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#1f2a44"
+  made by route
+  // 位置は図の端子と外形線から。大きさ 24×16 は一般的な値、厚さ 0.8 は推定
+  sketch b_plan on xy(1.6) { s = rect(16, 24, center: [0, 12.05]) }
+  b = extrude(b_plan, 0.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

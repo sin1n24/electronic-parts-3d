@@ -270,6 +270,26 @@
    "manufacturer": ""
   },
   {
+   "id": "kc_dip20s",
+   "title": "ICソケット 20ピン 丸ピン",
+   "sku": "DIP-20_W7.62mm_Socket",
+   "kind": "ソケット",
+   "size_mm": [
+    10.15999984741211,
+    25.399999618530273,
+    7.789999961853027
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_dip20s.stl",
+   "color_3mf": "KiCad/3MF/kc_dip20s.3mf",
+   "image": "KiCad/画像/kc_dip20s.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-20_W7.62mm_Socket.step",
+   "original_path": "Package_DIP.3dshapes/DIP-20_W7.62mm_Socket.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "02f3795f11fadad115a2acd5d33364512ee82d24",
+   "manufacturer": ""
+  },
+  {
    "id": "kc_dip28s",
    "title": "ICソケット 28ピン 丸ピン (幅7.62mm)",
    "sku": "DIP-28_W7.62mm_Socket",
@@ -287,6 +307,26 @@
    "original_path": "Package_DIP.3dshapes/DIP-28_W7.62mm_Socket.step",
    "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
    "original_git_blob": "ad4b860cf46cf77caf330971a31ab816c9ce8cfc",
+   "manufacturer": ""
+  },
+  {
+   "id": "kc_dip40s",
+   "title": "ICソケット 40ピン 丸ピン (幅15.24mm)",
+   "sku": "DIP-40_W15.24mm_Socket",
+   "kind": "ソケット",
+   "size_mm": [
+    17.780000686645508,
+    50.79999923706055,
+    7.789999961853027
+   ],
+   "note": "",
+   "stl": "KiCad/STL/kc_dip40s.stl",
+   "color_3mf": "KiCad/3MF/kc_dip40s.3mf",
+   "image": "KiCad/画像/kc_dip40s.jpg",
+   "original": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-40_W15.24mm_Socket.step",
+   "original_path": "Package_DIP.3dshapes/DIP-40_W15.24mm_Socket.step",
+   "original_commit": "4a6e8abdfbf6755da658a166776997053f93cb63",
+   "original_git_blob": "81b57a48b75b7b36e4d91a481d38acf9bd90821b",
    "manufacturer": ""
   },
   {

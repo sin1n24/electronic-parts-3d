@@ -1,0 +1,12 @@
+partdown 2
+assembly "シリアルサーボ SCS0009" {
+  use case = part("sc9_case.part")
+  use output = part("sc9_out.part")
+  joint turn = revolute(case.o, output.o, same_way: true, limit: -150..150 deg, at: 0 deg)
+  use wire_gnd = part("servo_wire_k.part", y: -1.2, z0: -16.15, x0: 5.95)
+  joint c0 = fixed(case.o, wire_gnd.o, same_way: true)
+  use wire_vcc = part("servo_wire_k.part", y: 0, z0: -16.15, x0: 5.95)
+  joint c1 = fixed(case.o, wire_vcc.o, same_way: true)
+  use wire_sig = part("servo_wire_w.part", y: 1.2, z0: -16.15, x0: 5.95)
+  joint c2 = fixed(case.o, wire_sig.o, same_way: true)
+}

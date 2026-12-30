@@ -1,0 +1,12 @@
+partdown 2
+part "microSD ソケット" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c9ccd0"
+  made by stamp
+  // rough: 位置と大きさは図からの採寸、高さ 1.4 は推定。カードは含まない
+  sketch b_plan on xy(1.4) { s = rect(11.46, 12.01, center: [-25.15, 1.92]) }
+  b = extrude(b_plan, 1.4)
+  sketch slot_plan on yz(-20.42) { s = rect(11.2, 0.9, center: [1.92, 2.1]) }
+  slot = cut(slot_plan, depth: 11.46)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -4,11 +4,11 @@
 
 **[カタログページで探す](https://sin1.studio/electronic-parts-3d/)** 名前・型番・秋月コードで検索でき、3Dで回して見られます。
 
-版 1.17.0 / 2026-12-30 / 単位 mm
+版 1.18.0 / 2026-12-30 / 単位 mm
 
-**合計 500 種**の3Dデータです。内訳は、データシートから起こした部品 240 種、メーカーの公式データから作った M5Stack 64 種・Adafruit 70 種・Waveshare 20 種・Espressif 35 種・Arduino 30 種・LILYGO 2 種、KiCad の公式ライブラリの31種、SO-ARM100 の1種、作者の基板とキット 7 種です。
+**合計 514 種**の3Dデータです。内訳は、データシートから起こした部品 252 種、メーカーの公式データから作った M5Stack 64 種・Adafruit 70 種・Waveshare 20 種・Espressif 35 種・Arduino 30 種・LILYGO 2 種、KiCad の公式ライブラリの33種、SO-ARM100 の1種、作者の基板とキット 7 種です。
 
-秋月電子通商で買える電子部品を中心にした 240 種 (秋月コード 245 件、形状ファイル 265 種) を、公開されているデータシートやカタログの数字から起こした3Dモデルです。角度センサー RDC50 の4種は秋月での取り扱いを確認できておらず、メーカーカタログから作りました。
+秋月電子通商で買える電子部品を中心にした 252 種 (秋月コード 265 件、形状ファイル 277 種) を、公開されているデータシートやカタログの数字から起こした3Dモデルです。角度センサー RDC50 の4種と NodeMCU は秋月での取り扱いを確認できておらず、メーカーなどの公開資料から作りました。
 **実物ではまだ測っていません。** 基板・ケース・治具を作る前に、使う部品を測り、詳しい人に確認してもらってください。
 秋月電子通商および各メーカーとは関係のない、個人が作った非公式のモデルです。
 
@@ -26,13 +26,13 @@
 
 **Arduino の製品 (UNO R4 WiFi、Nano ESP32、Modulino など)** は、公式の STEP を変換して [`Arduino/`](Arduino/) に30種入れました。こちらも **CC BY-SA 4.0** で、使い方の条件は Espressif と同じです。
 
-**電子工作の定番部品 (DIP IC、ICソケット、TO-220、端子台、XT60、リレーなど)** は、基板設計ソフト KiCad の公式ライブラリを変換して [`KiCad/`](KiCad/) に31種入れました。**CC BY-SA 4.0 に KiCad の例外が付いたもの**で、自分の基板や機器の設計に使うだけなら、公開も出どころの表示もいりません。形を集めて配り直す時は、同じライセンスになります。
+**電子工作の定番部品 (DIP IC、ICソケット、TO-220、端子台、XT60、リレーなど)** は、基板設計ソフト KiCad の公式ライブラリを変換して [`KiCad/`](KiCad/) に33種入れました。**CC BY-SA 4.0 に KiCad の例外が付いたもの**で、自分の基板や機器の設計に使うだけなら、公開も出どころの表示もいりません。形を集めて配り直す時は、同じライセンスになります。
 
 **シリアルサーボ STS3215** は、ロボットアーム SO-ARM100 の公開データ (Apache-2.0) を変換して [`SO-ARM100/`](SO-ARM100/) に、**LILYGO の T-Display と T-Display-S3** は公式の STEP (MIT) を変換して [`LILYGO/`](LILYGO/) に入れました。
 
 **作者 (sin1's studio) がスイッチサイエンスで販売している基板とキット**は、[`sin1s_studio/`](sin1s_studio/) に7種あります。
 
-> Free 3D models of 500 electronic parts and boards: 240 (STEP / STL / 3MF) drawn from public datasheets, 64 M5Stack, 70 Adafruit, 20 Waveshare, 35 Espressif, 30 Arduino and 2 LILYGO products, 31 common parts from the KiCad library and the STS3215 servo (STL / 3MF) based on official or open data, and 7 boards and kits by the author. Unofficial. Not yet checked against real parts. CC BY 4.0. The `M5Stack/` and `Adafruit/` folders are based on official repositories and stay under the MIT License; `Waveshare/` stays under the Apache License 2.0, and `Espressif/`, `Arduino/` and `KiCad/` (with the KiCad exception) under CC BY-SA 4.0. `LILYGO/` is MIT and `SO-ARM100/` is Apache-2.0.
+> Free 3D models of 514 electronic parts and boards: 252 (STEP / STL / 3MF) drawn from public datasheets, 64 M5Stack, 70 Adafruit, 20 Waveshare, 35 Espressif, 30 Arduino and 2 LILYGO products, 33 common parts from the KiCad library and the STS3215 servo (STL / 3MF) based on official or open data, and 7 boards and kits by the author. Unofficial. Not yet checked against real parts. CC BY 4.0. The `M5Stack/` and `Adafruit/` folders are based on official repositories and stay under the MIT License; `Waveshare/` stays under the Apache License 2.0, and `Espressif/`, `Arduino/` and `KiCad/` (with the KiCad exception) under CC BY-SA 4.0. `LILYGO/` is MIT and `SO-ARM100/` is Apache-2.0.
 
 | 秋月コード | 型番 | 名称 | 等級 | ファイル名 |
 |---|---|---|---|---|
@@ -254,11 +254,17 @@
 | 117640 | AE-USB2.0-TYPE-C-PNL | USB Type-Cコネクターパネル取付キット AE-USB2.0-TYPE-C-PNL | B | cpnl |
 | 116132 | SC0915 | Raspberry Pi Pico | A | pico |
 | 130330 | SC1633 | Raspberry Pi Pico 2 W | A | pico2w |
+| 129604 | Raspberry Pi Pico 2 | Raspberry Pi Pico 2 | B | pico2 |
+| 117947 / 118086 | Raspberry Pi Pico W | Raspberry Pi Pico W | B | picow |
+| 130078 | Raspberry Pi Camera Module 3 | カメラモジュール3 (標準の画角) | B | picam3 |
 | 107385 | A000066 | Arduino UNO Rev3 | B | uno_r3 |
+| 107381 | A000067 | Arduino Mega 2560 Rev3 | B | mega2560 |
 | 118114 | ABX00080 | Arduino UNO R4 Minima | B | uno_r4m |
 | 109059 | A000005 | Arduino Nano | A | nano |
 | 117044 | XIAO RP2040 | XIAO RP2040 | B | xiao_rp2040 |
 | 118078 | XIAO ESP32S3 | XIAO ESP32S3 | B | xiao_esp32s3 |
+| — | NodeMCU DevKit v1.0 | NodeMCU DevKit v1.0 (ESP8266) | B | nodemcu |
+| 107724 / 107723 / 110175 / 110176 / 110177 | NUCLEO-F401RE ほか (MB1136) | STM32 Nucleo-64 | B | nucleo64 |
 | 106437 | FA-130RA-2270 | DCモーター FA-130RA-2270 | A | fa130 |
 | 106438 | RE-280RA-2865 | DCモーター RE-280RA-2865 | A | re280 |
 | 118270 | TTY1048D-06190 | ギヤードモーター 1:48 (TTモーター) | A | ttmotor |
@@ -266,6 +272,10 @@
 | 114801 | FM90 | ギヤードモーター FM90 (サーボ形) | A | fm90 |
 | 111009 | HC-SR04 | 超音波距離センサー HC-SR04 | B | hcsr04 |
 | 117398 | SC1176 | Raspberry Pi Zero 2 W | B | pizero2w |
+| 118180 / 112958 | Raspberry Pi Zero W | Raspberry Pi Zero W | B | pizerow |
+| 130198 / 114839 / 116834 / 115450 | Raspberry Pi 4 Model B | Raspberry Pi 4 Model B | B | rpi4b |
+| 113470 | Raspberry Pi 3 Model B+ | Raspberry Pi 3 Model B+ | B | rpi3bp |
+| 114878 | Raspberry Pi 3 Model A+ | Raspberry Pi 3 Model A+ | B | rpi3ap |
 | 129326 | SC1112 | Raspberry Pi 5 | B | rpi5 |
 | 110350 | AE-PCA9685 | 16チャンネル サーボ&PWM駆動キット AE-PCA9685 | B | ae_pca9685 |
 | 112590 | AE-VL53L0X | レーザー測距センサーモジュール AE-VL53L0X | B | ae_vl53l0x |
@@ -275,6 +285,8 @@
 | 105163 | OSL641501-ARA | 8×8 ドットマトリクスLED OSL641501-ARA (38mm角) | A | matrix8x8 |
 | 114183 | YDH3010C05 | DCファン 5V 30×30×10mm YDH3010C05 | A | fan3010 |
 | 116311 | STS3032 | シリアルサーボ STS3032 | A | sts3032 |
+| 131664 | SCS0009 | シリアルサーボ SCS0009 | A | scs0009 |
+| 132147 | HL-3930-C001 | シリアルサーボ HL-3930 | B | hl3930 |
 | 115141 | MG1012-06208-50L | DCギヤードモーター 1:50 MG1012 (N20 サイズ) | A | mg1012 |
 
 - 等級A: 主要寸法が図面の数字。取付穴・外形の検討に使える
@@ -303,7 +315,7 @@
 - 穴の座標は部品面 (上) から見た位置。はんだ面から見るときは左右が逆
 
 ## 確かめたこと
-- 図面・カタログ・商品ページの数字 2115 項目と、書き出した形状の測定値の比較: すべて許容内。図面に公差がない寸法は、±0.2 などこちらで決めた幅で判定した
+- 図面・カタログ・商品ページの数字 2243 項目と、書き出した形状の測定値の比較: すべて許容内。図面に公差がない寸法は、±0.2 などこちらで決めた幅で判定した
 - 図面とモデルの線の重ね合わせ 92 図 (縦横の縮尺と位置は図ごとに合わせた。図自体の縦横比が違うものがあるため、これは形の確認で、寸法の証明ではない)。ずれの中央値は最大 0.075 mm
 - 部品どうしの重なりがないこと。ジョイスティックは各軸を単独で±23°動かして確認し、斜めは6点だけ確認。2軸を同時に23°ずつ倒すと枠に当たる (図面の範囲の外)
 - STL に穴がないこと、STEP の体の数が合うこと
@@ -312,7 +324,7 @@
 ## 確かめていないこと
 - 実物との比較
 - 電解コンデンサの図との重ね合わせ (カタログの寸法表の数字だけで照合)。SG92R、MG90S、単4×3本の電池ボックスは寸法図がないので、重ね合わせができない
-- 版 1.5.0 で足した22点、版 1.6.0 で足した10点、版 1.7.0 で足した電池ボックス64点、版 1.8.0 と 1.9.0 で足した操作・表示の部品37点、版 1.10.0 で足したセンサー・モジュール14点、版 1.11.0 で足した10点、版 1.12.0 で足したUSBコネクター11点、版 1.13.0 で足した12点、版 1.14.0 で足した11点、版 1.17.0 で足した1点の、図面との線の重ね合わせ (数字だけで照合)
+- 版 1.5.0 で足した22点、版 1.6.0 で足した10点、版 1.7.0 で足した電池ボックス64点、版 1.8.0 と 1.9.0 で足した操作・表示の部品37点、版 1.10.0 で足したセンサー・モジュール14点、版 1.11.0 で足した10点、版 1.12.0 で足したUSBコネクター11点、版 1.13.0 で足した12点、版 1.14.0 で足した11点、版 1.17.0 で足した1点、版 1.18.0 で足した12点の、図面との線の重ね合わせ (数字だけで照合)
 - 作者自身は、他のCADソフトでSTEPを開いて確かめていない
 - リードスイッチ・ドアセンサー・マイク・LED・アンプの電気の特性
 - メーカー公式の3Dデータがあるか。ある場合はそちらを優先してください
@@ -368,6 +380,7 @@
 - 30mm ファンの厚さは、図面が 10.5±0.3、仕様の表と商品名が 10。モデルは 10.5
 
 ## 版の記録
+- 1.18.0 (2026-12-30): 人気のシリーズで抜けていた物など12点を、公式の寸法図などから作成: Raspberry Pi 4B・3B+・3A+・Zero W・Pico W・Pico 2・カメラモジュール3、Arduino Mega 2560 (この1点だけ CC BY-SA 4.0)、NodeMCU DevKit v1.0、STM32 Nucleo-64、シリアルサーボ SCS0009・HL-3930。KiCad 公式ライブラリの丸ピンICソケット 20ピン・40ピンも追加。前からある部品の形は変えていない
 - 1.17.0 (2026-12-30): サーボ9種 (FS90、FS90R、SG90、SG92R、MG90S、SG90-HV、MG996R、FM90、STS3032)、28BYJ-48、TTモーター、ソレノイドに、出る向きと色が分かるケーブル (根元の約20mm) を足した。**SG90・SG92R・MG90S・SG90-HV は、ケーブルの色の並びが逆だったので直した。** STS3032 はケーブルの出口の高さも直した。取付穴と本体の寸法は変えていない。Raspberry Pi 5 を公式の寸法図から作成。KiCad 公式ライブラリの定番部品31種 (CC BY-SA 4.0 と KiCad の例外) を `KiCad/` に、STS3215 (Apache-2.0) を `SO-ARM100/` に、LILYGO の T-Display 2種 (MIT) を `LILYGO/` に追加し、合計500種
 - 1.16.0 (2026-12-30): Arduino 30種 (UNO R4 WiFi、UNO Q、GIGA R1 WiFi、Nano ESP32、Nano R4、Nicla、Modulino など。CC BY-SA 4.0) を、公式の STEP から変換して `Arduino/` に追加。前からある部品の形は変えていない
 - 1.15.1 (2026-12-30): ご指摘を受けて、電池ボックス56種の STL と 3MF を軽くした (STL は合計 187MB から 39MB)。細かすぎたばねの面の分け方を粗くした。ばねの寸法と巻き数、ほかの部分の形、STEP は変えていない。点検してくださった方、ありがとうございました
@@ -420,6 +433,8 @@ Provided "as is", without warranty of any kind. Use at your own risk.
 `KiCad/` フォルダは [CC BY-SA 4.0 に KiCad の例外が付いたもの](KiCad/LICENSE) (KiCad Libraries contributors、[kicad-packages3D](https://gitlab.com/kicad/libraries/kicad-packages3D) から) です。`catalog/` の中の `kc_*` も同じです。
 
 `SO-ARM100/` フォルダは [Apache-2.0](SO-ARM100/LICENSE) (The Robot Studio) で、`catalog/` の中の `sts3215` も同じです。`LILYGO/` フォルダは [MIT](LILYGO/LICENSE) (Xinyuan-LilyGO) で、`catalog/` の中の `lg_*` も同じです。
+
+Arduino Mega 2560 (`mega2560`) は、データシートから起こした部品と同じフォルダにありますが、公式の基板データをもとにしたので **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja)** (Arduino、[arduino/docs-content](https://github.com/arduino/docs-content) から) です。`catalog/` の中の `mega2560` も同じです。NodeMCU (`nodemcu`) は、[MIT の公式の基板図](ライセンス/nodemcu-MIT.txt)を見て作りました。
 
 それ以外は次のとおりです。
 

@@ -1,0 +1,10 @@
+partdown 2
+part "カメラ用 FPC コネクター" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#e9e7e0"
+  made by injection_mold
+  // rough: 位置と大きさは図からの採寸、高さ 1.2 は推定。22ピンの端子は省略
+  sketch b_plan on xy(1.4) { s = rect(2.41, 16.01, center: [30.24, -0.08]) }
+  b = extrude(b_plan, 1.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

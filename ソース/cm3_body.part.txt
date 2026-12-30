@@ -1,0 +1,13 @@
+partdown 2
+part "カメラの本体" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#26272a"
+  made by injection_mold
+  // 10.8×10.8、中心は下の端から 14.4、高さ 3.875 (図面)。下の 0.45 は図の段から
+  sketch pad_plan on xy(1.12) { s = rect(10.4, 10.4, center: [0, 2.469]) }
+  pad = extrude(pad_plan, 0.45)
+  sketch b_plan on xy(1.57) { s = rect(10.8, 10.8, center: [0, 2.469]) }
+  b = extrude(b_plan, 3.875)
+  rim = fillet(edges(b.end), 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

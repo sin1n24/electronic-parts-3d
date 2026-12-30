@@ -1,0 +1,11 @@
+partdown 2
+part "無線モジュールのシールド" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c6c4bc"
+  made by stamp
+  // rough: 大きさと高さは一般的な値
+  sketch can_plan on xy(2.4) { s = rect(12.2, 12.6, center: [0, 7.3]) }
+  can = extrude(can_plan, 2.2)
+  rim = fillet(edges(can.end), 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,12 @@
+partdown 2
+part "レンズの筒" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // φ5.75、先まで 6.98 (図面)。rough: 前の窓の径 2.6 は図からの採寸
+  sketch b_plan on xy(5.445) { s = circle(d: 5.75, center: [0, 2.469]) }
+  b = extrude(b_plan, 3.105)
+  sketch w_plan on xy(8.55) { s = circle(d: 3.4, center: [0, 2.469]) }
+  w = cut(w_plan, depth: 0.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

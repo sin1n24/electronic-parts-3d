@@ -1,0 +1,21 @@
+partdown 2
+part "サーボ本体" {
+  material "PC" (density: 0.0012 g/mm3)
+  color "#26272a"
+  made by injection_mold
+  // 原点は出力軸の軸線と、耳の下の面の交点。長さ 23.3、幅 12.1、耳 32.5×11 (厚さ 1.6)、底から耳の下 16.8・上の面 21.45・台の上 25.25、取付穴 2×φ2 (軸から 8.55 と 19.95) (図面)
+  // rough: 軸から本体の端まで 5.95、台の形、上の面の傾き、線の出口 (底の角の切り欠き) は図と写真からの採寸
+  sketch body_plan on xy(-16.8) { s = rect(23.3, 12.1, center: [-5.7, 0]) }
+  body = extrude(body_plan, 21.45)
+  sketch ear_plan on xy(0) { s = rect(32.5, 11, center: [-5.7, 0], corner: 1) }
+  ear = extrude(ear_plan, 1.6)
+  sketch tower_plan on xy(4.55) { s = circle(d: 11.8, center: [0, 0]) + circle(d: 5.8, center: [-6.2, 0]) + polygon([[-1.6, 5.68], [-7, 2.79], [-7, -2.79], [-1.6, -5.68]]) }
+  tower = extrude(tower_plan, 3.9)
+  sketch holes_plan on xy(1.6) { s = repeat(circle(d: 2), at: [[8.55, 0], [-19.95, 0]]) }
+  holes = cut(holes_plan, depth: 1.7)
+  sketch sl_plan on xz(-7) { s = polygon([[-10.2, 4.75], [-17.6, 3.75], [-17.6, 4.75]]) }
+  slope = cut(sl_plan, depth: 14)
+  sketch exit_plan on xy(-15.5) { s = rect(2, 3.8, center: [4.95, 0]) }
+  exit = cut(exit_plan, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

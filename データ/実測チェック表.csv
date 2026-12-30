@@ -753,3 +753,61 @@ rpi5,SC1112,取付穴の間隔 58×49,,,,未実測
 rpi5,SC1112,基板の厚さ (図面 1.4),,,,未実測
 rpi5,SC1112,USB と LAN の張り出し (図面 3),,,,未実測
 rpi5,SC1112,プロセッサーのふたの高さ (推定 2.4),,,,未実測
+rpi4b,Raspberry Pi 4 Model B,基板の大きさ,,,,未実測
+rpi4b,Raspberry Pi 4 Model B,取付穴の間隔 58×49,,,,未実測
+rpi4b,Raspberry Pi 4 Model B,基板の厚さ (推定 1.4),,,,未実測
+rpi4b,Raspberry Pi 4 Model B,microSD ソケットの位置 (推定),,,,未実測
+rpi4b,Raspberry Pi 4 Model B,いちばん高い部品,,,,未実測
+rpi4b,Raspberry Pi 4 Model B,USB と LAN の張り出し,,,,未実測
+rpi3bp,Raspberry Pi 3 Model B+,基板の大きさ,,,,未実測
+rpi3bp,Raspberry Pi 3 Model B+,取付穴の間隔 58×49,,,,未実測
+rpi3bp,Raspberry Pi 3 Model B+,基板の厚さ (推定 1.4),,,,未実測
+rpi3bp,Raspberry Pi 3 Model B+,microSD ソケットの位置 (推定),,,,未実測
+rpi3bp,Raspberry Pi 3 Model B+,いちばん高い部品,,,,未実測
+rpi3bp,Raspberry Pi 3 Model B+,USB と LAN の張り出し,,,,未実測
+rpi3ap,Raspberry Pi 3 Model A+,基板の大きさ,,,,未実測
+rpi3ap,Raspberry Pi 3 Model A+,取付穴の間隔 58×49,,,,未実測
+rpi3ap,Raspberry Pi 3 Model A+,基板の厚さ (推定 1.4),,,,未実測
+rpi3ap,Raspberry Pi 3 Model A+,microSD ソケットの位置 (推定),,,,未実測
+rpi3ap,Raspberry Pi 3 Model A+,いちばん高い部品,,,,未実測
+rpi3ap,Raspberry Pi 3 Model A+,取付穴の径 (採寸 2.5),,,,未実測
+rpi3ap,Raspberry Pi 3 Model A+,無線モジュールの位置,,,,未実測
+pizerow,Raspberry Pi Zero W,基板 65×30,,,,未実測
+pizerow,Raspberry Pi Zero W,基板の厚さ (推定 1.4),,,,未実測
+pizerow,Raspberry Pi Zero W,取付穴の間隔 58×23,,,,未実測
+pizerow,Raspberry Pi Zero W,HDMI の高さ (推定 3.3),,,,未実測
+pizerow,Raspberry Pi Zero W,コネクターの張り出し,,,,未実測
+picow,Raspberry Pi Pico W,基板 51×21×1.0,,,,未実測
+picow,Raspberry Pi Pico W,取付穴の間隔 11.4×47,,,,未実測
+picow,Raspberry Pi Pico W,ふたの高さ (推定 1.6),,,,未実測
+picow,Raspberry Pi Pico W,USB の張り出し 1.3,,,,未実測
+pico2,Raspberry Pi Pico 2,基板 51×21×1.0,,,,未実測
+pico2,Raspberry Pi Pico 2,取付穴の間隔 11.4×47,,,,未実測
+pico2,Raspberry Pi Pico 2,いちばん高い部品,,,,未実測
+pico2,Raspberry Pi Pico 2,USB の張り出し 1.3,,,,未実測
+picam3,Raspberry Pi Camera Module 3,レンズの先までの高さ (図面 11.3 = 裏のコネクターから),,,,未実測
+picam3,Raspberry Pi Camera Module 3,レンズの径 (図面 5.75),,,,未実測
+picam3,Raspberry Pi Camera Module 3,取付穴の間隔 21×12.5,,,,未実測
+picam3,Raspberry Pi Camera Module 3,裏のコネクターの高さ (図面 2.75),,,,未実測
+scs0009,SCS0009,本体 23.3×12.1,,,,未実測
+scs0009,SCS0009,取付穴の間隔 28.5,,,,未実測
+scs0009,SCS0009,底からフランジの下 16.8,,,,未実測
+scs0009,SCS0009,底から軸の先 28.45,,,,未実測
+scs0009,SCS0009,ケーブルの出口の高さ,,,,未実測
+hl3930,HL-3930-C001,本体 45.22×24.72,,,,未実測
+hl3930,HL-3930-C001,ねじ穴の前後の位置 (採寸),,,,未実測
+hl3930,HL-3930-C001,ねじ穴の深さ (推定 4),,,,未実測
+hl3930,HL-3930-C001,軸の先から裏の軸の先 36.5,,,,未実測
+hl3930,HL-3930-C001,コネクターの位置,,,,未実測
+mega2560,A000067,基板 101.6×53.34,,,,未実測
+mega2560,A000067,取付穴の位置 (6か所),,,,未実測
+mega2560,A000067,ソケットの上面までの高さ,,,,未実測
+mega2560,A000067,USB と DC ジャックの張り出し,,,,未実測
+nodemcu,NodeMCU DevKit v1.0,基板 48.26×25.4,,,,未実測
+nodemcu,NodeMCU DevKit v1.0,端子の列の間隔 22.86,,,,未実測
+nodemcu,NodeMCU DevKit v1.0,取付穴の径と間隔 (採寸 3.0、20.8×43.6),,,,未実測
+nodemcu,NodeMCU DevKit v1.0,裏へ出るピンの長さ,,,,未実測
+nucleo64,NUCLEO-F401RE ほか (MB1136),基板 82.5×70,,,,未実測
+nucleo64,NUCLEO-F401RE ほか (MB1136),ST morpho のピンの長さ (表 6・裏 7 は推定),,,,未実測
+nucleo64,NUCLEO-F401RE ほか (MB1136),取付穴の径 (推定 3.2),,,,未実測
+nucleo64,NUCLEO-F401RE ほか (MB1136),ソケットの上面までの高さ,,,,未実測

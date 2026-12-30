@@ -1,0 +1,10 @@
+partdown 2
+part "タンタルコンデンサ" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#d9a441"
+  made by injection_mold
+  // rough: 位置は公式の寸法図からの採寸、高さは一般的な部品の寸法
+  sketch p0 on xy(1.6) { r = rect(2.7, 2.8, center: [13.93, -2.59]) }
+  b0 = extrude(p0, 1.9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,10 @@
+partdown 2
+part "リセットボタン" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#b9ad93"
+  made by injection_mold
+  // rough: 径と高さは推定
+  sketch kn_plan on xy(5) { s = circle(d: 3.4, center: [-22.099, -44.577]) }
+  kn = extrude(kn_plan, 0.9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

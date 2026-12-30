@@ -1,0 +1,10 @@
+partdown 2
+part "micro USB の舌" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // rough: 端子は省略
+  sketch tg_plan on xz(28.42) { s = rect(3.8, 0.6, center: [-21.9, 3.15]) }
+  tg = extrude(tg_plan, 3.8, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

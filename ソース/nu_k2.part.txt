@@ -1,0 +1,10 @@
+partdown 2
+part "リセットボタン (黒)" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#17181a"
+  made by injection_mold
+  // rough: 径と高さは一般的な値、色は説明書と写真
+  sketch b_plan on xy(5.1) { s = circle(d: 3.5, center: [-6.8, -12.1]) }
+  b = extrude(b_plan, 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

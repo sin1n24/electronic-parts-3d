@@ -2,11 +2,11 @@
 
 [日本語](README.md)
 
-**[Browse the catalog in English](https://sin1.studio/electronic-parts-3d/en/)** and rotate each part in 3D. Detailed notes for the 240 datasheet parts are in Japanese.
+**[Browse the catalog in English](https://sin1.studio/electronic-parts-3d/en/)** and rotate each part in 3D. Detailed notes for the 252 datasheet parts are in Japanese.
 
-Version 1.17.0 / 2026-12-30 / units: mm
+Version 1.18.0 / 2026-12-30 / units: mm
 
-Free 3D models of **500** electronic parts and boards, for designing cases, jigs and mounts.
+Free 3D models of **514** electronic parts and boards, for designing cases, jigs and mounts.
 
 **These models have not been checked against real parts yet.** Measure the parts you use, and have someone with experience check your design, before you make a board, case or jig.
 
@@ -16,13 +16,13 @@ Free 3D models of **500** electronic parts and boards, for designing cases, jigs
 
 | Folder | Contents | Files | License |
 |---|---|---|---|
-| `STEP/` `STL/` `3MF/` | 240 parts drawn from public datasheets, mostly parts sold by Akizuki Denshi (Japan) | STEP, STL, color 3MF | CC BY 4.0 |
+| `STEP/` `STL/` `3MF/` | 252 parts drawn from public datasheets, mostly parts sold by Akizuki Denshi (Japan) | STEP, STL, color 3MF | CC BY 4.0 (`mega2560` only: **CC BY-SA 4.0**) |
 | [`M5Stack/`](M5Stack/) | 64 products, outer shapes from the official data | STL, color 3MF | MIT |
 | [`Adafruit/`](Adafruit/) | 70 boards, converted from the official STEP files | STL, color 3MF | MIT |
 | [`Waveshare/`](Waveshare/) | 20 ESP32 boards, converted from the official STEP files | STL, color 3MF | Apache 2.0 |
 | [`Espressif/`](Espressif/) | 35 ESP32 modules, converted from the official STEP files | STL, color 3MF | **CC BY-SA 4.0** |
 | [`Arduino/`](Arduino/) | 30 boards and modules, converted from the official STEP files | STL, color 3MF | **CC BY-SA 4.0** |
-| [`KiCad/`](KiCad/) | 31 common parts (DIP ICs, sockets, terminal blocks, XT60, relays and more), converted from the official KiCad library | STL, color 3MF | **CC BY-SA 4.0** with the KiCad exception |
+| [`KiCad/`](KiCad/) | 33 common parts (DIP ICs, sockets, terminal blocks, XT60, relays and more), converted from the official KiCad library | STL, color 3MF | **CC BY-SA 4.0** with the KiCad exception |
 | [`SO-ARM100/`](SO-ARM100/) | STS3215 serial servo, converted from the SO-ARM100 project | STL, color 3MF | **Apache-2.0** |
 | [`LILYGO/`](LILYGO/) | 2 boards, converted from the official STEP files | STL, color 3MF | **MIT** |
 | [`sin1s_studio/`](sin1s_studio/) | 7 boards and kits by the author | STL, color 3MF, some STEP | CC BY 4.0 |
@@ -33,7 +33,7 @@ The full list with part numbers is in [README.md](README.md). Machine-readable d
 
 - To get everything, click the green "Code" button and choose "Download ZIP". To get one part, open its file and download it.
 - STEP and STL have the same shape. Use STEP for CAD, and 3MF if you want colors.
-- For the 240 datasheet parts, Z=0 is the board or mounting surface, pins point to −Z, and the front faces −Y.
+- For the 252 datasheet parts, Z=0 is the board or mounting surface, pins point to −Z, and the front faces −Y.
 - The models are the size of the part itself. Add your own clearance when you design a case.
 - Each datasheet part has a grade. **A**: the main dimensions come from drawings. **B**: some dimensions were read off a drawing or estimated. **C**: important dimensions are estimated, so measure the part first.
 
@@ -55,6 +55,8 @@ Files outside the folders below are [CC BY 4.0](https://creativecommons.org/lice
 - `KiCad/`: CC BY-SA 4.0 with the KiCad library exception. You do not need to share or credit your own designs that use these models. If you redistribute the models as a collection, keep the same license.
 - `SO-ARM100/`: Apache-2.0, The Robot Studio.
 - `LILYGO/`: MIT, Xinyuan-LilyGO.
+- `mega2560` (Arduino Mega 2560, in `STEP/` `STL/` `3MF/`): CC BY-SA 4.0. It is based on the official Arduino board files from [arduino/docs-content](https://github.com/arduino/docs-content). If you share a changed shape, share it under the same license.
+- `nodemcu` was drawn from the official board drawings, which are MIT ([license text](ライセンス/nodemcu-MIT.txt)).
 
 Files in `catalog/` starting with `m5_`, `ada_`, `ws_`, `esp_`, `ard_`, `kc_`, `lg_` and `sts3215` follow the license of the matching folder.
 

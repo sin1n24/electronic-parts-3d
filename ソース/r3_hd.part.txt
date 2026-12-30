@@ -1,0 +1,13 @@
+partdown 2
+part "HDMI の金具" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c9ccd0"
+  made by stamp
+  // 位置と高さは図面、奥行は図
+  // rough: 口の形は一般的な形
+  sketch s0_plan on xz(29.52) { s = polygon([[-17.75, 7.9], [-3.25, 7.9], [-3.25, 4.13], [-5.28, 1.4], [-15.72, 1.4], [-17.75, 4.13]]) }
+  s0 = extrude(s0_plan, 12.14, down: true)
+  sketch m0_plan on xz(29.52) { s = polygon([[-17.3, 7.45], [-3.7, 7.45], [-3.7, 4.13], [-5.505, 1.85], [-15.495, 1.85], [-17.3, 4.13]]) }
+  m0 = cut(m0_plan, depth: 10.54)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -17,7 +17,7 @@
 | 製品 | SKU | 大きさ (mm) | ファイル | 元のデータ |
 |---|---|---|---|---|
 | M5Stack Fire v2.7 (下に付く M5GO の台 (Bottom) を含む) | K007-V27 | 54.2 × 54.0 × 28.6 | [STL](STL/m5_fire_v27.stl)・[色付き3MF](3MF/m5_fire_v27.3mf) | [公式](https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K007-V27_Fire_v2.7/Structures/Fire_v2.7.stl) |
-| M5Stack Core2 v1.1 | K010-V11 | 54.0 × 54.0 × 16.5 | [STL](STL/m5_core2_v11.stl)・[色付き3MF](3MF/m5_core2_v11.3mf) | [公式](https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K010-V11_Core2_v1.1/Structures/Core2_v1.1.stl) |
+| M5Stack Core2 v1.1 (初代 Core2 (K010) の公式データも、同じ中身のファイルです) | K010-V11 | 54.0 × 54.0 × 16.5 | [STL](STL/m5_core2_v11.stl)・[色付き3MF](3MF/m5_core2_v11.3mf) | [公式](https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K010-V11_Core2_v1.1/Structures/Core2_v1.1.stl) |
 | M5Stack Core2 v1.3 | K010-V13 | 54.0 × 54.0 × 16.5 | [STL](STL/m5_core2_v13.stl)・[色付き3MF](3MF/m5_core2_v13.3mf) | [公式](https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K010-V13_Core2_v1.3/Structures/Core2_v1.3.stl) |
 | M5Stack CoreS3 (下に付く DIN レール用の台 (DinBase) を含む) | K128 | 69.3 × 54.0 × 31.5 | [STL](STL/m5_cores3.stl)・[色付き3MF](3MF/m5_cores3.3mf) | [公式](https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K128_CoreS3/Structures/CoreS3.stl) |
 | M5Stack CoreS3 SE | K128-SE | 54.0 × 54.0 × 16.5 | [STL](STL/m5_cores3_se.stl)・[色付き3MF](3MF/m5_cores3_se.3mf) | [公式](https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K128-SE_CoreS3-SE/Structures/CoreS3-SE.stl) |

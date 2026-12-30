@@ -1,0 +1,10 @@
+partdown 2
+part "押しボタン" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#e9e7e0"
+  made by injection_mold
+  // rough: 位置は公式の図の線から、高さは一般的な部品の寸法
+  sketch p0 on xy(2.6) { r = rect(1.9, 1.9, center: [3.5, -13.47]) }
+  b0 = extrude(p0, 0.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

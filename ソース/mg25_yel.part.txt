@@ -1,0 +1,10 @@
+partdown 2
+part "ヒューズ" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#c9962f"
+  made by injection_mold
+  // 位置は公式の基板データ。rough: 高さは一般的な部品の寸法
+  sketch p0 on xy(1.6) { r = rect(3, 3.2, center: [0, -46.355]) }
+  b0 = extrude(p0, 0.9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

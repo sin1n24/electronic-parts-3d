@@ -1,0 +1,13 @@
+partdown 2
+part "出力軸 25歯" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#d8d9da"
+  made by cnc_mill
+  // 25歯、外径 5.9、出 3.4、ねじ M3 (図面)
+  // rough: 歯の形と、ねじ穴の深さは推定
+  sketch sp_plan on xy(0) { s = circle(r: 2.622) + spin(polygon([[2.443, -0.334], [2.622, -0.334], [2.95, -0.095], [2.95, 0.095], [2.622, 0.334], [2.443, 0.334]]), count: 25) }
+  sp = extrude(sp_plan, 3.4)
+  sketch hole_plan on xy(3.4) { s = circle(d: 2.5, center: [0, 0]) }
+  hole = cut(hole_plan, depth: 3.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

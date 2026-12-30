@@ -1,0 +1,10 @@
+partdown 2
+part "カメラのフレキ" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#a8642a"
+  made by laser
+  // 幅 8.9、長さ 7.3、切り欠き 3.3 (図面)。rough: 厚さ 0.4 と色は推定
+  sketch f_plan on xy(1.12) { s = rect(8.9, 4, center: [1.45, -8.231]) + rect(7, 3.3, center: [0.5, -4.581]) }
+  f = extrude(f_plan, 0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

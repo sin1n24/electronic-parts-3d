@@ -1,0 +1,14 @@
+partdown 2
+assembly "シリアルサーボ HL-3930" {
+  use case = part("hl_case.part")
+  use ring = part("hl_ring.part")
+  use output = part("hl_out.part")
+  use boss = part("hl_boss.part")
+  use con = part("hl_con.part")
+  use pin = part("hl_pin.part")
+  joint turn = revolute(case.o, output.o, same_way: true, limit: -180..180 deg, at: 0 deg)
+  joint c0 = fixed(case.o, ring.o, same_way: true)
+  joint c1 = fixed(case.o, boss.o, same_way: true)
+  joint c2 = fixed(case.o, con.o, same_way: true)
+  joint c3 = fixed(case.o, pin.o, same_way: true)
+}

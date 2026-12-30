@@ -1,0 +1,12 @@
+partdown 2
+part "FPC コネクターのふた" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 高さ 5.5 は図面。rough: 形は簡略
+  sketch p0 on xy(5.7) { r = rect(3.94, 22.41, center: [-39, -0.03]) + rect(3.94, 22.38, center: [3.04, -16.54]) }
+  b0 = extrude(p0, 1.2)
+  sketch p1 on xy(1.4) { r = rect(0.9, 16.21, center: [-37.48, -0.03]) + rect(0.9, 16.18, center: [1.52, -16.54]) }
+  b1 = extrude(p1, 4.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

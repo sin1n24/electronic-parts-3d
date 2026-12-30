@@ -1,4 +1,4 @@
-# KiCad 公式ライブラリから変換した形 (31種)
+# KiCad 公式ライブラリから変換した形 (33種)
 
 基板設計ソフト KiCad の公式3Dライブラリ [kicad-packages3D](https://gitlab.com/kicad/libraries/kicad-packages3D) の STEP をもとにした、電子工作の定番部品の形です。
 **ライセンスは [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) に、KiCad の例外が付いたものです。ほかのフォルダの CC BY 4.0 とは別です。**
@@ -12,7 +12,7 @@
 - KiCad の承認や提携を示すものではありません。会社名と製品名は各社の商標です
 - 元にした版: コミット `4a6e8abdfbf6755da658a166776997053f93cb63` (2026-12-30 に取得)
 
-> 31 common components converted from the official KiCad 3D library, [kicad-packages3D](https://gitlab.com/kicad/libraries/kicad-packages3D). Converted to meshes with a new origin; the geometry and colors are otherwise unchanged. **CC BY-SA 4.0 with the KiCad library exception** (see LICENSE). Not affiliated with KiCad.
+> 33 common components converted from the official KiCad 3D library, [kicad-packages3D](https://gitlab.com/kicad/libraries/kicad-packages3D). Converted to meshes with a new origin; the geometry and colors are otherwise unchanged. **CC BY-SA 4.0 with the KiCad library exception** (see LICENSE). Not affiliated with KiCad.
 
 | 部品 | KiCad の名前 | 大きさ (mm) | ファイル | 元のデータ |
 |---|---|---|---|---|
@@ -29,7 +29,9 @@
 | ICソケット 8ピン 丸ピン | DIP-8_W7.62mm_Socket | 10.2 × 10.2 × 7.8 | [STL](STL/kc_dip8s.stl)・[色付き3MF](3MF/kc_dip8s.3mf) | [公式](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-8_W7.62mm_Socket.step) |
 | ICソケット 14ピン 丸ピン | DIP-14_W7.62mm_Socket | 10.2 × 17.8 × 7.8 | [STL](STL/kc_dip14s.stl)・[色付き3MF](3MF/kc_dip14s.3mf) | [公式](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-14_W7.62mm_Socket.step) |
 | ICソケット 16ピン 丸ピン | DIP-16_W7.62mm_Socket | 10.2 × 20.3 × 7.8 | [STL](STL/kc_dip16s.stl)・[色付き3MF](3MF/kc_dip16s.3mf) | [公式](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-16_W7.62mm_Socket.step) |
+| ICソケット 20ピン 丸ピン | DIP-20_W7.62mm_Socket | 10.2 × 25.4 × 7.8 | [STL](STL/kc_dip20s.stl)・[色付き3MF](3MF/kc_dip20s.3mf) | [公式](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-20_W7.62mm_Socket.step) |
 | ICソケット 28ピン 丸ピン (幅7.62mm) | DIP-28_W7.62mm_Socket | 10.2 × 35.6 × 7.8 | [STL](STL/kc_dip28s.stl)・[色付き3MF](3MF/kc_dip28s.3mf) | [公式](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-28_W7.62mm_Socket.step) |
+| ICソケット 40ピン 丸ピン (幅15.24mm) | DIP-40_W15.24mm_Socket | 17.8 × 50.8 × 7.8 | [STL](STL/kc_dip40s.stl)・[色付き3MF](3MF/kc_dip40s.3mf) | [公式](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Package_DIP.3dshapes/DIP-40_W15.24mm_Socket.step) |
 | 半固定抵抗 多回転 3296W | Potentiometer_Bourns_3296W_Vertical | 9.5 × 4.8 × 17.1 | [STL](STL/kc_b3296w.stl)・[色付き3MF](3MF/kc_b3296w.3mf) | [公式](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3296W_Vertical.step) |
 | 半固定抵抗 多回転 小型 3266W | Potentiometer_Bourns_3266W_Vertical | 6.7 × 4.5 × 13.1 | [STL](STL/kc_b3266w.stl)・[色付き3MF](3MF/kc_b3266w.3mf) | [公式](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3266W_Vertical.step) |
 | 半固定抵抗 1回転 3386W | Potentiometer_Bourns_3386W_Horizontal | 9.5 × 4.8 × 15.5 | [STL](STL/kc_b3386w.stl)・[色付き3MF](3MF/kc_b3386w.3mf) | [公式](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/4a6e8abdfbf6755da658a166776997053f93cb63/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3386W_Horizontal.step) |

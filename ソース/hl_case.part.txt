@@ -1,0 +1,27 @@
+partdown 2
+part "サーボ本体 (黒い部分)" {
+  material "6061 aluminum"
+  color "#26272a"
+  made by cnc_mill
+  // 原点は出力軸の軸線と、軸のまわりの上の面の交点。外形 45.22×24.72、軸のまわりの厚さ 29、ほかは 32、全体 35、M2 の穴 上下に4つずつ (横 20.5) (図面)
+  // rough: 軸から端まで 10.2、段の位置、角の形、穴の前後の位置、出っ張りの形は図からの採寸。穴の深さ 4 は推定
+  sketch top_plan on xy(-6.2) { s = polygon([[-35.02, -11.36], [-34.02, -12.36], [7.2, -12.36], [10.2, -9.36], [10.2, 9.36], [7.2, 12.36], [-34.02, 12.36], [-35.02, 11.36]]) }
+  top = extrude(top_plan, 6.2)
+  sketch bot_plan on xy(-29) { s = polygon([[-35.02, -11.36], [-34.02, -12.36], [7.2, -12.36], [10.2, -9.36], [10.2, 9.36], [7.2, 12.36], [-34.02, 12.36], [-35.02, 11.36]]) }
+  bot = extrude(bot_plan, 10.3)
+  sketch step_plan on xy(-0.2) { s = polygon([[-35.02, -11.36], [-34.02, -12.36], [-9.6, -12.36], [-6.6, -12.36], [-6.6, 12.36], [-9.6, 12.36], [-34.02, 12.36], [-35.02, 11.36]]) }
+  step = extrude(step_plan, 1.5)
+  sketch sb_plan on xy(-28.8) { s = rect(28.4, 24.72, center: [-20.8, 0]) }
+  sb = extrude(sb_plan, 1.7, down: true)
+  sketch pad_plan on xy(1.2) { s = rect(25.3, 13.9, center: [-22.35, 0], corner: 0.8) }
+  pad = extrude(pad_plan, 1.4)
+  sketch pb_plan on xz(-9.2) { s = polygon([[-29.6, -30.3], [-17.2, -30.3], [-19.6, -32.4], [-29.6, -32.4]]) }
+  padb = extrude(pb_plan, 18.4)
+  sketch m2a_plan on xy(1.3) { s = repeat(circle(d: 1.6), at: [[-8.3, -10.25], [-8.3, 10.25], [-29, -10.25], [-29, 10.25]]) }
+  m2a = cut(m2a_plan, depth: 4)
+  sketch m2b_plan on xy(-26.5) { s = repeat(circle(d: 1.6), at: [[-8.3, -10.25], [-8.3, 10.25], [-29, -10.25], [-29, 10.25]]) }
+  m2b = cut(m2b_plan, depth: 8)
+  sketch conn_room_plan on xy(-25.5) { s = rect(4.6, 21.2, center: [-14, 0]) }
+  conn_room = cut(conn_room_plan, depth: 9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

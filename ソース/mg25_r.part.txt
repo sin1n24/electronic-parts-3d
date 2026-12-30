@@ -1,0 +1,10 @@
+partdown 2
+part "チップ抵抗" {
+  material "Ceramic" (density: 0.004 g/mm3)
+  color "#26272a"
+  made by sinter
+  // rough: 数と位置は図と写真からの採寸、大きさは標準のチップ寸法
+  sketch p0 on xy(1.6) { r = repeat(rect(0.8, 0.896), at: [[-7.62, -38.735], [-13.005, -38.735], [-2.667, -32.385]]) + rect(0.896, 0.8, center: [12.065, -10.287]) }
+  b0 = extrude(p0, 0.45)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

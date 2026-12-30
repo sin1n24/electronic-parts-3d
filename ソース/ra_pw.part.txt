@@ -1,0 +1,12 @@
+partdown 2
+part "micro USB の金具" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c9ccd0"
+  made by stamp
+  // 位置は図面。rough: 断面は一般的な形
+  sketch sh_plan on xz(29.22) { s = polygon([[-25.64, 4.1], [-18.16, 4.1], [-18.16, 2.5], [-19.2, 1.4], [-24.6, 1.4], [-25.64, 2.5]]) }
+  sh = extrude(sh_plan, 5.9, down: true)
+  sketch mo_plan on xz(29.22) { s = polygon([[-25.34, 3.8], [-18.46, 3.8], [-18.46, 2.5], [-19.32, 1.7], [-24.48, 1.7], [-25.34, 2.5]]) }
+  mo = cut(mo_plan, depth: 4.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

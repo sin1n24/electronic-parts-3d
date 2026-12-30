@@ -1,0 +1,12 @@
+partdown 2
+part "チップコンデンサ" {
+  material "Ceramic" (density: 0.004 g/mm3)
+  color "#a58a63"
+  made by sinter
+  // rough: 数と位置は図と写真からの採寸、大きさは標準のチップ寸法
+  sketch p0 on xy(1.6) { r = repeat(rect(0.5, 0.56), at: [[0, -9.49], [1.65, -9.49], [-3.28, -14.81], [-4.93, -14.81], [-9.04, 17.53]]) + rect(0.56, 0.5, center: [-4.24, -1.9]) }
+  b0 = extrude(p0, 0.5)
+  sketch p1 on xy(1.6) { r = rect(1.25, 1.12, center: [-4.24, -5.76]) }
+  b1 = extrude(p1, 1.25)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

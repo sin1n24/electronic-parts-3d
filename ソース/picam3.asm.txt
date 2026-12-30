@@ -1,0 +1,18 @@
+partdown 2
+assembly "Raspberry Pi カメラモジュール3" {
+  use pcb = part("cm3_pcb.part")
+  use lands = part("cm3_lands.part")
+  use body = part("cm3_body.part")
+  use lens = part("cm3_lens.part")
+  use glass = part("cm3_glass.part")
+  use flex = part("cm3_flex.part")
+  use con = part("cm3_con.part")
+  use flap = part("cm3_flap.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, body.o, same_way: true)
+  joint j3 = fixed(pcb.o, lens.o, same_way: true)
+  joint j4 = fixed(pcb.o, glass.o, same_way: true)
+  joint j5 = fixed(pcb.o, flex.o, same_way: true)
+  joint j6 = fixed(pcb.o, con.o, same_way: true)
+  joint j7 = fixed(pcb.o, flap.o, same_way: true)
+}

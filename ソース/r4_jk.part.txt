@@ -1,0 +1,14 @@
+partdown 2
+part "3.5mm ジャック" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 本体 7×12.5、筒 φ6、出っ張り 2.5、高さ 6 (図面と図)
+  sketch b_plan on xy(1.4) { s = rect(7, 12.5, center: [11.5, -21.78]) }
+  b = extrude(b_plan, 6)
+  sketch n_plan on xz(30.53) { s = circle(d: 6, center: [11.5, 4.4]) }
+  n = extrude(n_plan, 2.6, down: true)
+  sketch m_plan on xz(30.53) { s = circle(d: 3.6, center: [11.5, 4.4]) }
+  m = cut(m_plan, depth: 12)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

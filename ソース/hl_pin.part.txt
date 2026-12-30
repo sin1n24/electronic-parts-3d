@@ -1,0 +1,10 @@
+partdown 2
+part "コネクターのピン" {
+  material "Tin" (density: 0.0073 g/mm3)
+  color "#c9ccd0"
+  made by stamp
+  // rough: 太さと長さは一般的な値
+  sketch p0 on xy(-30.3) { r = repeat(rect(0.64, 0.64), at: [[-14.6, 7.4], [-14.6, 4.9], [-14.6, 2.4], [-14.6, -2.6], [-14.6, -5.1], [-14.6, -7.6]]) }
+  b0 = extrude(p0, 3.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

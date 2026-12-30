@@ -1,0 +1,12 @@
+partdown 2
+part "USB Type-C の金具" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c9ccd0"
+  made by stamp
+  // 位置と高さ 3.2 は図面
+  sketch sh_plan on xz(29.26) { s = rect(5.46, 3.2, center: [-31.3, 3]) + circle(d: 3.2, center: [-34.03, 3]) + circle(d: 3.2, center: [-28.57, 3]) }
+  sh = extrude(sh_plan, 7.4, down: true)
+  sketch mo_plan on xz(29.26) { s = rect(5.46, 2.7, center: [-31.3, 3]) + circle(d: 2.7, center: [-34.03, 3]) + circle(d: 2.7, center: [-28.57, 3]) }
+  mo = cut(mo_plan, depth: 6.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

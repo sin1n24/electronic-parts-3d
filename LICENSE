@@ -35,3 +35,11 @@ Apache License 2.0. See SO-ARM100/LICENSE. The same applies to catalog/mesh/sts3
 
 Exception: the LILYGO/ folder is adapted from repositories of https://github.com/Xinyuan-LilyGO and is licensed under the
 MIT License. See LILYGO/LICENSE. The same applies to catalog/mesh/lg_* and catalog/thumb/lg_*.
+
+Exception: the files named mega2560 or mg25_* (in STEP, STL, 3MF, 画像, ソース and catalog) are adapted from the board
+design files of Arduino in https://github.com/arduino/docs-content and are licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0). https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Adapted versions must be shared under the same license.
+
+The files named nodemcu were drawn from the board drawings in https://github.com/nodemcu/nodemcu-devkit-v1.0
+(MIT License, Copyright (c) 2014 NODE MCU TEAM, Vowstar). See ライセンス/nodemcu-MIT.txt.

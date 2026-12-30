@@ -1,0 +1,13 @@
+partdown 2
+part "mini HDMI の金具" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c9ccd0"
+  made by stamp
+  // 左端から 12.4 (図面)
+  // rough: 幅 10.9、奥行 7.5、張り出し 0.5 は図からの採寸、高さ 3.3 と断面は推定
+  sketch sh_plan on xz(15.5) { s = polygon([[-25.55, 4.7], [-14.65, 4.7], [-14.65, 2.7], [-15.8, 1.4], [-24.4, 1.4], [-25.55, 2.7]]) }
+  sh = extrude(sh_plan, 7.5, down: true)
+  sketch mo_plan on xz(15.5) { s = polygon([[-25.2, 4.35], [-15, 4.35], [-15, 2.7], [-16.01, 1.75], [-24.19, 1.75], [-25.2, 2.7]]) }
+  mo = cut(mo_plan, depth: 6.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

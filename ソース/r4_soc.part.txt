@@ -1,0 +1,13 @@
+partdown 2
+part "プロセッサーのふた" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c9c3ba"
+  made by stamp
+  // 大きさは図。高さ 2.4 は図面
+  sketch sub_plan on xy(1.4) { s = rect(15.01, 15.01, center: [-13.235, 4.485]) }
+  sub = extrude(sub_plan, 0.9)
+  sketch lid_plan on xy(2.3) { s = rect(13.81, 13.81, center: [-13.235, 4.485]) }
+  lid = extrude(lid_plan, 1.5)
+  rim = fillet(edges(lid.end), 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

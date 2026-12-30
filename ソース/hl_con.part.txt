@@ -1,0 +1,13 @@
+partdown 2
+part "コネクター (3ピン×2)" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#ece4d0"
+  made by injection_mold
+  // 5264、2.54 間隔。+Y から GND・電源・信号・GND・電源・信号 (図面)
+  // rough: 大きさは図からの採寸、深さは推定
+  sketch b_plan on xy(-25.5) { s = rect(4.4, 9.6, center: [-14, 4.9]) + rect(4.4, 9.6, center: [-14, -5.1]) }
+  b = extrude(b_plan, 5.5, down: true)
+  sketch m_plan on xy(-26.5) { s = rect(3.2, 8.2, center: [-14, 4.9]) + rect(3.2, 8.2, center: [-14, -5.1]) }
+  m = cut(m_plan, depth: 6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

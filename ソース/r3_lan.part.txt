@@ -1,0 +1,12 @@
+partdown 2
+part "LAN コネクターの金具" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cfd0d2"
+  made by stamp
+  // 位置と高さ 13.5 は図面。rough: 口の形は推定
+  sketch b_plan on yz(23.18) { s = rect(15.5, 13.5, center: [-17.75, 8.15]) }
+  b = extrude(b_plan, 21.35)
+  sketch m_plan on yz(44.53) { s = rect(12.2, 8, center: [-17.75, 7.6]) + rect(6, 2, center: [-17.75, 12.2]) }
+  m = cut(m_plan, depth: 13)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

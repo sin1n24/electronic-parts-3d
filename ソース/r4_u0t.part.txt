@@ -1,0 +1,10 @@
+partdown 2
+part "USB 3.0 の舌" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#1f78c8"
+  made by injection_mold
+  // rough: 端子は省略
+  sketch tg_plan on yz(31.19) { s = rect(11.1, 1.84, center: [-1, 7.2]) + rect(11.1, 1.84, center: [-1, 14.5]) }
+  tg = extrude(tg_plan, 12.91)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

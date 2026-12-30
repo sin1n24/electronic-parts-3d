@@ -1,0 +1,10 @@
+partdown 2
+part "レンズ" {
+  material "Glass" (density: 0.0025 g/mm3)
+  color "#27313f"
+  made by cnc_mill
+  // rough: 見た目用
+  sketch g_plan on xy(8.05) { s = circle(d: 3.4, center: [0, 2.469]) }
+  g = extrude(g_plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,13 @@
+partdown 2
+part "出力軸 20歯" {
+  material "Brass" (density: 0.0085 g/mm3)
+  color "#d3b45a"
+  made by cnc_mill
+  // 20歯、外径 3.95、出 3.2、底から先まで 28.45、ねじ M2 (図面)
+  // rough: 歯の形と、ねじ穴の深さは推定
+  sketch sp_plan on xy(8.45) { s = circle(r: 1.756) + spin(polygon([[1.636, -0.279], [1.756, -0.279], [1.975, -0.08], [1.975, 0.08], [1.756, 0.279], [1.636, 0.279]]), count: 20) }
+  sp = extrude(sp_plan, 3.2)
+  sketch hole_plan on xy(11.65) { s = circle(d: 1.6, center: [0, 0]) }
+  hole = cut(hole_plan, depth: 3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

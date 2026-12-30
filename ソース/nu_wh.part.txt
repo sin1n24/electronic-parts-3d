@@ -1,0 +1,12 @@
+partdown 2
+part "LED などの白い部品" {
+  material "PC" (density: 0.0012 g/mm3)
+  color "#f0ead2"
+  made by injection_mold
+  // rough: 位置は公式の寸法図からの採寸、高さは一般的な部品の寸法
+  sketch p0 on xy(1.6) { r = rect(2.7, 3.3, center: [-25.38, -35]) }
+  b0 = extrude(p0, 1.5)
+  sketch p1 on xy(1.6) { r = repeat(rect(1.6, 0.8), at: [[-9.61, 1.94], [12.31, 3.13]]) }
+  b1 = extrude(p1, 0.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

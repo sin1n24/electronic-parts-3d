@@ -1,0 +1,10 @@
+partdown 2
+part "アンテナ" {
+  material "C2680" (density: 0.0085 g/mm3)
+  color "#d9b44a"
+  made by plate
+  // rough: 形は写真に似せた見た目用
+  sketch p0 on xy(2.4) { r = repeat(rect(0.5, 5), at: [[-6.4, 20.6], [-4.3, 20.6], [-2.2, 20.6], [-0.1, 20.6], [2, 20.6], [4.1, 20.6]]) + repeat(rect(1.6, 0.4), at: [[-5.35, 22.9], [-1.15, 22.9], [3.05, 22.9], [-3.25, 18.3], [0.95, 18.3]]) }
+  b0 = extrude(p0, 0.04)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
