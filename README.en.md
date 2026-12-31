@@ -41,7 +41,7 @@ The full list with part numbers is in [README.md](README.md). Machine-readable d
 Claude and other AI assistants can look up dimensions, hole positions, files and licenses. In Claude Code, one command installs it (Node.js required):
 
 ```
-claude mcp add electronic-parts-3d -- npx -y https://sin1.studio/electronic-parts-3d/mcp/electronic-parts-3d-mcp-0.1.0.tgz
+claude mcp add -s user electronic-parts-3d -- npx -y https://sin1.studio/electronic-parts-3d/mcp/electronic-parts-3d-mcp-0.1.1.tgz
 ```
 
 For other apps, see [`mcp/`](mcp/README.md). If your assistant can read URLs, giving it [llms.txt](https://sin1.studio/electronic-parts-3d/llms.txt) also works.

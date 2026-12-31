@@ -1,6 +1,6 @@
 {
   "name": "electronic-parts-3d-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for the electronic parts 3D library: search parts, dimensions, hole positions, STEP/STL/3MF files and licenses",
   "type": "module",
   "bin": {

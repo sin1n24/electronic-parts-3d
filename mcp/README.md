@@ -19,17 +19,19 @@ You need [Node.js](https://nodejs.org/) 20 or later. There are no other dependen
 Claude Code:
 
 ```
-claude mcp add electronic-parts-3d -- npx -y https://sin1.studio/electronic-parts-3d/mcp/electronic-parts-3d-mcp-0.1.0.tgz
+claude mcp add -s user electronic-parts-3d -- npx -y https://sin1.studio/electronic-parts-3d/mcp/electronic-parts-3d-mcp-0.1.1.tgz
 ```
 
-Claude Desktop and other apps that use a JSON settings file:
+`-s user` makes it available in every folder. Without it, the server is added only to the folder you are in.
+
+Claude Desktop and other apps that use a JSON settings file. In Claude Desktop, open Settings > Developer > Edit Config, add this to `claude_desktop_config.json`, and restart the app:
 
 ```json
 {
   "mcpServers": {
     "electronic-parts-3d": {
       "command": "npx",
-      "args": ["-y", "https://sin1.studio/electronic-parts-3d/mcp/electronic-parts-3d-mcp-0.1.0.tgz"]
+      "args": ["-y", "https://sin1.studio/electronic-parts-3d/mcp/electronic-parts-3d-mcp-0.1.1.tgz"]
     }
   }
 }

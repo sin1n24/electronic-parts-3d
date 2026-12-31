@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
-import { createServer, TOOLS } from '../lib.mjs';
+import { createServer, TOOLS, VERSION } from '../lib.mjs';
 
 const base = process.env.EP3D_DATA, opt = base ? { base } : {}, h = createServer(opt);
 const P = 'io.modelcontextprotocol/', meta = { [P + 'protocolVersion']: '2026-07-28', [P + 'clientCapabilities']: {} };
@@ -22,6 +22,9 @@ test('2026-07-28: discover, list, version errors', async () => {
   assert.equal(e.code, -32022); assert.equal(e.data.requested, '1900-01-01');
   assert.equal((await rpc('tools/list', { _meta: { [P + 'protocolVersion']: '2026-07-28' } })).error.code, -32602);
   assert.equal((await rpc('initialize', { _meta: meta })).error.code, -32601);
+});
+test('version in lib.mjs matches package.json', async () => {
+  assert.equal(VERSION, JSON.parse(await readFile(new URL('../package.json', import.meta.url), 'utf8')).version);
 });
 test('older clients: initialize', async () => {
   for (const [v, w] of [['2025-06-18', '2025-06-18'], ['2099-01-01', '2025-11-25']]) {
@@ -50,6 +53,8 @@ test('search: names, part numbers, codes, Japanese', async () => {
   const no = await call('search_parts', { query: 'warp drive xyzzy' }); assert.equal(no.total, 0); assert.ok(no.categories.length > 5);
   for (const p of (await call('search_parts', { query: 'ESP32', max_size_mm: 30, limit: 30 })).parts) assert.ok(Math.max(...p.size_mm) <= 30);
   assert.ok((await call('search_parts', { has_holes: true, has_step: true, limit: 30 })).parts.every(p => p.holes && p.step));
+  assert.ok((await call('search_parts', { category: 'モーター', limit: 30 })).parts.every(p => p.category === 'Motors'));
+  assert.equal((await call('search_parts', { query: 'サーボ', category: 'モーター' })).parts[0].category, 'Motors');
 });
 test('part, holes, files', async () => {
   const p = await call('get_part', { id: 'sg92r' });

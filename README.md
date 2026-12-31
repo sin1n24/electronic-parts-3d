@@ -21,7 +21,7 @@
 **AIから使う**: ClaudeなどのAIが、部品の寸法・穴の位置・ファイルの場所・ライセンスを調べられます。Claude Code なら次の1行で入ります (Node.js が必要)。ほかのアプリでの入れ方は [`mcp/`](mcp/README.ja.md) へ。URLを読めるAIには、[llms.txt](https://sin1.studio/electronic-parts-3d/llms.txt) を渡すだけでも使えます。
 
 ```
-claude mcp add electronic-parts-3d -- npx -y https://sin1.studio/electronic-parts-3d/mcp/electronic-parts-3d-mcp-0.1.0.tgz
+claude mcp add -s user electronic-parts-3d -- npx -y https://sin1.studio/electronic-parts-3d/mcp/electronic-parts-3d-mcp-0.1.1.tgz
 ```
 
 **M5Stack の製品**は、公式が公開しているデータ (MIT) から外形を取り出し、製品写真に合わせて色と画面などを足して、[`M5Stack/`](M5Stack/) に64種入れました。こちらは STL と、色付きの 3MF です。
@@ -388,7 +388,7 @@ claude mcp add electronic-parts-3d -- npx -y https://sin1.studio/electronic-part
 - 30mm ファンの厚さは、図面が 10.5±0.3、仕様の表と商品名が 10。モデルは 10.5
 
 ## 版の記録
-- 2026-12-31 (部品データは 1.18.1 のまま): AIから部品を調べるための `mcp/`・`ai/`・`llms.txt` を足した。カタログの検索で「スピーカー」や「マイク」にマイクロサーボなどが出ていたのを直した
+- 2026-12-31 (部品データは 1.18.1 のまま): AIから部品を調べるための `mcp/`・`ai/`・`llms.txt` を足した。カタログの検索で「スピーカー」や「マイク」にマイクロサーボなどが出ていたのを直した。MCPサーバーを 0.1.1 にして、日本語の分類名 (「モーター」など) でも絞り込めるようにし、テストを GitHub Actions で回すようにした
 - 1.18.1 (2026-12-30): 単4×3本の電池ボックス (103196) を、実物の測定と写真で作り直した。底から縁までを推定の 12.5 から 11.3 に直し、リード線と反対の端の板 (厚さ 2、上端 15.35)、縁の段、ふたの爪とねじ穴の位置を実物に合わせた。ほかの部品の形は変えていない
 - 1.18.0 (2026-12-30): 人気のシリーズで抜けていた物など12点を、公式の寸法図などから作成: Raspberry Pi 4B・3B+・3A+・Zero W・Pico W・Pico 2・カメラモジュール3、Arduino Mega 2560 (この1点だけ CC BY-SA 4.0)、NodeMCU DevKit v1.0、STM32 Nucleo-64、シリアルサーボ SCS0009・HL-3930。KiCad 公式ライブラリの丸ピンICソケット 20ピン・40ピンも追加。**SG92R は実物を測り、取付穴の間隔を 28 から 27.5 に、底からフランジまでを 16.2 から 15.95 に直した** (穴の径 2.0 は合っていた)。ほかの前からある部品の形は変えていない
 - 1.17.0 (2026-12-30): サーボ9種 (FS90、FS90R、SG90、SG92R、MG90S、SG90-HV、MG996R、FM90、STS3032)、28BYJ-48、TTモーター、ソレノイドに、出る向きと色が分かるケーブル (根元の約20mm) を足した。**SG90・SG92R・MG90S・SG90-HV は、ケーブルの色の並びが逆だったので直した。** STS3032 はケーブルの出口の高さも直した。取付穴と本体の寸法は変えていない。Raspberry Pi 5 を公式の寸法図から作成。KiCad 公式ライブラリの定番部品31種 (CC BY-SA 4.0 と KiCad の例外) を `KiCad/` に、STS3215 (Apache-2.0) を `SO-ARM100/` に、LILYGO の T-Display 2種 (MIT) を `LILYGO/` に追加し、合計500種

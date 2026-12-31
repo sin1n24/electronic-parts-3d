@@ -2,7 +2,7 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
-export const VERSION = '0.1.0';
+export const VERSION = '0.1.1';
 const MODERN = ['2026-07-28'];
 const LEGACY = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const INFO = { name: 'electronic-parts-3d', title: 'Electronic parts 3D library', version: VERSION };
@@ -25,7 +25,7 @@ const GRADES = {
   OWN: "sin1's studio product",
 };
 
-const idArg = { type: 'object', properties: { id: { type: 'string', description: 'Part id from search_parts, for example "sg90"' } }, required: ['id'], additionalProperties: false };
+const idArg = { type: 'object', properties: { id: { type: 'string', maxLength: 100, description: 'Part id from search_parts, for example "sg90"' } }, required: ['id'], additionalProperties: false };
 const ann = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 export const TOOLS = [
   {
@@ -35,7 +35,7 @@ export const TOOLS = [
       type: 'object', additionalProperties: false,
       properties: {
         query: { type: 'string', maxLength: 200, description: 'A few words, for example "SG90", "ESP32 board", "USB-C connector", "単3 電池ボックス"' },
-        category: { type: 'string', maxLength: 80, description: 'Part of a category name, for example "Motors", "Battery holders", "M5Stack"' },
+        category: { type: 'string', maxLength: 80, description: 'Part of a category name, in English or Japanese. Categories: Switches; Connectors; Knobs and controls; Sensors; Displays and LEDs; Microcontroller boards; Motors; Boards and modules; Audio, cooling, other; Battery holders; Other (open data); sin1\'s studio boards; and official data from M5Stack, Waveshare, Adafruit, Espressif, Arduino and KiCad' },
         max_size_mm: { type: 'number', exclusiveMinimum: 0, description: 'Longest side of the model, including wires and pins' },
         has_holes: { type: 'boolean', description: 'true: only parts with recorded hole or pin positions' },
         has_step: { type: 'boolean', description: 'true: only parts with a STEP file' },
@@ -99,7 +99,7 @@ export function createServer({ base = DEFAULT_BASE, fetchImpl = globalThis.fetch
   async function search({ query = '', category, max_size_mm, has_holes, has_step, limit = 10 }) {
     const { rows, src } = await index();
     const cat = category && norm(category);
-    const pool = rows.filter(r => (!cat || norm(r.p.cat).includes(cat)) && (!max_size_mm || r.long <= max_size_mm) && (has_holes === undefined || r.p.holes === has_holes) && (has_step === undefined || r.p.step === has_step));
+    const pool = rows.filter(r => (!cat || norm(`${r.p.cat} ${r.p.catj}`).includes(cat)) && (!max_size_mm || r.long <= max_size_mm) && (has_holes === undefined || r.p.holes === has_holes) && (has_step === undefined || r.p.step === has_step));
     const q = [...new Set(words(query))];
     if (query.trim() && !q.length) throw new ToolError('The query has no letters or numbers. Try a part name or part number.');
     const flat = norm(query).replace(/\s+/g, '');

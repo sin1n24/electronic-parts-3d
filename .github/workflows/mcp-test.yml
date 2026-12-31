@@ -1,0 +1,28 @@
+name: MCP server test
+
+on:
+  push:
+    paths: ['mcp/**', 'ai/**', '.github/workflows/mcp-test.yml']
+  pull_request:
+    paths: ['mcp/**', 'ai/**', '.github/workflows/mcp-test.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Test against the ai folder in this commit
+        working-directory: mcp
+        env:
+          EP3D_DATA: ${{ github.workspace }}/ai
+        run: npm test
