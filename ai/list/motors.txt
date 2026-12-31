@@ -1,0 +1,21 @@
+# Motors: 19 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+fs90 | Micro servo (180°) | FS90 | 47.4 x 12.1 x 29.7 | A | CC BY 4.0
+fs90r | Continuous rotation micro servo (360°) | FS90R | 47.4 x 12.1 x 30.7 | A | CC BY 4.0
+byj48 | Geared stepper motor | 28BYJ-48 | 42.0 x 51.1 x 29.1 | A | CC BY 4.0
+sg90 | Micro servo (180°) | SG90 | 47.2 x 11.8 x 29.9 | B | CC BY 4.0
+sg92r | Micro servo (180°) | SG92R | 47.6 x 12.2 x 30.2 | B | CC BY 4.0
+mg90s | Metal gear micro servo (180°) | MG90S | 47.5 x 12.2 x 31.7 | C | CC BY 4.0
+sg90hv | Continuous rotation micro servo (360°) | SG90-HV | 47.5 x 12.2 x 30.2 | B | CC BY 4.0
+byj48_gears | Gear train inside a stepper motor (gears turn together) | 28BYJ-48 (内部) | 42.0 x 31.1 x 29.1 | C | CC BY 4.0
+fa130 | DC motor, 130 size | FA-130RA-2270 | 20.1 x 16.04 x 38.0 | A | CC BY 4.0
+re280 | DC motor, 280 size | RE-280RA-2865 | 24.2 x 24.19 x 46.5 | A | CC BY 4.0
+ttmotor | Gear motor, 1:48 (TT motor) | TTY1048D-06190 | 22.4 x 69.72 x 46.33 | A | CC BY 4.0
+mg996r | Standard servo, metal gears | MG996R | 73.25 x 20.0 x 42.7 | B | CC BY 4.0
+fm90 | Gear motor in a micro servo body | FM90 | 47.4 x 12.1 x 29.7 | A | CC BY 4.0
+fs90r_wheel | Servo wheel, φ60 mm | FS90R-W | 60.0 x 59.99 x 8.0 | B | CC BY 4.0
+sol0420 | Push solenoid, 5 V | ZHO-0420S-05A4.5 | 12.0 x 12.11 x 44.2 | A | CC BY 4.0
+sts3032 | Serial bus servo | STS3032 | 50.34 x 12.0 x 31.9 | A | CC BY 4.0
+scs0009 | Serial bus servo SCS0009 | SCS0009 | 47.9 x 12.1 x 28.45 | A | CC BY 4.0
+hl3930 | Serial bus servo HL-3930 | HL-3930-C001 | 45.22 x 24.72 x 36.5 | B | CC BY 4.0
+mg1012 | DC gear motor, 1:50 (N20 size) | MG1012-06208-50L | 10.0 x 12.0 x 36.0 | A | CC BY 4.0

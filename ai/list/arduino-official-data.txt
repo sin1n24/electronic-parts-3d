@@ -1,0 +1,32 @@
+# Arduino (official data): 30 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+ard_giga_r1_wifi | GIGA R1 WiFi | ABX00063 | 104.0 x 53.34 x 12.08 | OFFICIAL | CC BY-SA 4.0
+ard_giga_display_shield | GIGA Display Shield | ASX00039 | 106.0 x 80.0 x 16.66 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_buttons | Modulino Buttons | ABX00110 | 41.0 x 25.36 x 4.58 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_buzzer | Modulino Buzzer | ABX00108 | 41.0 x 25.36 x 4.64 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_distance | Modulino Distance | ABX00102 | 41.0 x 25.36 x 4.58 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_extender | Modulino Extender | ABX00174 | 41.0 x 25.36 x 4.58 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_hub | Modulino Hub | ABX00100 | 41.0 x 25.36 x 5.93 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_joystick | Modulino Joystick | ABX00135 | 41.0 x 27.5 x 36.95 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_knob | Modulino Knob | ABX00107 | 41.0 x 25.36 x 21.13 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_latch_relay | Modulino Latch Relay | ABX00138 | 41.0 x 25.36 x 14.4 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_light | Modulino Light | ABX00111 | 41.0 x 25.36 x 4.58 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_led_matrix | Modulino LED Matrix | ABX00152 | 41.0 x 25.36 x 4.58 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_motors | Modulino Motors | ABX00114 | 41.0 x 25.36 x 12.15 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_movement | Modulino Movement | ABX00101 | 41.0 x 25.36 x 4.58 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_pixels | Modulino Pixels | ABX00109 | 41.0 x 25.36 x 4.58 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_thermo | Modulino Thermo | ABX00103 | 41.0 x 25.36 x 4.58 | OFFICIAL | CC BY-SA 4.0
+ard_modulino_vibro | Modulino Vibro | ABX00130 | 41.0 x 25.36 x 5.22 | OFFICIAL | CC BY-SA 4.0
+ard_nano_esp32 | Nano ESP32 | ABX00083 | 44.29 x 17.78 x 11.7 | OFFICIAL | CC BY-SA 4.0
+ard_nano_matter | Nano Matter | ABX00112 | 44.29 x 17.78 x 4.78 | OFFICIAL | CC BY-SA 4.0
+ard_nano_r4 | Nano R4 | ABX00142 | 44.29 x 17.78 x 4.81 | OFFICIAL | CC BY-SA 4.0
+ard_nano_connector_carrier | Nano Connector Carrier | ASX00061 | 43.18 x 30.07 x 14.13 | OFFICIAL | CC BY-SA 4.0
+ard_nicla_sense_env | Nicla Sense Env | ABX00089 | 22.86 x 22.86 x 5.43 | OFFICIAL | CC BY-SA 4.0
+ard_nicla_sense_me | Nicla Sense ME | ABX00050 | 22.86 x 24.17 x 5.4 | OFFICIAL | CC BY-SA 4.0
+ard_nicla_vision | Nicla Vision | ABX00051 | 22.86 x 32.83 x 8.98 | OFFICIAL | CC BY-SA 4.0
+ard_nicla_voice | Nicla Voice | ABX00061 | 22.86 x 24.17 x 5.4 | OFFICIAL | CC BY-SA 4.0
+ard_portenta_c33 | Portenta C33 | ABX00074 | 66.93 x 25.4 x 11.7 | OFFICIAL | CC BY-SA 4.0
+ard_uno_q | UNO Q | ABX00162 | 69.1 x 53.34 x 16.0 | OFFICIAL | CC BY-SA 4.0
+ard_uno_r4_wifi | UNO R4 WiFi | ABX00087 | 70.54 x 53.34 x 14.5 | OFFICIAL | CC BY-SA 4.0
+ard_uno_breakout_carrier | UNO Breakout Carrier | ASX00085 | 107.6 x 53.34 x 12.7 | OFFICIAL | CC BY-SA 4.0
+ard_uno_media_carrier | UNO Media Carrier | ASX00083 | 68.58 x 56.5 x 12.15 | OFFICIAL | CC BY-SA 4.0

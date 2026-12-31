@@ -1,0 +1,44 @@
+# Electronic parts 3D library
+
+> 514 electronic parts as 3D models (STEP, STL, color 3MF) with dimensions, cautions and license per part. Made for enclosure and mechanism design. By sin1's studio. Version 1.18.1 (2026-12-30).
+
+How to use this data:
+1. Open the list for the category you need (below) and find the part id.
+2. Read `https://sin1.studio/electronic-parts-3d/ai/p/<id>.json`. It has size, dimensions, holes, cautions, file URLs and the license.
+3. Tell the user the grade, anything listed in `estimated` or `cautions`, and the license and credit line.
+
+What the data is good for:
+- Units are mm. z=0 is the board or mounting surface, +Z is up, pins go to -Z, the front is -Y. `size` is the bounding box of the model and includes wires, pins and shafts.
+- Grade A: main dimensions come from drawings. B: some dimensions were measured off a drawing or estimated. C: no dimension drawing, for appearance only. OFFICIAL: converted from the manufacturer's or project's public CAD data. OWN: sin1's studio products.
+- Hole and pin positions exist only when `holes.status` is `listed` (188 parts). For the others, do not guess positions: measure the part or read the datasheet.
+- These are unofficial models. Most parts have not been measured in hand. Ask the user to check critical dimensions on the real part before making anything.
+- Not intended for PCB footprints or automatic wiring.
+- Names have English and Japanese. Dimension names, cautions and notes are in Japanese: translate them for the user.
+
+License: 252 original parts are CC BY 4.0 unless the part says otherwise. 255 parts converted from official data keep their own license (MIT, Apache-2.0 or CC BY-SA 4.0). Always use the `license` field of the part.
+
+## Lists by category
+- [Switches](https://sin1.studio/electronic-parts-3d/ai/list/switches.txt): 29 parts
+- [Connectors](https://sin1.studio/electronic-parts-3d/ai/list/connectors.txt): 38 parts
+- [Knobs and controls](https://sin1.studio/electronic-parts-3d/ai/list/knobs-and-controls.txt): 18 parts
+- [Sensors](https://sin1.studio/electronic-parts-3d/ai/list/sensors.txt): 21 parts
+- [Displays and LEDs](https://sin1.studio/electronic-parts-3d/ai/list/displays-and-leds.txt): 19 parts
+- [Microcontroller boards](https://sin1.studio/electronic-parts-3d/ai/list/microcontroller-boards.txt): 21 parts
+- [Motors](https://sin1.studio/electronic-parts-3d/ai/list/motors.txt): 19 parts
+- [Boards and modules](https://sin1.studio/electronic-parts-3d/ai/list/boards-and-modules.txt): 9 parts
+- [Audio, cooling, other](https://sin1.studio/electronic-parts-3d/ai/list/audio-cooling-other.txt): 8 parts
+- [Battery holders](https://sin1.studio/electronic-parts-3d/ai/list/battery-holders.txt): 70 parts
+- [M5Stack (official data)](https://sin1.studio/electronic-parts-3d/ai/list/m5stack-official-data.txt): 64 parts
+- [Waveshare (official data)](https://sin1.studio/electronic-parts-3d/ai/list/waveshare-official-data.txt): 20 parts
+- [Adafruit (official data)](https://sin1.studio/electronic-parts-3d/ai/list/adafruit-official-data.txt): 70 parts
+- [Espressif (official data)](https://sin1.studio/electronic-parts-3d/ai/list/espressif-official-data.txt): 35 parts
+- [Arduino (official data)](https://sin1.studio/electronic-parts-3d/ai/list/arduino-official-data.txt): 30 parts
+- [KiCad (official data)](https://sin1.studio/electronic-parts-3d/ai/list/kicad-official-data.txt): 33 parts
+- [Other (open data)](https://sin1.studio/electronic-parts-3d/ai/list/other-open-data.txt): 3 parts
+- [sin1's studio boards](https://sin1.studio/electronic-parts-3d/ai/list/sin1-s-studio-boards.txt): 7 parts
+
+## More
+- [All parts in one JSON file](https://sin1.studio/electronic-parts-3d/ai/index.json): for programs, large
+- [Catalog in English](https://sin1.studio/electronic-parts-3d/en/)
+- [Catalog in Japanese](https://sin1.studio/electronic-parts-3d/)
+- [Repository](https://github.com/sin1n24/electronic-parts-3d)

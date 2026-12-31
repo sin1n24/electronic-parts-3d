@@ -18,6 +18,12 @@
 
 **使い方**: 緑の「Code」ボタン →「Download ZIP」で全部まとめて手に入ります。1点だけなら `STEP/` `STL/` `3MF/` のファイルを開いてダウンロードしてください。`カタログ.html` は、ダウンロードしてからブラウザで開くと、画像つきで寸法・注意・出典を見られます。
 
+**AIから使う**: ClaudeなどのAIが、部品の寸法・穴の位置・ファイルの場所・ライセンスを調べられます。Claude Code なら次の1行で入ります (Node.js が必要)。ほかのアプリでの入れ方は [`mcp/`](mcp/README.ja.md) へ。URLを読めるAIには、[llms.txt](https://sin1.studio/electronic-parts-3d/llms.txt) を渡すだけでも使えます。
+
+```
+claude mcp add electronic-parts-3d -- npx -y https://sin1.studio/electronic-parts-3d/mcp/electronic-parts-3d-mcp-0.1.0.tgz
+```
+
 **M5Stack の製品**は、公式が公開しているデータ (MIT) から外形を取り出し、製品写真に合わせて色と画面などを足して、[`M5Stack/`](M5Stack/) に64種入れました。こちらは STL と、色付きの 3MF です。
 
 **Adafruit と Waveshare の製品**は、公式が公開している STEP (Adafruit は MIT、Waveshare は Apache-2.0) を変換して、[`Adafruit/`](Adafruit/) に70種、[`Waveshare/`](Waveshare/) に20種入れました。STL と色付きの 3MF があり、STEP は公式へのリンクを載せています。
@@ -297,6 +303,7 @@
 - `カタログ.html` 画像つきの一覧。部品ごとの寸法・穴・注意・出典
 - `STEP/` `STL/` `3MF/` CAD用、3Dプリント用、色付きの表示用。STEP にも色が入っている (STL は色を持てない形式)。色は商品写真などに合わせた近似。コネクタは 2,3,4,5,6,8 極
 - `STEP/rkjxv_envelope.step` ジョイスティックのレバーが動く範囲。原点は傾きの中心 (基板面から 5.9)
+- `mcp/` AIから部品を調べるためのプログラム (MCPサーバー、MITライセンス)。`ai/` と `llms.txt` はAI用のデータと案内
 - `M5Stack/` M5Stack 公式データから取り出した外形 (STL、色付き3MF。MITライセンス)。一覧は `データ/m5stack.json`
 - `Adafruit/` `Waveshare/` 公式の STEP を変換した形 (STL、色付き3MF。MIT と Apache-2.0)。一覧は `データ/adafruit.json` と `データ/waveshare.json`
 - `Espressif/` 公式の STEP を変換した無線モジュール (STL、色付き3MF。CC BY-SA 4.0)。一覧は `データ/espressif.json`
@@ -381,6 +388,7 @@
 - 30mm ファンの厚さは、図面が 10.5±0.3、仕様の表と商品名が 10。モデルは 10.5
 
 ## 版の記録
+- 2026-12-31 (部品データは 1.18.1 のまま): AIから部品を調べるための `mcp/`・`ai/`・`llms.txt` を足した。カタログの検索で「スピーカー」や「マイク」にマイクロサーボなどが出ていたのを直した
 - 1.18.1 (2026-12-30): 単4×3本の電池ボックス (103196) を、実物の測定と写真で作り直した。底から縁までを推定の 12.5 から 11.3 に直し、リード線と反対の端の板 (厚さ 2、上端 15.35)、縁の段、ふたの爪とねじ穴の位置を実物に合わせた。ほかの部品の形は変えていない
 - 1.18.0 (2026-12-30): 人気のシリーズで抜けていた物など12点を、公式の寸法図などから作成: Raspberry Pi 4B・3B+・3A+・Zero W・Pico W・Pico 2・カメラモジュール3、Arduino Mega 2560 (この1点だけ CC BY-SA 4.0)、NodeMCU DevKit v1.0、STM32 Nucleo-64、シリアルサーボ SCS0009・HL-3930。KiCad 公式ライブラリの丸ピンICソケット 20ピン・40ピンも追加。**SG92R は実物を測り、取付穴の間隔を 28 から 27.5 に、底からフランジまでを 16.2 から 15.95 に直した** (穴の径 2.0 は合っていた)。ほかの前からある部品の形は変えていない
 - 1.17.0 (2026-12-30): サーボ9種 (FS90、FS90R、SG90、SG92R、MG90S、SG90-HV、MG996R、FM90、STS3032)、28BYJ-48、TTモーター、ソレノイドに、出る向きと色が分かるケーブル (根元の約20mm) を足した。**SG90・SG92R・MG90S・SG90-HV は、ケーブルの色の並びが逆だったので直した。** STS3032 はケーブルの出口の高さも直した。取付穴と本体の寸法は変えていない。Raspberry Pi 5 を公式の寸法図から作成。KiCad 公式ライブラリの定番部品31種 (CC BY-SA 4.0 と KiCad の例外) を `KiCad/` に、STS3215 (Apache-2.0) を `SO-ARM100/` に、LILYGO の T-Display 2種 (MIT) を `LILYGO/` に追加し、合計500種
@@ -424,6 +432,8 @@ Corrections are welcome. Please open an issue or a pull request.
 Provided "as is", without warranty of any kind. Use at your own risk.
 
 ## ライセンス
+`mcp/` フォルダのプログラムは [MIT ライセンス](mcp/LICENSE) です。`ai/` は部品データをAI向けに小さく分けたもので、ライセンスは元の部品と同じです (各ファイルの `license` に書いてあります)。
+
 `M5Stack/` フォルダは [MIT ライセンス](M5Stack/LICENSE) (Copyright (c) 2021 M5Stack) です。カタログ用に作った表示データと縮小画像 (`catalog/mesh/m5_*`、`catalog/thumb/m5_*`) も同じです。
 
 `Adafruit/` フォルダは [MIT ライセンス](Adafruit/LICENSE) (Copyright (c) 2016 Adafruit Industries)、`Waveshare/` フォルダは [Apache License 2.0](Waveshare/LICENSE) (Copyright 2026 Waveshare) です。`catalog/` の中の `ada_*` と `ws_*` も、それぞれ同じです。変えた所は各フォルダの README に書いています。

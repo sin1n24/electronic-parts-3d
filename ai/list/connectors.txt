@@ -1,0 +1,40 @@
+# Connectors: 38 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+b2b_ph | PH connector, 2.0 mm, top entry | B(n)B-PH-K-S | 17.9 x 4.5 x 9.4 | A | CC BY 4.0
+s2b_ph | PH connector, 2.0 mm, side entry | S(n)B-PH-K-S | 17.9 x 7.6 x 8.2 | A | CC BY 4.0
+b2b_xh | XH connector, 2.5 mm, top entry | B(n)B-XH-A | 22.4 x 5.75 x 10.4 | B | CC BY 4.0
+s2b_xh | XH connector, 2.5 mm, side entry | S(n)B-XH-A | 22.4 x 11.5 x 9.5 | B | CC BY 4.0
+st005g | 3.5 mm stereo jack, PCB mount | ST-005-G | 6.9 x 14.0 x 7.94 | A | CC BY 4.0
+mpj8004_3p | XLR connector, 3-pin female, panel / PCB mount | MPJ-8004-3P | 25.1 x 26.1 x 32.9 | B | CC BY 4.0
+dcjack18742 | DC jack, 2.1 mm, PCB mount | 18742 | 9.5 x 14.5 x 14.4 | A | CC BY 4.0
+usbc5077 | USB Type-C receptacle, 16-pin | 5077CR-16-SMC2-BK-TR | 8.94 x 7.6 x 4.16 | A | CC BY 4.0
+ph1x40 | Pin header, 1×40, straight | PH-1x40SG | 101.6 x 2.5 x 11.6 | A | CC BY 4.0
+ph1x40_low95 | Pin header, 1×40, low profile (9.54 mm total) | 2211S-40G-954 / PH-1x40SG/9.54 | 101.6 x 2.54 x 9.54 | B | CC BY 4.0
+ph1x40_low77 | Pin header, 1×40, low profile (7.7 mm total) | 2211S-40G-774 | 101.6 x 2.54 x 7.74 | B | CC BY 4.0
+ph1x40l | Pin header, 1×40, right angle | PH-1x40RG(2) | 101.6 x 10.36 x 5.5 | A | CC BY 4.0
+ph2x40l | Pin header, 2×40, right angle | PH-2x40RG | 101.6 x 12.76 x 8.0 | A | CC BY 4.0
+fh2x7 | Pin socket, 2×7 | FH-2X7SG | 18.28 x 5.0 x 11.5 | A | CC BY 4.0
+fhu1x42 | Pin socket, 1×42, breakable | FHU-1x42SG | 107.18 x 2.5 x 11.5 | A | CC BY 4.0
+fh2mm1x10 | Pin socket, 1×10, 2.0 mm pitch | 2209S-10G | 20.5 x 2.4 x 6.7 | A | CC BY 4.0
+rs1x40 | Round pin socket, 1×40 | 6604S-40 | 101.6 x 2.54 x 7.43 | A | CC BY 4.0
+qi_2p | Cable housing, 2-pin | 2226A-02 | 5.28 x 2.54 x 14.0 | B | CC BY 4.0
+qi_3p | Cable housing, 3-pin | 2226A-03 | 7.82 x 2.54 x 14.0 | B | CC BY 4.0
+qi_contact | Crimp contact for cable housing | 2226TG | 2.3 x 2.62 x 11.6 | B | CC BY 4.0
+mj14 | DC jack, 2.1 mm, panel mount | MJ-14 | 11.55 x 10.0 x 18.0 | A | CC BY 4.0
+mj073h | 3.5 mm stereo jack, panel mount | MJ-073H | 11.55 x 10.0 x 22.5 | A | CC BY 4.0
+grove_l | Right-angle connector, 4-pin, 2.0 mm (for Grove) | 110990037 | 10.0 x 9.5 x 8.1 | B | CC BY 4.0
+xt30f | XT30 connector, female | XT30U-F | 10.2 x 5.6 x 12.4 | B | CC BY 4.0
+xt30m | XT30 connector, male | XT30U-M | 10.2 x 5.6 x 13.7 | B | CC BY 4.0
+mj179ph | DC jack, 2.1 mm, PCB mount | MJ-179PH | 9.2 x 14.5 x 14.5 | A | CC BY 4.0
+dcdip | DC jack breakout kit | AE-DC-POWER-JACK-DIP | 15.24 x 15.24 x 19.34 | A | CC BY 4.0
+usba5075 | USB Type-A receptacle, PCB mount | 5075AR-04-WH | 15.77 x 14.15 x 11.27 | A | CC BY 4.0
+usbb5075 | USB Type-B receptacle, PCB mount | 5075BR-04-WH | 14.67 x 16.5 x 14.32 | A | CC BY 4.0
+usbminib | USB Mini-B receptacle, PCB mount | MUSB-5BF01AS | 7.7 x 9.85 x 5.7 | A | CC BY 4.0
+usbzx62 | USB Micro-B receptacle, SMD | ZX62-B-5PA(33) | 8.0 x 5.6 x 3.0 | A | CC BY 4.0
+usbmrusb | USB Micro-B receptacle, power only | MRUSB-2B-D14NI-S306 | 8.0 x 11.5 x 4.9 | B | CC BY 4.0
+usbcujc | USB Type-C receptacle, power only | UJC-HP-3-SMT-TR | 8.94 x 6.9 x 4.26 | A | CC BY 4.0
+usbadip | USB Type-A breakout kit | AE-USB-A-DIP | 23.0 x 17.8 x 16.0 | A | CC BY 4.0
+mrusbdip | USB Micro-B power breakout kit | AE-MRUSB-DIP | 11.0 x 13.5 x 11.34 | B | CC BY 4.0
+cdip5077 | USB Type-C breakout kit | AE-USB2.0-TYPE-C-5077CR | 20.0 x 15.0 x 11.8 | B | CC BY 4.0
+mbpnl | USB Micro-B panel mount kit | AE-USBmB-PNL | 32.0 x 16.25 x 11.19 | A | CC BY 4.0
+cpnl | USB Type-C panel mount kit | AE-USB2.0-TYPE-C-PNL | 32.0 x 16.0 x 16.34 | B | CC BY 4.0

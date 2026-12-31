@@ -1,0 +1,72 @@
+# Battery holders: 70 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+ch224 | CR2032 coin cell holder, PCB mount | CH224-2032LF | 22.1 x 24.29 x 12.8 | B | CC BY 4.0
+cr2032 | Lithium coin cell | CR2032 | 20.0 x 20.0 x 3.2 | A | CC BY 4.0
+bat3aaa | Battery holder, 3 × AAA, with cover and switch | 単4×3本 リード線・フタ・スイッチ付 | 73.5 x 37.0 x 16.0 | C | CC BY 4.0
+bh311 | Battery holder, 1 × AA | BH-311-1A | 83.0 x 16.9 x 15.6 | A | CC BY 4.0
+bhc18650 | Battery holder, 1 × 18650 | BHC-18650-1A | 101.0 x 21.0 x 22.5 | A | CC BY 4.0
+sbh321 | Battery holder, 2 × AA, with cover and switch | SBH-321-3AS150 | 80.25 x 33.3 x 20.5 | B | CC BY 4.0
+bh321 | Battery holder, 2 × AA, lead wires | BH-321-1A150 / BH-321-1ATH | 70.2 x 32.0 x 15.8 | A | CC BY 4.0
+bh321s | Battery holder, 2 × AA, lead wires, lever switch | BH-321-1AS / BH-321-1ASTH | 70.2 x 32.0 x 40.2 | A | CC BY 4.0
+bh321b | Battery holder, 2 × AA, snap terminals | BH-321-1B | 60.1 x 32.0 x 15.8 | C | CC BY 4.0
+bh321p | Battery holder, 2 × AA, PCB pins | BH-321-1P24 | 57.0 x 32.0 x 28.5 | A | CC BY 4.0
+bh321d | Battery holder, 2 × AA, solder lugs | BH-321-1Ds | 58.45 x 32.0 x 15.7 | A | CC BY 4.0
+bh321e | Battery holder, 2 × AA, lead wires, mounting tabs | BH-321-4A | 77.1 x 32.0 x 16.0 | B | CC BY 4.0
+bh321eb | Battery holder, 2 × AA, snap terminals, mounting tabs | BH-321-4B | 71.0 x 32.0 x 16.0 | B | CC BY 4.0
+bh3212 | Battery holder, 2 × AA, lead wires, divider | BH-321-2A | 72.2 x 33.0 x 16.25 | C | CC BY 4.0
+bh3212p | Battery holder, 2 × AA, PCB pins, divider | BH-321-2P24 | 58.8 x 32.8 x 29.65 | A | CC BY 4.0
+bh322 | Battery holder, 2 × AA, back to back, lead wires | BH-322-1A | 71.2 x 16.5 x 30.5 | A | CC BY 4.0
+bh322b | Battery holder, 2 × AA, back to back, snap terminals | BH-322-1B6 | 61.0 x 16.5 x 30.5 | A | CC BY 4.0
+bh331 | Battery holder, 3 × AA, lead wires | BH-331-3A | 71.2 x 48.3 x 17.0 | A | CC BY 4.0
+bh331s | Battery holder, 3 × AA, lead wires, lever switch | BH-331-3AS / BH-331-3ASTH | 71.2 x 48.3 x 41.25 | A | CC BY 4.0
+bh331b | Battery holder, 3 × AA, snap terminals | BH-331-3B | 61.0 x 48.3 x 17.0 | B | CC BY 4.0
+bh331d | Battery holder, 3 × AA, solder lugs | BH-331-3Ds | 59.35 x 48.3 x 17.0 | A | CC BY 4.0
+bh331p | Battery holder, 3 × AA, PCB pins | BH-331-3P24 | 58.0 x 48.3 x 30.0 | B | CC BY 4.0
+bh341s | Battery holder, 4 × AA, lead wires, lever switch | BH-341-1AS / BH-341-1ASTH | 71.0 x 63.0 x 40.85 | A | CC BY 4.0
+bh341b | Battery holder, 4 × AA, snap terminals | BH-341-1B | 61.0 x 64.0 x 16.25 | B | CC BY 4.0
+bh3412 | Battery holder, 4 × AA, lead wires | BH-341-2A | 70.1 x 62.0 x 15.6 | B | CC BY 4.0
+bh3412b | Battery holder, 4 × AA, snap terminals | BH-341-2B | 60.0 x 62.0 x 15.6 | B | CC BY 4.0
+bh343 | Battery holder, 4 × AA, back to back, lead wires | BH-343-3A | 71.2 x 32.0 x 30.5 | A | CC BY 4.0
+bh343b | Battery holder, 4 × AA, back to back, snap terminals | BH-343-3B6 | 60.7 x 32.0 x 30.5 | A | CC BY 4.0
+bh344 | Battery holder, 4 × AA, 2 rows, lead wires | BH-344A | 122.0 x 32.0 x 16.0 | A | CC BY 4.0
+bh344b | Battery holder, 4 × AA, 2 rows, snap terminals | BH-344B6 | 112.0 x 32.0 x 16.2 | A | CC BY 4.0
+bh344d | Battery holder, 4 × AA, 2 rows, solder lugs | BH-344Ds | 110.36 x 32.0 x 16.2 | A | CC BY 4.0
+bh342 | Battery holder, 4 × AA, 2 in line, back to back, lead wires | BH-342-1A | 122.0 x 16.8 x 30.5 | C | CC BY 4.0
+bh325s | Battery holder, 2 × AA, in line, lead wires, switch | BH-325AS | 122.0 x 25.65 x 16.02 | A | CC BY 4.0
+bh333 | Battery holder, 3 × AA, in line, lead wires at both ends | BH-333A | 184.0 x 17.0 x 15.6 | A | CC BY 4.0
+bh361b | Battery holder, 6 × AA, 2×3 layout, snap terminals | BH-361B | 114.0 x 48.0 x 17.0 | C | CC BY 4.0
+bh363b | Battery holder, 6 × AA, back to back, snap terminals | BH-363-1B | 60.4 x 45.0 x 30.5 | A | CC BY 4.0
+bh383b | Battery holder, 8 × AA, back to back, snap terminals | BH-383B6 | 61.0 x 63.0 x 30.5 | A | CC BY 4.0
+bh381 | Battery holder, 8 × AA, side by side, lead wires | BH-381-A | 71.7 x 121.0 x 16.5 | C | CC BY 4.0
+bh311d | Battery holder, 1 × AA, solder lugs | BH-311-1D | 59.7 x 17.0 x 15.6 | B | CC BY 4.0
+bh311p | Battery holder, 1 × AA, PCB pins | BH-311-1P24 | 57.0 x 17.0 x 28.4 | B | CC BY 4.0
+bh411p | Battery holder, 1 × AAA, PCB pins | BH-411-4P24 | 50.0 x 13.0 x 26.9 | A | CC BY 4.0
+bh411 | Battery holder, 1 × AAA, lead wires at both ends | BH-411-4A | 77.0 x 13.0 x 12.0 | A | CC BY 4.0
+bh4113 | Battery holder, 1 × AAA, lead wires at both ends, low walls | BH-411-3A | 77.0 x 13.0 x 12.0 | A | CC BY 4.0
+bh421 | Battery holder, 2 × AAA, lead wires | BH-421-1A | 65.0 x 25.0 x 13.0 | B | CC BY 4.0
+bh431 | Battery holder, 3 × AAA, lead wires | BH-431-1A | 65.5 x 37.5 x 13.1 | A | CC BY 4.0
+bh441 | Battery holder, 4 × AAA, lead wires | BH-441A | 67.0 x 50.0 x 13.0 | B | CC BY 4.0
+bh441s | Battery holder, 4 × AAA, lead wires, lever switch | BH-441AS | 67.0 x 50.0 x 38.2 | B | CC BY 4.0
+bh511 | Battery holder, 1 × N, lead wires at both ends | BH-511-2A | 61.3 x 14.5 x 13.1 | A | CC BY 4.0
+bh511d | Battery holder, 1 × N, solder lugs | BH-511-2Ds | 37.2 x 14.5 x 13.1 | A | CC BY 4.0
+bh521 | Battery holder, 2 × N, lead wires | BH-521A | 51.0 x 27.6 x 14.0 | A | CC BY 4.0
+bh521d | Battery holder, 2 × N, solder lugs | BH-521Ds | 39.35 x 27.6 x 14.0 | A | CC BY 4.0
+bh521p | Battery holder, 2 × N, PCB pins | BH-521P24 | 38.2 x 27.5 x 27.1 | A | CC BY 4.0
+bh121 | Battery holder, 2 × D, lead wires | BH-121-1A | 84.0 x 73.0 x 35.3 | B | CC BY 4.0
+sbh331 | Battery holder, 3 × AA, with cover and switch | SBH-331AS | 81.7 x 48.0 x 20.6 | B | CC BY 4.0
+sbh341 | Battery holder, 4 × AA, with cover and switch | SBH-341-1AS | 81.2 x 65.0 x 20.9 | C | CC BY 4.0
+sbh381 | Battery holder, 8 × AA, with cover and switch | SBH-381AS | 83.2 x 127.0 x 19.0 | B | CC BY 4.0
+sbh321n | Battery holder, 2 × AA, with cover | SBH-321-1A | 81.2 x 33.0 x 19.0 | B | CC BY 4.0
+sbh421n | Battery holder, 2 × AAA, with cover | SBH-421-1A | 76.2 x 26.0 x 16.0 | B | CC BY 4.0
+sbh421 | Battery holder, 2 × AAA, with cover and switch | SBH-421-1AS | 76.2 x 26.0 x 17.9 | B | CC BY 4.0
+sbh441 | Battery holder, 4 × AAA, with cover and switch | SBH-441AS | 76.2 x 49.0 x 16.9 | C | CC BY 4.0
+bh9v | Battery holder, 9 V (6LR61), lead wires | BH-9V-1A | 69.0 x 29.6 x 20.6 | A | CC BY 4.0
+bh9vd | Battery holder, 9 V (6LR61), screw mount, solder lugs | BH-9V-1D | 55.35 x 29.6 x 20.6 | A | CC BY 4.0
+bh9v3p | Battery holder, 9 V (6LR61), PCB pins | BH-9V-3P24 | 54.0 x 30.0 x 29.7 | A | CC BY 4.0
+sbh9v | Battery holder, 9 V (6LR61), with cover and switch | SBH-9VAS150 | 82.2 x 33.0 x 21.3 | B | CC BY 4.0
+bhc18650x2 | Battery holder, 2 × 18650, lead wires | BHC-18650-2A | 87.0 x 38.9 x 20.0 | B | CC BY 4.0
+bhc18650smt | Battery holder, 1 × 18650, SMD | BHC-18650-3-SMT | 84.0 x 21.0 x 20.3 | C | CC BY 4.0
+bhccr123a | Battery holder, CR123A, PCB pins | BHC-CR123A | 43.0 x 18.0 x 21.6 | C | CC BY 4.0
+bh36v | Battery holder, HHR-P104 cordless phone battery | BH-3.6V-A | 75.0 x 36.0 x 15.0 | B | CC BY 4.0
+bhhalf | Battery holder, 1/2AA, with push switch | BH-1/2AA-3S | 36.0 x 18.99 x 19.0 | C | CC BY 4.0
+ch01 | Battery holder, 2 × CR2032, with cover and switch | CH01-2032-ASTH | 65.49 x 23.5 x 6.2 | B | CC BY 4.0

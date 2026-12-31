@@ -1,0 +1,9 @@
+# sin1's studio boards: 7 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+sin1_servo3 | 3-servo board for M5Stick | 9473 | 22.4 x 11.9 x 1.68 | OWN | CC BY 4.0
+sin1_servo4 | 4-servo board for M5ATOM | 9474 | 21.08 x 22.86 x 1.68 | OWN | CC BY 4.0
+sin1_servo5 | 5-servo board for M5Capsule | 9475 | 22.2 x 22.9 x 1.68 | OWN | CC BY 4.0
+sin1_servo4_kit | 4-servo kit for M5ATOM | 11122 | 23.18 x 24.96 x 22.0 | OWN | CC BY 4.0
+sin1_servo5_kit | 5-servo kit for M5Capsule | 11121 | 22.6 x 22.9 x 21.8 | OWN | CC BY 4.0
+sin1_joystick | Joystick controller | 9520 | 58.56 x 44.36 x 71.42 | OWN | CC BY 4.0
+sin1_joystick_pcb | Joystick board | 9522 | 55.56 x 32.38 x 1.66 | OWN | CC BY 4.0

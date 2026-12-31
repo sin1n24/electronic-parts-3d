@@ -1,0 +1,22 @@
+# Waveshare (official data): 20 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+ws_esp32_c3_lcd_1_47 | ESP32-C3-LCD-1.47 | ESP32-C3-LCD-1.47 | 22.72 x 37.59 x 8.35 | OFFICIAL | Apache-2.0
+ws_esp32_c5_lcd_1_47 | ESP32-C5-LCD-1.47 | ESP32-C5-LCD-1.47 | 22.61 x 37.7 x 8.65 | OFFICIAL | Apache-2.0
+ws_esp32_c5_touch_lcd_2_73 | ESP32-C5-Touch-LCD-2.73 | ESP32-C5-Touch-LCD-2.73 | 68.0 x 69.15 x 14.3 | OFFICIAL | Apache-2.0
+ws_esp32_c5_touch_lcd_2_8 | ESP32-C5-Touch-LCD-2.8 | ESP32-C5-Touch-LCD-2.8 | 50.54 x 73.06 x 10.2 | OFFICIAL | Apache-2.0
+ws_esp32_c5_touch_lcd_3_5 | ESP32-C5-Touch-LCD-3.5 | ESP32-C5-Touch-LCD-3.5 | 61.0 x 92.44 x 13.4 | OFFICIAL | Apache-2.0
+ws_esp32_c5_zero | ESP32-C5-Zero | ESP32-C5-Zero | 18.02 x 29.26 x 4.85 | OFFICIAL | Apache-2.0
+ws_esp32_c6_touch_amoled_1_64 | ESP32-C6-Touch-AMOLED-1.64 | ESP32-C6-Touch-AMOLED-1.64 | 29.12 x 44.25 x 9.6 | OFFICIAL | Apache-2.0
+ws_esp32_p4_wifi6_touch_lcd_5 | ESP32-P4-WIFI6-Touch-LCD-5 | ESP32-P4-WIFI6-Touch-LCD-5 | 70.7 x 126.9 x 12.8 | OFFICIAL | Apache-2.0
+ws_esp32_s3_lr1121_xf | ESP32-S3-LR1121-XF | ESP32-S3-LR1121-XF | 21.02 x 41.02 x 2.37 | OFFICIAL | Apache-2.0
+ws_esp32_s3_lr1121_epaper_2_13 | ESP32-S3-LR1121-ePaper-2.13 | ESP32-S3-LR1121-ePaper-2.13 | 32.4 x 63.94 x 15.9 | OFFICIAL | Apache-2.0
+ws_esp32_s3_rlcd_4_2 | ESP32-S3-RLCD-4.2 | ESP32-S3-RLCD-4.2 | 78.8 x 100.0 x 66.98 | OFFICIAL | Apache-2.0
+ws_esp32_s3_touch_amoled_1_43 | ESP32-S3-Touch-AMOLED-1.43 | ESP32-S3-Touch-AMOLED-1.43 | 46.0 x 46.0 x 10.7 | OFFICIAL | Apache-2.0
+ws_esp32_s3_touch_lcd_3_5 | ESP32-S3-Touch-LCD-3.5 | ESP32-S3-Touch-LCD-3.5 | 61.0 x 92.44 x 13.4 | OFFICIAL | Apache-2.0
+ws_esp32_s3_touch_lcd_3_5b | ESP32-S3-Touch-LCD-3.5B | ESP32-S3-Touch-LCD-3.5B | 61.0 x 92.44 x 13.4 | OFFICIAL | Apache-2.0
+ws_esp32_s3_touch_lcd_4_3 | ESP32-S3-Touch-LCD-4.3 | ESP32-S3-Touch-LCD-4.3 | 106.1 x 68.26 x 16.9 | OFFICIAL | Apache-2.0
+ws_esp32_s3_touch_lcd_4_3b | ESP32-S3-Touch-LCD-4.3B | ESP32-S3-Touch-LCD-4.3B | 112.4 x 75.1 x 17.37 | OFFICIAL | Apache-2.0
+ws_esp32_s3_touch_lcd_4_3c | ESP32-S3-Touch-LCD-4.3C | ESP32-S3-Touch-LCD-4.3C | 112.4 x 75.1 x 17.2 | OFFICIAL | Apache-2.0
+ws_esp32_s3_touch_lcd_5 | ESP32-S3-Touch-LCD-5 | ESP32-S3-Touch-LCD-5 | 127.7 x 87.45 x 17.0 | OFFICIAL | Apache-2.0
+ws_esp32_s3_touch_lcd_7 | ESP32-S3-Touch-LCD-7 | ESP32-S3-Touch-LCD-7 | 165.4 x 98.71 x 16.2 | OFFICIAL | Apache-2.0
+ws_esp32_s3_touch_lcd_7b | ESP32-S3-Touch-LCD-7B | ESP32-S3-Touch-LCD-7B | 192.96 x 110.76 x 18.4 | OFFICIAL | Apache-2.0

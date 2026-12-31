@@ -1,0 +1,20 @@
+# Knobs and controls: 18 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+rkjxv122400r | 2-axis joystick with push switch | RKJXV122400R | 18.23 x 21.73 x 21.85 | B | CC BY 4.0
+re111f | Rotary encoder with push switch, SMD | RE111F-4S1-152S4-15P-A | 17.6 x 15.0 x 16.85 | A | CC BY 4.0
+ec12led | Rotary encoder with LED (no knob) | EC12PLBRSDVF-D-25K-24-24C-31/07-6H | 14.0 x 14.8 x 28.3 | B | CC BY 4.0
+jt8p | Small analog joystick | JT8P-3.2T-B10K-1-16Y | 17.5 x 17.5 x 11.6 | A | CC BY 4.0
+abs28 | Knob, 15 mm, φ6 mm, 18-tooth shaft | ABS-28 | 15.0 x 14.99 x 15.7 | B | CC BY 4.0
+s42 | Knob, 16 mm, D shaft, with pointer | S-42 | 16.0 x 16.0 x 18.6 | B | CC BY 4.0
+cs54 | Knob for slide potentiometer | CS-54 | 11.55 x 26.0 x 10.0 | B | CC BY 4.0
+sh16k4 | Small potentiometer, 10 kΩ, B taper | SH16K4B103L20KCCI | 17.0 x 21.9 x 29.3 | A | CC BY 4.0
+re160f | Rotary encoder, 24 pulses | RE160F-40E3-20A-24P | 17.8 x 20.8 x 30.05 | A | CC BY 4.0
+sl4515n | Slide potentiometer, 10 kΩ, B taper, 45 mm | SL4515N-B103L15CM | 60.0 x 9.0 x 25.0 | A | CC BY 4.0
+rv100f | Thumbwheel potentiometer, 10 kΩ, B taper, thin | RV100F-30-6K3B-B10K-B301 | 16.0 x 15.99 x 6.9 | A | CC BY 4.0
+jh16k6 | Small potentiometer, 10 kΩ, B taper, PCB mount | JH16K6B103L20KC-H13 | 17.0 x 21.7 x 33.3 | A | CC BY 4.0
+ptl60 | Slide potentiometer with red LED, 10 kΩ, B taper, 60 mm | PTL60-15R0-103B2 | 75.0 x 9.0 x 25.5 | A | CC BY 4.0
+ec10e | Rotary encoder, hollow shaft, 12 pulses, 9 mm mounting height | EC10E1220501 | 11.02 x 6.1 x 16.1 | B | CC BY 4.0
+abs648 | Large knob, 33 mm, set screw | ABS-648-33 | 32.99 x 33.0 x 17.0 | C | CC BY 4.0
+k29 | Aluminum knob, 13.7 mm, set screw | K-29-6.1 | 13.7 x 13.69 x 13.5 | C | CC BY 4.0
+k90s | Knob, 22 mm, set screw | K-90-S | 22.0 x 21.98 x 15.0 | C | CC BY 4.0
+k66 | Chicken head knob, 32 mm, set screw | K-66 | 32.0 x 17.58 x 15.0 | C | CC BY 4.0

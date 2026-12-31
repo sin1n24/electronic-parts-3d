@@ -1,0 +1,11 @@
+# Boards and modules: 9 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+pam8012 | Class-D amplifier module | AE-PAM8012 | 10.5 x 11.0 x 1.8 | B | CC BY 4.0
+univ_c | Perfboard, single-sided, type C, 72×47 mm | ユニバーサル基板 Cタイプ | 72.0 x 47.0 x 1.65 | A | CC BY 4.0
+ft234x | USB serial adapter module FT234X, micro-B | AE-FT234X | 11.0 x 16.2 x 3.5 | B | CC BY 4.0
+pca9306 | Bidirectional I2C level shifter module PCA9306 | AE-PCA9306 | 11.0 x 10.5 x 9.1 | A | CC BY 4.0
+drv8835 | Motor driver module DRV8835 | AE-DRV8835-S | 10.0 x 15.24 x 9.55 | A | CC BY 4.0
+tb6612 | Motor driver kit TB6612 with terminal blocks | AE-TB6612 | 33.0 x 23.5 x 18.9 | A | CC BY 4.0
+hx711 | Load cell ADC module HX711 | AE-HX711-SIP | 35.6 x 22.0 x 13.8 | A | CC BY 4.0
+bb102 | Breadboard with base plate | EIC-102BJ | 183.0 x 95.0 x 9.72 | A | CC BY 4.0
+ae_pca9685 | 16-channel servo / PWM driver kit | AE-PCA9685 | 72.0 x 33.0 x 13.8 | B | CC BY 4.0

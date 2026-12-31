@@ -1,0 +1,10 @@
+# Audio, cooling, other: 8 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+hs30pc030 | Heatsink, 30×30×30 mm, with PCB pins | 30PC030-01030 | 30.0 x 30.0 x 34.5 | A | CC BY 4.0
+t318c2 | Thin blower fan, 50×55×5 mm | T-318C-2 | 52.36 x 57.66 x 5.54 | B | CC BY 4.0
+ecap | Electrolytic capacitors, radial, 4 sizes | PX / WXA / ZLH シリーズ | 16.0 x 16.0 x 44.0 | A | CC BY 4.0
+edlc1f | Supercapacitor, 1 F 5.5 V, vertical | SE-5R5-D105VYV | 18.7 x 5.1 x 25.4 | B | CC BY 4.0
+way50 | Speaker, 50 mm, 8 Ω | WAY50-1-8F32P-01 | 50.0 x 50.0 x 17.0 | B | CC BY 4.0
+udb05 | Electronic buzzer, 5 V | UDB-05LFPN | 12.0 x 11.99 x 13.5 | A | CC BY 4.0
+pkm13 | Piezo speaker, 13 mm | PKM13EPYH4000-A0 | 12.6 x 12.6 x 28.9 | A | CC BY 4.0
+fan3010 | DC fan, 5 V, 30×30×10 mm | YDH3010C05 | 30.0 x 36.0 x 10.55 | A | CC BY 4.0

@@ -1,0 +1,23 @@
+# Sensors: 21 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+gp2y0a21yk | Infrared distance sensor, 10–80 cm | GP2Y0A21YK (0F) | 44.5 x 18.9 x 13.5 | A | CC BY 4.0
+mka10110 | Reed switch | MKA-10110 | 41.8 x 1.8 x 1.8 | B | CC BY 4.0
+sps320 | Door sensor (reed switch and magnet) | SPS-320 | 64.0 x 36.8 x 12.8 | B | CC BY 4.0
+c9767 | Electret condenser microphone, φ9.7 mm | C9767BB422LFP | 9.7 x 9.7 x 11.7 | A | CC BY 4.0
+rdc501 | Rotary position sensor, horizontal, through-hole | RDC501051A | 11.0 x 13.61 x 6.6 | A | CC BY 4.0
+rdc502 | Rotary position sensor, vertical, through-hole | RDC502012A | 11.0 x 3.9 x 17.5 | A | CC BY 4.0
+rdc503 | Rotary position sensor, SMD | RDC503051A | 11.0 x 14.9 x 3.65 | A | CC BY 4.0
+rdc506 | Rotary position sensor, SMD, low profile | RDC506018A | 11.0 x 14.9 x 3.4 | A | CC BY 4.0
+bme280 | Temperature, humidity and pressure sensor module BME280 | AE-BME280 | 16.0 x 10.0 x 9.23 | A | CC BY 4.0
+adt7410 | Temperature sensor module ADT7410 | AE-ADT7410 | 15.0 x 11.0 x 9.85 | B | CC BY 4.0
+mhz19c | CO2 sensor module MH-Z19C with pins | MH-Z19C | 32.9 x 19.7 x 17.15 | A | CC BY 4.0
+sb412a | PIR motion sensor module | SB412A | 13.49 x 13.5 x 36.9 | B | CC BY 4.0
+dht11 | Temperature and humidity sensor | DHT11 | 12.5 x 6.0 x 23.2 | A | CC BY 4.0
+lsm6dsv16x | 6-axis IMU module LSM6DSV16X | AE-LSM6DSV16X | 17.0 x 24.5 x 11.85 | B | CC BY 4.0
+bno055 | 9-axis sensor fusion module BNO055 | AE-BNO055-BO | 18.0 x 11.0 x 9.45 | B | CC BY 4.0
+bmx055 | 9-axis sensor module BMX055 (discontinued) | AE-BMX055 | 10.0 x 14.0 x 9.4 | B | CC BY 4.0
+modulino_mv | 6-axis IMU module (Arduino Modulino Movement) | ABX00101 | 41.0 x 25.36 x 4.55 | A | CC BY 4.0
+picam3 | Raspberry Pi Camera Module 3 (standard) | Raspberry Pi Camera Module 3 | 25.0 x 23.86 x 11.3 | B | CC BY 4.0
+hcsr04 | Ultrasonic distance sensor | HC-SR04 | 45.2 x 28.85 x 16.14 | B | CC BY 4.0
+ae_vl53l0x | Laser distance (ToF) sensor module | AE-VL53L0X | 20.5 x 30.0 x 5.9 | B | CC BY 4.0
+loadcell_sc616c | Load cell, 500 g (beam type) | SC616C-500g | 53.0 x 10.0 x 8.0 | A | CC BY 4.0

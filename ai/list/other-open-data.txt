@@ -1,0 +1,5 @@
+# Other (open data): 3 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+sts3215 | Serial bus servo STS3215 | STS3215 | 45.4 x 24.8 x 39.6 | OFFICIAL | Apache-2.0
+lg_t_display_s3 | T-Display-S3 | T-Display-S3 | 26.31 x 61.98 x 9.88 | OFFICIAL | MIT
+lg_t_display | T-Display (ESP32) | T-Display | 25.45 x 52.84 x 11.9 | OFFICIAL | MIT

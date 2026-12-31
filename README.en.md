@@ -37,11 +37,21 @@ The full list with part numbers is in [README.md](README.md). Machine-readable d
 - The models are the size of the part itself. Add your own clearance when you design a case.
 - Each datasheet part has a grade. **A**: the main dimensions come from drawings. **B**: some dimensions were read off a drawing or estimated. **C**: important dimensions are estimated, so measure the part first.
 
+## Use it from an AI assistant
+Claude and other AI assistants can look up dimensions, hole positions, files and licenses. In Claude Code, one command installs it (Node.js required):
+
+```
+claude mcp add electronic-parts-3d -- npx -y https://sin1.studio/electronic-parts-3d/mcp/electronic-parts-3d-mcp-0.1.0.tgz
+```
+
+For other apps, see [`mcp/`](mcp/README.md). If your assistant can read URLs, giving it [llms.txt](https://sin1.studio/electronic-parts-3d/llms.txt) also works.
+
 ## Used by
 
 - [Solidra](https://solidra.duckdns.org/), a 3D CAD app: a feature for picking electronic parts and placing them in an assembly (in development). [Example on a breadboard](https://x.com/Solidra3D/status/2137749996422545720) (in Japanese)
 
 ## License
+The program in `mcp/` is [MIT](mcp/LICENSE). Files in `ai/` are the part data in small pieces and keep the license of each part.
 
 Files outside the folders below are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Commercial use and changes are allowed with credit. If you change a shape, please say so. Example credit:
 

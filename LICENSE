@@ -4,6 +4,11 @@ Copyright (c) 2026 sin1's studio
 This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 https://creativecommons.org/licenses/by/4.0/legalcode
 
+Exception: the program in the mcp/ folder is licensed under the MIT License, Copyright (c) 2026 sin1's studio.
+See mcp/LICENSE.
+
+The files in ai/ describe the parts in small pieces. Each keeps the license of its part, stated in its "license" field.
+
 Exception: the M5Stack/ folder is taken from https://github.com/m5stack/M5_Hardware and is licensed under
 the MIT License, Copyright (c) 2021 M5Stack. See M5Stack/LICENSE.
 The same applies to the files made from it for the catalog: catalog/mesh/m5_* and catalog/thumb/m5_*.

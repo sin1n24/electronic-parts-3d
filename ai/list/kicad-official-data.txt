@@ -1,0 +1,35 @@
+# KiCad (official data): 33 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+kc_to220 | TO-220 package, 3-pin, vertical | TO-220-3_Vertical | 10.25 x 4.45 x 28.52 | OFFICIAL | CC BY-SA 4.0
+kc_to92 | TO-92 package, 3-pin | TO-92_Inline | 4.82 x 3.74 x 9.8 | OFFICIAL | CC BY-SA 4.0
+kc_to247 | TO-247 package, 3-pin, vertical | TO-247-3_Vertical | 15.9 x 5.03 x 41.1 | OFFICIAL | CC BY-SA 4.0
+kc_to126 | TO-126 package, 3-pin, vertical | TO-126-3_Vertical | 8.0 x 3.25 x 23.75 | OFFICIAL | CC BY-SA 4.0
+kc_dip8 | DIP IC, 8-pin | DIP-8_W7.62mm | 7.87 x 9.27 x 6.98 | OFFICIAL | CC BY-SA 4.0
+kc_dip14 | DIP IC, 14-pin | DIP-14_W7.62mm | 7.87 x 19.05 x 6.98 | OFFICIAL | CC BY-SA 4.0
+kc_dip16 | DIP IC, 16-pin | DIP-16_W7.62mm | 7.87 x 19.18 x 6.98 | OFFICIAL | CC BY-SA 4.0
+kc_dip20 | DIP IC, 20-pin | DIP-20_W7.62mm | 7.87 x 26.16 x 6.98 | OFFICIAL | CC BY-SA 4.0
+kc_dip28 | DIP IC, 28-pin (7.62 mm wide) | DIP-28_W7.62mm | 7.87 x 35.56 x 6.98 | OFFICIAL | CC BY-SA 4.0
+kc_dip40 | DIP IC, 40-pin (15.24 mm wide) | DIP-40_W15.24mm | 15.49 x 50.8 x 6.98 | OFFICIAL | CC BY-SA 4.0
+kc_dip8s | IC socket, 8-pin, machined pins | DIP-8_W7.62mm_Socket | 10.16 x 10.16 x 7.79 | OFFICIAL | CC BY-SA 4.0
+kc_dip14s | IC socket, 14-pin, machined pins | DIP-14_W7.62mm_Socket | 10.16 x 17.78 x 7.79 | OFFICIAL | CC BY-SA 4.0
+kc_dip16s | IC socket, 16-pin, machined pins | DIP-16_W7.62mm_Socket | 10.16 x 20.32 x 7.79 | OFFICIAL | CC BY-SA 4.0
+kc_dip20s | IC socket, 20-pin, machined pins | DIP-20_W7.62mm_Socket | 10.16 x 25.4 x 7.79 | OFFICIAL | CC BY-SA 4.0
+kc_dip28s | IC socket, 28-pin, machined pins (7.62 mm wide) | DIP-28_W7.62mm_Socket | 10.16 x 35.56 x 7.79 | OFFICIAL | CC BY-SA 4.0
+kc_dip40s | IC socket, 40-pin, machined pins (15.24 mm wide) | DIP-40_W15.24mm_Socket | 17.78 x 50.8 x 7.79 | OFFICIAL | CC BY-SA 4.0
+kc_b3296w | Multi-turn trimmer potentiometer 3296W | Potentiometer_Bourns_3296W_Vertical | 9.53 x 4.83 x 17.07 | OFFICIAL | CC BY-SA 4.0
+kc_b3266w | Small multi-turn trimmer potentiometer 3266W | Potentiometer_Bourns_3266W_Vertical | 6.71 x 4.5 x 13.14 | OFFICIAL | CC BY-SA 4.0
+kc_b3386w | Single-turn trimmer potentiometer 3386W | Potentiometer_Bourns_3386W_Horizontal | 9.53 x 4.83 x 15.5 | OFFICIAL | CC BY-SA 4.0
+kc_mkds2 | Terminal block, 2-position, 5.08 mm, MKDS 1,5 | TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal | 10.9 x 9.8 x 17.3 | OFFICIAL | CC BY-SA 4.0
+kc_mkds3 | Terminal block, 3-position, 5.08 mm, MKDS 1,5 | TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal | 15.98 x 9.8 x 17.3 | OFFICIAL | CC BY-SA 4.0
+kc_xt60f | XT60 female connector, PCB mount, vertical | AMASS_XT60-F_1x02_P7.2mm_Vertical | 15.9 x 8.1 x 21.2 | OFFICIAL | CC BY-SA 4.0
+kc_xt60m | XT60 male connector, PCB mount, vertical | AMASS_XT60-M_1x02_P7.2mm_Vertical | 15.9 x 8.1 x 20.5 | OFFICIAL | CC BY-SA 4.0
+kc_rj45 | RJ45 LAN jack RJHSE538X | RJ45_Amphenol_RJHSE538X | 16.51 x 16.05 x 18.68 | OFFICIAL | CC BY-SA 4.0
+kc_hdmi_a | HDMI Type A connector 208658-1001 | HDMI_A_Molex_208658-1001_Horizontal | 12.15 x 15.0 x 8.39 | OFFICIAL | CC BY-SA 4.0
+kc_hdmi_d | Micro HDMI Type D connector 46765 | HDMI_Micro-D_Molex_46765-0xxx | 6.5 x 7.5 x 2.9 | OFFICIAL | CC BY-SA 4.0
+kc_dm3at | MicroSD card socket DM3AT | microSD_HC_Hirose_DM3AT-SF-PEJM5 | 13.85 x 16.15 x 1.68 | OFFICIAL | CC BY-SA 4.0
+kc_srd | SPDT relay SRD series | Relay_SPDT_SANYOU_SRD_Series_Form_C | 19.6 x 15.4 x 19.0 | OFFICIAL | CC BY-SA 4.0
+kc_g5v1 | Small SPDT relay G5V-1 | Relay_SPDT_Omron_G5V-1 | 7.3 x 12.3 x 13.4 | OFFICIAL | CC BY-SA 4.0
+kc_esp12e | Wi-Fi module ESP-12E (ESP8266) | ESP-12E | 16.0 x 24.0 x 3.2 | OFFICIAL | CC BY-SA 4.0
+kc_hlkpm | AC-DC power module HLK-PM series | Converter_ACDC_Hi-Link_HLK-PMxx | 34.8 x 20.5 x 20.0 | OFFICIAL | CC BY-SA 4.0
+kc_idc10 | Box header, 2×5-pin, 2.54 mm | IDC-Header_2x05_P2.54mm_Vertical | 9.1 x 20.36 x 12.1 | OFFICIAL | CC BY-SA 4.0
+kc_idc40 | Box header, 2×20-pin, 2.54 mm | IDC-Header_2x20_P2.54mm_Vertical | 9.1 x 58.46 x 12.1 | OFFICIAL | CC BY-SA 4.0

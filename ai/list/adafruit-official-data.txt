@@ -1,0 +1,72 @@
+# Adafruit (official data): 70 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+ada_4062 | Feather nRF52840 Express | 4062 | 51.45 x 22.86 x 6.99 | OFFICIAL | MIT
+ada_5323 | Feather ESP32-S3 | 5323 | 52.22 x 22.86 x 6.37 | OFFICIAL | MIT
+ada_3405 | HUZZAH32 ESP32 Feather | 3405 | 51.35 x 22.86 x 6.37 | OFFICIAL | MIT
+ada_5400 | ESP32 Feather V2 | 5400 | 51.89 x 22.86 x 6.37 | OFFICIAL | MIT
+ada_4884 | Feather RP2040 | 4884 | 51.95 x 22.86 x 6.37 | OFFICIAL | MIT
+ada_6000 | Feather RP2350 | 6000 | 52.0 x 22.86 x 6.37 | OFFICIAL | MIT
+ada_5483 | Feather ESP32-S3 TFT | 5483 | 51.88 x 22.86 x 8.92 | OFFICIAL | MIT
+ada_4900 | QT Py RP2040 | 4900 | 17.78 x 21.76 x 5.87 | OFFICIAL | MIT
+ada_5426 | QT Py ESP32-S3 | 5426 | 17.78 x 21.76 x 5.87 | OFFICIAL | MIT
+ada_5405 | QT Py ESP32-C3 | 5405 | 17.78 x 21.75 x 5.89 | OFFICIAL | MIT
+ada_4888 | ItsyBitsy RP2040 | 4888 | 36.12 x 17.78 x 4.34 | OFFICIAL | MIT
+ada_4481 | ItsyBitsy nRF52840 Express | 4481 | 36.22 x 17.78 x 5.74 | OFFICIAL | MIT
+ada_5302 | KB2040 | 5302 | 34.17 x 17.78 x 4.77 | OFFICIAL | MIT
+ada_3500 | Trinket M0 | 3500 | 15.24 x 27.15 x 3.57 | OFFICIAL | MIT
+ada_4333 | Circuit Playground Bluefruit | 4333 | 50.8 x 51.15 x 6.04 | OFFICIAL | MIT
+ada_3333 | Circuit Playground Express | 3333 | 50.8 x 51.05 x 6.37 | OFFICIAL | MIT
+ada_5100 | MacroPad RP2040 | 5100 | 60.75 x 105.25 x 34.07 | OFFICIAL | MIT
+ada_5778 | Matrix Portal S3 | 5778 | 64.57 x 44.45 x 17.76 | OFFICIAL | MIT
+ada_4116 | PyPortal | 4116 | 89.53 x 64.48 x 10.17 | OFFICIAL | MIT
+ada_4800 | MagTag | 4800 | 81.09 x 55.4 x 11.87 | OFFICIAL | MIT
+ada_6003 | Metro RP2350 | 6003 | 71.77 x 54.34 x 14.49 | OFFICIAL | MIT
+ada_2652 | BME280 temperature, humidity and pressure sensor | 2652 | 25.4 x 17.78 x 4.53 | OFFICIAL | MIT
+ada_4885 | SHT40 temperature and humidity sensor | 4885 | 25.4 x 17.78 x 4.53 | OFFICIAL | MIT
+ada_5187 | SCD-40 CO2 sensor | 5187 | 25.4 x 22.86 x 7.88 | OFFICIAL | MIT
+ada_4754 | BNO085 9-axis sensor | 4754 | 25.4 x 22.86 x 4.53 | OFFICIAL | MIT
+ada_4517 | LSM6DSOX + LIS3MDL 9-axis sensor | 4517 | 25.4 x 17.78 x 4.53 | OFFICIAL | MIT
+ada_3595 | APDS9960 gesture, proximity and color sensor | 3595 | 25.4 x 17.78 x 4.53 | OFFICIAL | MIT
+ada_5396 | VL53L4CD laser distance sensor | 5396 | 25.4 x 17.78 x 4.53 | OFFICIAL | MIT
+ada_1982 | MPR121 capacitive touch sensor | 1982 | 33.02 x 19.18 x 4.53 | OFFICIAL | MIT
+ada_5832 | INA228 current and power sensor | 5832 | 25.4 x 20.32 x 12.1 | OFFICIAL | MIT
+ada_904 | INA219 current sensor | 904 | 25.4 x 20.32 x 4.53 | OFFICIAL | MIT
+ada_4829 | SGP40 gas sensor | 4829 | 25.4 x 17.78 x 4.53 | OFFICIAL | MIT
+ada_4698 | AS7341 10-channel color sensor | 4698 | 25.4 x 17.78 x 4.53 | OFFICIAL | MIT
+ada_4469 | MLX90640 thermal camera | 4469 | 25.4 x 17.78 x 11.7 | OFFICIAL | MIT
+ada_5027 | MCP9808 temperature sensor | 5027 | 25.4 x 17.78 x 4.53 | OFFICIAL | MIT
+ada_1085 | ADS1115 16-bit ADC | 1085 | 25.4 x 17.78 x 4.53 | OFFICIAL | MIT
+ada_5625 | STEMMA QT 5-port hub | 5625 | 25.4 x 17.78 x 5.87 | OFFICIAL | MIT
+ada_5626 | PCA9548 8-channel I2C multiplexer | 5626 | 40.64 x 20.32 x 4.53 | OFFICIAL | MIT
+ada_2305 | DRV2605L haptic motor driver | 2305 | 17.78 x 16.51 x 2.67 | OFFICIAL | MIT
+ada_815 | PCA9685 16-channel servo driver | 815 | 62.23 x 25.4 x 12.1 | OFFICIAL | MIT
+ada_3006 | MAX98357A I2S class-D amplifier | 3006 | 17.78 x 19.05 x 2.57 | OFFICIAL | MIT
+ada_3190 | DRV8871 DC motor driver | 3190 | 20.32 x 24.13 x 12.1 | OFFICIAL | MIT
+ada_6121 | TMC2209 stepper motor driver | 6121 | 26.67 x 24.13 x 12.0 | OFFICIAL | MIT
+ada_6109 | A4988 stepper motor driver | 6109 | 26.67 x 24.13 x 12.0 | OFFICIAL | MIT
+ada_5648 | MOSFET driver | 5648 | 25.4 x 17.78 x 6.37 | OFFICIAL | MIT
+ada_2465 | PowerBoost 1000C boost converter and charger | 2465 | 36.38 x 22.86 x 6.37 | OFFICIAL | MIT
+ada_4410 | Micro-Lipo charger, USB Type-C | 4410 | 23.98 x 19.05 x 6.37 | OFFICIAL | MIT
+ada_4991 | I2C rotary encoder board | 4991 | 25.4 x 25.4 x 31.03 | OFFICIAL | MIT
+ada_5880 | I2C rotary encoder board (with encoder fitted) | 5880 | 25.4 x 25.4 x 25.93 | OFFICIAL | MIT
+ada_5743 | Mini I2C Gamepad | 5743 | 50.8 x 22.86 x 13.07 | OFFICIAL | MIT
+ada_5740 | ANO rotary navigation board | 5740 | 35.56 x 40.64 x 10.33 | OFFICIAL | MIT
+ada_4980 | NeoKey 1x4 key switch board | 4980 | 76.2 x 21.59 x 4.53 | OFFICIAL | MIT
+ada_5295 | NeoSlider slide potentiometer board | 5295 | 76.2 x 21.59 x 20.03 | OFFICIAL | MIT
+ada_5628 | Small analog stick (Joy-Con style) | 5628 | 23.94 x 22.24 x 16.18 | OFFICIAL | MIT
+ada_471 | Arcade button, 30 mm | 471 | 34.4 x 33.85 x 42.4 | OFFICIAL | MIT
+ada_2643 | NeoPixel Ring 12 | 2643 | 36.82 x 36.81 x 2.97 | OFFICIAL | MIT
+ada_1463 | NeoPixel Ring 16 | 1463 | 44.43 x 44.44 x 3.3 | OFFICIAL | MIT
+ada_1586 | NeoPixel Ring 24 | 1586 | 65.52 x 65.52 x 2.97 | OFFICIAL | MIT
+ada_2226 | NeoPixel Jewel 7 | 2226 | 23.0 x 23.0 x 2.5 | OFFICIAL | MIT
+ada_1426 | NeoPixel Stick 8 | 1426 | 50.8 x 10.16 x 2.6 | OFFICIAL | MIT
+ada_1487 | NeoPixel NeoMatrix 8x8 | 1487 | 71.12 x 71.12 x 2.97 | OFFICIAL | MIT
+ada_938 | 1.3" OLED display, 128x64 | 938 | 35.56 x 33.0 x 6.53 | OFFICIAL | MIT
+ada_4313 | 1.3" TFT LCD, 240x240 | 4313 | 35.56 x 38.06 x 4.91 | OFFICIAL | MIT
+ada_4311 | 2.0" TFT LCD, 320x240 | 4311 | 35.56 x 59.06 x 6.08 | OFFICIAL | MIT
+ada_4383 | 1.14" TFT LCD, 240x135 | 4383 | 31.77 x 27.79 x 4.54 | OFFICIAL | MIT
+ada_6178 | 1.28" round TFT LCD, 240x240 | 6178 | 36.04 x 42.16 x 5.21 | OFFICIAL | MIT
+ada_324 | NEMA-17 stepper motor | 324 | 42.3 x 42.3 x 55.0 | OFFICIAL | MIT
+ada_5691 | Feather ESP32-S3 Reverse TFT | 5691 | 52.01 x 22.86 x 8.27 | OFFICIAL | MIT
+ada_4440 | 0.91" OLED display, 128x32 | 4440 | 34.07 x 21.59 x 5.49 | OFFICIAL | MIT
+ada_5889 | ItsyBitsy ESP32 | 5889 | 36.11 x 17.78 x 7.39 | OFFICIAL | MIT

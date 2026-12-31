@@ -1,0 +1,21 @@
+# Displays and LEDs: 19 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+msp2807 | 2.8" TFT LCD module, 240×320, touch | MSP2807 | 50.0 x 86.0 x 13.98 | A | CC BY 4.0
+led5 | 5 mm LED with built-in resistor, 5 V, 3 colors | OSR6LU / OSG8NU / OSB5SA 5B64A-5V | 5.45 x 5.89 x 34.7 | A | CC BY 4.0
+ws2812b | Addressable RGB LED, 5 mm square | WS2812B | 5.4 x 5.0 x 1.6 | B | CC BY 4.0
+ws2812c2020 | Addressable RGB LED, 2.2×2.0 mm | WS2812C-2020 | 2.2 x 2.0 x 0.84 | A | CC BY 4.0
+oled096 | 0.96" OLED display, white (April 2026 lot) | 0.96inch 128×64 I2C (図面 MN096-12864-4) | 24.74 x 27.0 x 11.3 | A | CC BY 4.0
+aqm0802a | Character LCD, 8×2, I2C, backlight | AQM0802A-FLW-GBW | 30.75 x 19.8 x 8.45 | A | CC BY 4.0
+led516s | Bezel for 5 mm LED (press-in) | LED5-16S | 7.8 x 7.8 x 7.1 | B | CC BY 4.0
+la401vn | Red 7-segment LED, 10.16 mm digit, common cathode | LA-401VN | 9.6 x 13.0 x 10.5 | A | CC BY 4.0
+c551srd | Red 7-segment LED, 14.2 mm digit, common cathode | C-551SRD-NW B/W | 12.7 x 19.0 x 12.3 | A | CC BY 4.0
+osl10326 | Red 7-segment LED, 8 mm digit, common cathode | OSL10326-LRA | 7.0 x 11.0 x 13.0 | A | CC BY 4.0
+osx10201 | Red 10-segment LED bar | OSX10201-R | 25.5 x 10.2 x 13.9 | A | CC BY 4.0
+sc1602b | Character LCD, 16×2, light characters | SC1602BBWB-XA-GB-G | 85.0 x 30.0 x 12.7 | A | CC BY 4.0
+sc2004 | Character LCD, 20×4, white backlight | SC2004CSWB-XA-GB-G | 118.0 x 43.0 x 13.2 | A | CC BY 4.0
+aqm1602y | Character LCD, 16×2, I2C, light characters | AQM1602Y-NLW-FBW | 43.6 x 25.47 x 10.7 | B | CC BY 4.0
+so1602 | Character OLED, 16×2, white, I2C | SO1602AWWB-UC-WB-U | 80.0 x 36.0 x 8.5 | A | CC BY 4.0
+al12832 | 0.91" OLED display, 128×32, white, I2C | AL12832AWWB-H-U02 | 42.0 x 16.0 x 4.45 | A | CC BY 4.0
+qt095b | 0.95" color OLED display, 96×64, SPI | QT095B | 27.3 x 30.7 x 11.3 | A | CC BY 4.0
+de550 | Analog panel meter, 15 V DC | DE-550 DC15V | 52.0 x 50.0 x 39.3 | A | CC BY 4.0
+matrix8x8 | 8×8 LED dot matrix, 38 mm square | OSL641501-ARA | 37.9 x 37.9 x 13.2 | A | CC BY 4.0

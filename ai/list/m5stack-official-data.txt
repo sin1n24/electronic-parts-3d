@@ -1,0 +1,66 @@
+# M5Stack (official data): 64 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+m5_fire_v27 | M5Stack Fire v2.7 | K007-V27 | 54.19 x 54.0 x 28.6 | OFFICIAL | MIT
+m5_core2_v11 | M5Stack Core2 v1.1 | K010-V11 | 54.0 x 54.0 x 16.5 | OFFICIAL | MIT
+m5_core2_v13 | M5Stack Core2 v1.3 | K010-V13 | 54.0 x 54.0 x 16.5 | OFFICIAL | MIT
+m5_cores3 | M5Stack CoreS3 | K128 | 69.28 x 54.0 x 31.5 | OFFICIAL | MIT
+m5_cores3_se | M5Stack CoreS3 SE | K128-SE | 54.0 x 54.0 x 16.5 | OFFICIAL | MIT
+m5_cores3_lite | M5Stack CoreS3 Lite | K128-Lite | 54.0 x 54.0 x 16.5 | OFFICIAL | MIT
+m5_tough | M5Stack Tough | K034 | 75.93 x 58.0 x 41.9 | OFFICIAL | MIT
+m5_coreink | M5Stack CoreInk | K048 | 40.0 x 56.0 x 16.0 | OFFICIAL | MIT
+m5_papers3 | M5Stack PaperS3 | C139 | 67.7 x 127.5 x 7.7 | OFFICIAL | MIT
+m5_tab5 | M5Stack Tab5 | C145 | 128.0 x 80.0 x 12.0 | OFFICIAL | MIT
+m5_stickc_plus | M5StickC Plus | K016-P | 24.0 x 48.0 x 13.5 | OFFICIAL | MIT
+m5_stickt2 | M5Stack StickT2 | K016-T2 | 30.4 x 48.0 x 23.9 | OFFICIAL | MIT
+m5_sticks3 | M5Stack StickS3 | K150 | 24.0 x 48.0 x 15.0 | OFFICIAL | MIT
+m5_atom_lite | ATOM Lite | C008 | 24.0 x 24.0 x 9.51 | OFFICIAL | MIT
+m5_atom_matrix_v11 | ATOM Matrix v1.1 | C008-B-V11 | 24.0 x 24.0 x 13.8 | OFFICIAL | MIT
+m5_atoms3 | AtomS3 | C123 | 24.0 x 24.0 x 12.9 | OFFICIAL | MIT
+m5_atoms3_lite | AtomS3 Lite | C124 | 24.0 x 24.0 x 9.51 | OFFICIAL | MIT
+m5_atoms3r | AtomS3R | C126 | 24.0 x 24.0 x 12.9 | OFFICIAL | MIT
+m5_atoms3r_cam | AtomS3R-CAM | C126-CAM | 24.0 x 24.0 x 13.5 | OFFICIAL | MIT
+m5_atoms3r_m12 | AtomS3R-M12 | C126-M12 | 26.4 x 24.0 x 22.0 | OFFICIAL | MIT
+m5_atoms3u | AtomS3U | K125 | 20.71 x 40.32 x 10.3 | OFFICIAL | MIT
+m5_atom_voices3r | Atom VoiceS3R | C126-ECHO | 24.0 x 24.0 x 16.8 | OFFICIAL | MIT
+m5_nanoc6 | M5NanoC6 | C125 | 23.47 x 12.0 x 9.5 | OFFICIAL | MIT
+m5_stamp_pico | M5Stamp Pico | C050-B | 18.0 x 24.03 x 4.4 | OFFICIAL | MIT
+m5_stamp_c3 | M5Stamp C3 | C056-B | 20.0 x 34.0 x 4.5 | OFFICIAL | MIT
+m5_stamp_c3u | M5Stamp C3U | C122-B | 20.0 x 34.0 x 4.5 | OFFICIAL | MIT
+m5_stamp_s3 | M5Stamp S3 | S007 | 18.0 x 24.0 x 4.7 | OFFICIAL | MIT
+m5_stamp_s3a | M5Stamp S3A | S007-V033 | 18.0 x 24.0 x 4.7 | OFFICIAL | MIT
+m5_stamp_s3bat | Stamp-S3Bat | S015 | 17.76 x 29.62 x 5.5 | OFFICIAL | MIT
+m5_capsule_v11 | M5Capsule v1.1 | K129-V11 | 24.0 x 40.0 x 16.2 | OFFICIAL | MIT
+m5_dial_v11 | M5Dial v1.1 | K130-V11 | 50.82 x 50.82 x 30.32 | OFFICIAL | MIT
+m5_dinmeter_v11 | M5DinMeter v1.1 | K134-V11 | 38.5 x 53.0 x 31.4 | OFFICIAL | MIT
+m5_cardputer_v11 | M5Cardputer v1.1 | K132-V11 | 84.0 x 54.0 x 19.68 | OFFICIAL | MIT
+m5_cardputer_adv | M5Cardputer Adv | K132-Adv | 84.07 x 54.0 x 19.68 | OFFICIAL | MIT
+m5_stopwatch | M5Stack StopWatch | C152 | 51.95 x 51.95 x 15.0 | OFFICIAL | MIT
+m5_vameter | M5Stack VAMeter | K136 | 48.0 x 51.41 x 40.5 | OFFICIAL | MIT
+m5_stamplc | M5Stack StamPLC | K141 | 72.0 x 80.0 x 33.4 | OFFICIAL | MIT
+m5_atomic_battery_base | Atomic Battery Base | A151 | 24.0 x 24.0 x 18.0 | OFFICIAL | MIT
+m5_atomic_voice_base | Atomic Voice Base | A149 | 24.0 x 24.0 x 10.0 | OFFICIAL | MIT
+m5_unit_env_iii | Unit ENV-III (temperature, humidity, pressure) | U001-C | 24.0 x 32.0 x 8.0 | OFFICIAL | MIT
+m5_unit_pir | Unit PIR (motion sensor) | U004 | 24.0 x 32.0 x 8.0 | OFFICIAL | MIT
+m5_unit_tof | Unit ToF (distance) | U010 | 24.0 x 32.0 x 8.0 | OFFICIAL | MIT
+m5_unit_tof4m | Unit ToF4M (distance) | U172 | 24.0 x 32.0 x 8.0 | OFFICIAL | MIT
+m5_unit_ultrasonic_i2c | Unit Ultrasonic-I2C (distance) | U098-B1 | 24.03 x 56.03 x 9.0 | OFFICIAL | MIT
+m5_unit_mini_imu | Unit Mini IMU (6-axis) | U095 | 24.0 x 24.0 x 8.0 | OFFICIAL | MIT
+m5_unit_co2l | Unit CO2L (CO2, temperature, humidity) | U104 | 24.0 x 48.0 x 16.0 | OFFICIAL | MIT
+m5_unit_color | Unit Color (color sensor) | U009 | 24.0 x 32.0 x 8.0 | OFFICIAL | MIT
+m5_unit_light | Unit Light (brightness) | U021 | 24.0 x 32.0 x 8.0 | OFFICIAL | MIT
+m5_unit_angle | Unit Angle (potentiometer) | U005 | 24.0 x 32.0 x 8.0 | OFFICIAL | MIT
+m5_unit_button | Unit Button | U027 | 24.0 x 32.0 x 8.0 | OFFICIAL | MIT
+m5_unit_dual_button | Unit Dual Button | U025 | 24.0 x 48.0 x 12.0 | OFFICIAL | MIT
+m5_unit_key | Unit Key | U144 | 24.0 x 40.0 x 8.0 | OFFICIAL | MIT
+m5_unit_encoder | Unit Encoder | U135 | 24.0 x 32.0 x 12.0 | OFFICIAL | MIT
+m5_unit_joystick2 | Unit Joystick2 | U024-V2 | 24.0 x 40.0 x 23.88 | OFFICIAL | MIT
+m5_unit_relay | Unit Relay | U023 | 24.0 x 48.0 x 8.0 | OFFICIAL | MIT
+m5_unit_buzzer | Unit Buzzer | U132 | 24.0 x 24.0 x 8.0 | OFFICIAL | MIT
+m5_unit_oled | Unit OLED | U119 | 24.01 x 56.01 x 8.0 | OFFICIAL | MIT
+m5_unit_lcd | Unit LCD | U120 | 24.03 x 48.02 x 8.0 | OFFICIAL | MIT
+m5_unit_fan | Unit Fan | U063 | 24.0 x 32.0 x 12.2 | OFFICIAL | MIT
+m5_unit_8servos | Unit 8Servos | U165 | 24.0 x 55.0 x 8.0 | OFFICIAL | MIT
+m5_unit_hbridge_v11 | Unit HBridge v1.1 | U160-V11 | 24.0 x 56.0 x 8.0 | OFFICIAL | MIT
+m5_unit_roller485_lite | Unit Roller485 Lite | U182-Lite | 40.02 x 40.0 x 15.2 | OFFICIAL | MIT
+m5_unit_hub | Unit Hub | U006 | 24.0 x 32.0 x 8.0 | OFFICIAL | MIT
+m5_unit_pahub_v21 | Unit PaHub v2.1 | U040-B-V21 | 24.0 x 48.0 x 8.0 | OFFICIAL | MIT

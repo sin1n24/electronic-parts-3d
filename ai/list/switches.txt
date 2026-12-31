@@ -1,0 +1,31 @@
+# Switches: 29 parts
+# id | name | part number | model size X x Y x Z mm | grade | license
+thbp07 | Side-press tactile switch | THBP07-043CB | 8.53 x 6.82 x 7.2 | A | CC BY 4.0
+tvdp01 | Tactile switch, 6 mm, 7.3 mm tall | TVDP01-G73BB | 7.93 x 6.0 x 10.8 | A | CC BY 4.0
+tcf062 | Tactile switch, 6 mm, 4.3 mm tall, purple | TCF-062 (H=4.3 紫) | 7.79 x 6.4 x 7.9 | A | CC BY 4.0
+ss10gl13 | Microswitch with simulated roller lever | SS-10GL13 | 22.2 x 6.4 x 17.1 | A | CC BY 4.0
+him1273 | Tactile switch, 12 mm, 7.3 mm tall | 1273HIM-160G-G | 13.71 x 12.0 x 10.8 | A | CC BY 4.0
+ms3_toggle | Miniature toggle switch, ON-OFF-ON | 2MS3-T1-B4-M2-Q-E | 8.13 x 5.99 x 26.93 | A | CC BY 4.0
+ms1_toggle | Miniature toggle switch, ON-ON, PCB mount with bracket | 2MS1-T1-B4-VS2-Q-E | 10.57 x 6.1 x 26.72 | A | CC BY 4.0
+ss12d01g4 | Slide switch, SPDT, PCB mount | SS12D01G4 | 8.8 x 3.9 x 12.5 | A | CC BY 4.0
+ss12f15g6 | Slide switch, panel mount | SS-12F15G6 | 19.7 x 5.6 x 13.9 | A | CC BY 4.0
+sk12d11vg3 | Slide switch, right angle, PCB mount | SK-12D11VG3 | 8.7 x 7.28 x 6.7 | A | CC BY 4.0
+tgl1ms1 | Toggle switch, panel mount (2 positions) | 1MS1-T1-B1-M1-Q-N | 12.7 x 6.86 x 32.05 | A | CC BY 4.0
+tgl1ms4 | Toggle switch, panel mount (center off, momentary both sides) | 1MS4-T1-B1-M1-Q-N | 12.7 x 6.86 x 32.15 | A | CC BY 4.0
+las216h | Metal push button, φ16 mm, blue LED (latching) | LAS2-16H-E | 21.94 x 19.0 x 38.6 | A | CC BY 4.0
+pb22e60l | Push button, 6 mm, red (latching) | PB-22E60L | 5.8 x 5.8 x 16.6 | A | CC BY 4.0
+ds850k | Rocker switch, rectangular cutout | DS-850K-S-ON-K | 21.0 x 15.0 x 23.7 | A | CC BY 4.0
+dts63 | Tactile switch, 6 mm, 7.0 mm tall, black | DTS-63-N-V-BLK | 7.91 x 6.2 x 10.55 | A | CC BY 4.0
+ps21b | Panel push button, round, red | PS21B-3 | 18.93 x 18.94 x 42.38 | B | CC BY 4.0
+rs2688 | Rotary switch, 1 pole 12 positions | RS-2688-0112-38N | 25.99 x 26.0 x 58.5 | B | CC BY 4.0
+eds104 | DIP switch, 4 positions | EDS104SZ | 11.7 x 9.7 x 9.6 | A | CC BY 4.0
+ms8p | Push button, miniature, PCB / panel mount | 8MS8P1B05VS2QES-C12 | 10.57 x 5.08 x 21.36 | B | CC BY 4.0
+mpb16l | Waterproof push button, panel mount, blue LED | MPB16L-CBRE-07-JR-3V | 21.94 x 19.0 x 26.5 | B | CC BY 4.0
+sr1712f | Rotary switch, 1 pole 9 positions, PCB mount | SR1712F-0109-15K0A-B9-N-027 | 18.21 x 19.85 x 26.8 | A | CC BY 4.0
+erd210 | DIP rotary switch, 10 positions, with shaft | ERD210RSZ | 10.0 x 10.0 x 15.83 | A | CC BY 4.0
+erd116 | DIP rotary switch, 16 positions | ERD116RSZ | 10.0 x 10.0 x 8.83 | A | CC BY 4.0
+tvgp01 | Tactile switch, 12 mm, square stem | TVGP01-G73BB | 14.02 x 12.0 x 10.96 | A | CC BY 4.0
+ts06104 | Tactile switch, 6 mm, SMD, 4.3 mm tall | TS-06104 | 9.0 x 6.1 x 4.3 | A | CC BY 4.0
+skhhlp | Tactile switch, right angle, with bracket, red | SKHHLPA010 | 8.36 x 7.85 x 10.9 | A | CC BY 4.0
+eps104 | DIP switch, piano type, 4 positions | EPS104AZ | 11.7 x 11.3 x 12.7 | A | CC BY 4.0
+hsin941 | Small 5 V relay, 2 poles | 941H-2C-5D | 20.2 x 9.8 x 15.6 | A | CC BY 4.0

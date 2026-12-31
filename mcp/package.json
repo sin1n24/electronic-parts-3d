@@ -1,0 +1,34 @@
+{
+  "name": "electronic-parts-3d-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the electronic parts 3D library: search parts, dimensions, hole positions, STEP/STL/3MF files and licenses",
+  "type": "module",
+  "bin": {
+    "electronic-parts-3d-mcp": "index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "lib.mjs"
+  ],
+  "scripts": {
+    "test": "node --test test/test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "sin1's studio",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sin1n24/electronic-parts-3d.git",
+    "directory": "mcp"
+  },
+  "keywords": [
+    "mcp",
+    "electronics",
+    "3d-models",
+    "cad",
+    "enclosure"
+  ],
+  "homepage": "https://github.com/sin1n24/electronic-parts-3d/tree/main/mcp"
+}
